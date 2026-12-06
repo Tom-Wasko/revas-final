@@ -1,0 +1,69 @@
+﻿gra,runda,zespol,doswiadczenie,zawod,pref_pensja,koszt_rekrutacji,koszt_odprawy,zadowolenie_klientow,ryzyko_reklamacji
+MDEM,4,a,1,Instruktor,4785.0,200,1436.0,70.0,15.0
+MDEM,4,a,1,Instruktor,4785.0,250,1675.0,73.0,12.0
+MDEM,4,a,1,Instruktor,4840.0,200,1452.0,78.0,13.0
+MDEM,4,a,1,Instruktor,4950.0,400,1485.0,77.0,9.0
+MDEM,4,a,2,Recepcjonista,5005.0,350,2002.0,80.0,10.0
+MDEM,4,a,1,Recepcjonista,4840.0,300,1452.0,78.0,9.0
+MDEM,4,a,1,Recepcjonista,4840.0,260,1452.0,73.0,11.0
+MDEM,4,a,1,Recepcjonista,4950.0,300,1485.0,81.0,8.0
+MDEM,4,a,2,Trener personalny,5005.0,500,1502.0,86.0,6.0
+MDEM,4,a,1,Trener personalny,4785.0,400,1436.0,82.0,8.0
+MDEM,4,a,1,Trener personalny,4785.0,200,1436.0,81.0,10.0
+MDEM,4,a,2,Trener personalny,5060.0,300,2024.0,89.0,6.0
+MDEM,4,a,2,Trener personalny,5060.0,350,2024.0,80.0,10.0
+MDEM,4,a,3,Trener personalny,5390.0,600,2695.0,99.0,1.0
+MDEM,4,a,1,Trener personalny,4950.0,400,2475.0,80.0,9.0
+MDEM,4,Apex Fitness,1,Instruktor,4785.0,200,1436.0,70.0,15.0
+MDEM,4,Apex Fitness,1,Instruktor,4785.0,250,1675.0,73.0,12.0
+MDEM,4,Apex Fitness,1,Instruktor,4840.0,200,1452.0,78.0,13.0
+MDEM,4,Apex Fitness,3,Instruktor,5280.0,600,2112.0,98.0,2.0
+MDEM,4,Apex Fitness,2,Instruktor,5060.0,300,1518.0,87.0,9.0
+MDEM,4,Apex Fitness,2,Instruktor,5170.0,250,2068.0,89.0,5.0
+MDEM,4,Apex Fitness,2,Instruktor,5170.0,500,2585.0,95.0,4.0
+MDEM,4,Apex Fitness,1,Instruktor,4950.0,400,1485.0,77.0,9.0
+MDEM,4,Apex Fitness,2,Recepcjonista,5005.0,350,2002.0,80.0,10.0
+MDEM,4,Apex Fitness,1,Recepcjonista,4840.0,300,1452.0,78.0,9.0
+MDEM,4,Apex Fitness,1,Recepcjonista,4840.0,260,1452.0,73.0,11.0
+MDEM,4,Apex Fitness,3,Recepcjonista,5390.0,400,2695.0,100.0,1.0
+MDEM,4,Apex Fitness,3,Recepcjonista,5500.0,700,2750.0,99.0,1.0
+MDEM,4,Apex Fitness,1,Recepcjonista,4950.0,500,2970.0,82.0,6.0
+MDEM,4,Apex Fitness,2,Trener personalny,5005.0,500,1502.0,86.0,6.0
+MDEM,4,Apex Fitness,1,Trener personalny,4785.0,400,1436.0,82.0,8.0
+MDEM,4,Apex Fitness,1,Trener personalny,4785.0,200,1436.0,81.0,10.0
+MDEM,4,Apex Fitness,2,Trener personalny,5060.0,350,2024.0,80.0,10.0
+MDEM,4,Apex Fitness,3,Trener personalny,5390.0,600,2695.0,99.0,1.0
+MDEM,4,Apex Fitness,1,Trener personalny,4950.0,400,2475.0,80.0,9.0
+MDEM,4,B,1,Instruktor,4785.0,200,1436.0,70.0,15.0
+MDEM,4,B,1,Instruktor,4785.0,250,1675.0,73.0,12.0
+MDEM,4,B,1,Instruktor,4950.0,400,1485.0,77.0,9.0
+MDEM,4,B,2,Recepcjonista,5005.0,350,2002.0,80.0,10.0
+MDEM,4,B,1,Recepcjonista,4840.0,300,1452.0,78.0,9.0
+MDEM,4,B,1,Recepcjonista,4840.0,260,1452.0,73.0,11.0
+MDEM,4,B,1,Recepcjonista,4950.0,300,1485.0,81.0,8.0
+MDEM,4,B,2,Trener personalny,5005.0,500,1502.0,86.0,6.0
+MDEM,4,B,1,Trener personalny,4785.0,400,1436.0,82.0,8.0
+MDEM,4,B,1,Trener personalny,4785.0,200,1436.0,81.0,10.0
+MDEM,4,B,2,Trener personalny,5060.0,300,2024.0,89.0,6.0
+MDEM,4,B,2,Trener personalny,5060.0,350,2024.0,80.0,10.0
+MDEM,4,B,3,Trener personalny,5390.0,600,2695.0,99.0,1.0
+MDEM,4,B,1,Trener personalny,4950.0,400,2475.0,80.0,9.0
+MDEM,4,vela studio,1,Instruktor,4785.0,200,1436.0,70.0,15.0
+MDEM,4,vela studio,1,Instruktor,4785.0,250,1675.0,73.0,12.0
+MDEM,4,vela studio,1,Instruktor,4840.0,200,1452.0,78.0,13.0
+MDEM,4,vela studio,3,Instruktor,5280.0,600,2112.0,98.0,2.0
+MDEM,4,vela studio,2,Instruktor,5060.0,300,1518.0,87.0,9.0
+MDEM,4,vela studio,2,Instruktor,5170.0,250,2068.0,89.0,5.0
+MDEM,4,vela studio,2,Instruktor,5170.0,500,2585.0,95.0,4.0
+MDEM,4,vela studio,2,Recepcjonista,5005.0,350,2002.0,80.0,10.0
+MDEM,4,vela studio,1,Recepcjonista,4840.0,300,1452.0,78.0,9.0
+MDEM,4,vela studio,1,Recepcjonista,4840.0,260,1452.0,73.0,11.0
+MDEM,4,vela studio,1,Recepcjonista,4950.0,300,1485.0,81.0,8.0
+MDEM,4,vela studio,3,Recepcjonista,5500.0,700,2750.0,99.0,1.0
+MDEM,4,vela studio,1,Recepcjonista,4950.0,500,2970.0,82.0,6.0
+MDEM,4,vela studio,2,Trener personalny,5005.0,500,1502.0,86.0,6.0
+MDEM,4,vela studio,1,Trener personalny,4785.0,400,1436.0,82.0,8.0
+MDEM,4,vela studio,1,Trener personalny,4785.0,200,1436.0,81.0,10.0
+MDEM,4,vela studio,2,Trener personalny,5060.0,300,2024.0,89.0,6.0
+MDEM,4,vela studio,2,Trener personalny,5060.0,350,2024.0,80.0,10.0
+MDEM,4,vela studio,1,Trener personalny,4950.0,400,2475.0,80.0,9.0

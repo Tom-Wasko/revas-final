@@ -1,0 +1,67 @@
+﻿gra,miesiac,firma,instruktorskie,recepcji
+ATH,1,ATH,3.0,3.0
+ATH,1,Firma 1,1.0,1.0
+ATH,1,Firma 2,1.0,1.0
+ATH,10,ATH,19.0,11.0
+ATH,10,Firma 1,1.0,6.0
+ATH,10,Firma 2,1.0,5.0
+ATH,11,ATH,19.0,11.0
+ATH,11,Firma 1,1.0,6.0
+ATH,11,Firma 2,1.0,5.0
+ATH,12,ATH,19.0,11.0
+ATH,12,Firma 1,1.0,6.0
+ATH,12,Firma 2,1.0,5.0
+ATH,2,ATH,6.0,3.0
+ATH,2,Firma 1,1.0,3.0
+ATH,2,Firma 2,1.0,2.0
+ATH,3,ATH,11.0,8.0
+ATH,3,Firma 1,1.0,4.0
+ATH,3,Firma 2,1.0,2.0
+ATH,4,ATH,11.0,8.0
+ATH,4,Firma 1,1.0,5.0
+ATH,4,Firma 2,1.0,3.0
+ATH,5,ATH,16.0,8.0
+ATH,5,Firma 1,1.0,5.0
+ATH,5,Firma 2,1.0,4.0
+ATH,6,ATH,19.0,11.0
+ATH,6,Firma 1,1.0,5.0
+ATH,6,Firma 2,1.0,4.0
+ATH,7,ATH,19.0,11.0
+ATH,7,Firma 1,1.0,5.0
+ATH,7,Firma 2,1.0,4.0
+ATH,8,ATH,19.0,11.0
+ATH,8,Firma 1,1.0,5.0
+ATH,8,Firma 2,1.0,4.0
+ATH,9,ATH,19.0,11.0
+ATH,9,Firma 1,1.0,5.0
+ATH,9,Firma 2,1.0,4.0
+MDEM,1,Apex Fitness,3.0,3.0
+MDEM,1,B,4.0,4.0
+MDEM,1,SEXY Boiler,5.0,5.0
+MDEM,1,a,5.0,3.0
+MDEM,1,vela studio,2.0,1.0
+MDEM,2,Apex Fitness,3.0,3.0
+MDEM,2,B,9.0,9.0
+MDEM,2,SEXY Boiler,10.0,5.0
+MDEM,2,a,8.0,4.0
+MDEM,2,vela studio,5.0,4.0
+MDEM,3,Apex Fitness,8.0,6.0
+MDEM,3,B,12.0,12.0
+MDEM,3,SEXY Boiler,10.0,5.0
+MDEM,3,a,11.0,9.0
+MDEM,3,vela studio,5.0,4.0
+MDEM,4,Apex Fitness,8.0,6.0
+MDEM,4,B,12.0,12.0
+MDEM,4,SEXY Boiler,10.0,5.0
+MDEM,4,a,11.0,9.0
+MDEM,4,vela studio,8.0,4.0
+MDEM,5,Apex Fitness,8.0,6.0
+MDEM,5,B,12.0,12.0
+MDEM,5,SEXY Boiler,10.0,5.0
+MDEM,5,a,11.0,9.0
+MDEM,5,vela studio,8.0,4.0
+MDEM,6,Apex Fitness,8.0,6.0
+MDEM,6,B,15.0,12.0
+MDEM,6,SEXY Boiler,14.0,8.0
+MDEM,6,a,14.0,9.0
+MDEM,6,vela studio,8.0,4.0

@@ -1,0 +1,1555 @@
+﻿gra,miesiac,zespol,lp,opis,przychod_sprzedaz,przychod_pozostale,towary,koszty_uboczne,wynagrodzenia,pozostale
+MDEM,1,a,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,1,a,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,2200.0
+MDEM,1,a,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,1,a,4,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,1,a,5,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,5.5
+MDEM,2,a,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,2,a,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,1000.0
+MDEM,2,a,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,2200.0
+MDEM,2,a,4,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,2,a,5,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,2,a,6,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,2,a,7,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,2,a,8,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,2,a,9,Koszt zakupu: Zestaw ciężarków dla grupy,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,2,a,10,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,2,a,11,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,2,a,12,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+MDEM,2,a,13,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,2,a,14,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,2,a,15,Koszt zakupu: Zestaw stepów dla grupy,0.0,0.0,0.0,0.0,0.0,3500.0
+MDEM,2,a,16,Koszt zatrudnienia: Małgorzata Miś,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,2,a,17,Koszt zatrudnienia: Edyta Tarnowska,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,2,a,18,Koszt zatrudnienia: Michał Mroczkowski,0.0,0.0,0.0,0.0,0.0,600.0
+MDEM,2,a,19,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,16000.0,0.0
+MDEM,2,a,20,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,3040.0
+MDEM,2,a,21,Sprzedaż usługi: TBC<br>(wejście jednorazowe),36290.0,0.0,0.0,0.0,0.0,0.0
+MDEM,2,a,22,Sprzedaż usługi: Step<br>(wejście jednorazowe),20625.0,0.0,0.0,0.0,0.0,0.0
+MDEM,2,a,23,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),19513.0,0.0,0.0,0.0,0.0,0.0
+MDEM,2,a,24,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,2655.0,0.0,0.0,0.0
+MDEM,2,a,25,Zakup zasobu od dostawcy: FullService,0.0,0.0,639.0,0.0,0.0,0.0
+MDEM,2,a,26,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,2,a,27,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,2,a,28,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,30.8
+MDEM,2,a,29,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,111.0
+MDEM,3,a,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,3,a,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,3,a,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,2200.0
+MDEM,3,a,4,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,3,a,5,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,3,a,6,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,3,a,7,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,3,a,8,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,3,a,9,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,3,a,10,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,3,a,11,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,3,a,12,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,3,a,13,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,3,a,14,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,3,a,15,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,3,a,16,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,3,a,17,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,3,a,18,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,3,a,19,Koszt zakupu: Box do skoków - zestaw,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,3,a,20,Koszt zakupu: Kettlebell - zestaw 8-12 kg,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,3,a,21,Koszt zakupu: Kettlebell - zestaw 16-24 kg,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,3,a,22,Koszt zakupu: Skakanki,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,3,a,23,Koszt zakupu: Zestaw lin treningowych,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,3,a,24,Koszt zakupu: Zestaw drabinek i płotków,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,3,a,25,Koszt zakupu: Zestaw worków treningowych,0.0,0.0,0.0,0.0,0.0,1000.0
+MDEM,3,a,26,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,3,a,27,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,3,a,28,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,3,a,29,Koszt zakupu: Zestaw kostek do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,3,a,30,Koszt zakupu: Zestaw pasków do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,3,a,31,Koszt zakupu: Zestaw kocy do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,900.0
+MDEM,3,a,32,Koszt zakupu: Atlas,0.0,0.0,0.0,0.0,0.0,3500.0
+MDEM,3,a,33,Koszt zakupu: Kettlebell - zestaw 8-12 kg,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,3,a,34,Koszt zakupu: Kettlebell - zestaw 16-24 kg,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,3,a,35,Koszt zakupu: Pomost do podnoszenia ciężarów,0.0,0.0,0.0,0.0,0.0,5500.0
+MDEM,3,a,36,Koszt zakupu: Zestaw gum Power Band,0.0,0.0,0.0,0.0,0.0,230.0
+MDEM,3,a,37,Koszt zakupu: Zestaw sztang,0.0,0.0,0.0,0.0,0.0,900.0
+MDEM,3,a,38,Koszt zakupu: Zestaw ławek do ćwiczeń,0.0,0.0,0.0,0.0,0.0,600.0
+MDEM,3,a,39,Koszt zatrudnienia: Arkadiusz Rak,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,3,a,40,Koszt zatrudnienia: Katarzyna Prus,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,3,a,41,Koszt zatrudnienia: Paulina Nowak,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,3,a,42,Koszt zatrudnienia: Małgorzata Tytus,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,3,a,43,Koszt zatrudnienia: Grażyna Małka,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,3,a,44,Koszt zatrudnienia: Krzysztof Woś,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,3,a,45,Bonus dla pracownika: Małgorzata Miś,0.0,0.0,0.0,0.0,500.0,0.0
+MDEM,3,a,46,Bonus dla pracownika: Michał Mroczkowski,0.0,0.0,0.0,0.0,500.0,0.0
+MDEM,3,a,47,Bonus dla pracownika: Edyta Tarnowska,0.0,0.0,0.0,0.0,500.0,0.0
+MDEM,3,a,48,Koszt zakupu: Automat z kawą fair trade,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,3,a,49,Koszt zakupu: Kuchenka mikrofalowa,0.0,0.0,0.0,0.0,0.0,202.0
+MDEM,3,a,50,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,50400.0,0.0
+MDEM,3,a,51,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,9576.0
+MDEM,3,a,52,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),35961.5,0.0,0.0,0.0,0.0,0.0
+MDEM,3,a,53,Sprzedaż usługi: TBC<br>(wejście jednorazowe),32852.5,0.0,0.0,0.0,0.0,0.0
+MDEM,3,a,54,Sprzedaż usługi: Joga<br>(wejście jednorazowe),34865.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,a,55,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),98843.5,0.0,0.0,0.0,0.0,0.0
+MDEM,3,a,56,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),84245.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,a,57,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),85792.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,a,58,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,9639.0,0.0,0.0,0.0
+MDEM,3,a,59,Zakup zasobu od dostawcy: FullService,0.0,0.0,2427.0,0.0,0.0,0.0
+MDEM,3,a,60,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,3,a,61,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,3,a,62,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,69.3
+MDEM,3,a,63,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,333.0
+MDEM,3,a,64,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,205.0
+MDEM,4,a,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,20.0
+MDEM,4,a,2,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,4,a,3,Koszt zakupu: Zestaw taśm TRX dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+MDEM,4,a,4,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,4,a,5,Koszt zatrudnienia: Marzena Mazur,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,4,a,6,Koszt zakupu: Klimatyzacja,0.0,0.0,0.0,0.0,0.0,3000.0
+MDEM,4,a,7,Koszt zakupu: Stojak na rowery,0.0,0.0,0.0,0.0,0.0,1000.0
+MDEM,4,a,8,Koszt zakupu: Darmowe Wifi,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,4,a,9,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,55400.0,0.0
+MDEM,4,a,10,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,10526.0
+MDEM,4,a,11,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),34812.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,a,12,Sprzedaż usługi: TBC<br>(wejście jednorazowe),33534.69,0.0,0.0,0.0,0.0,0.0
+MDEM,4,a,13,Sprzedaż usługi: Joga<br>(wejście jednorazowe),34902.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,a,14,Sprzedaż usługi: TRX<br>(wejście jednorazowe),25148.5,0.0,0.0,0.0,0.0,0.0
+MDEM,4,a,15,Sprzedaż usługi: Step<br>(wejście jednorazowe),21780.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,a,16,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),21175.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,a,17,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),95263.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,a,18,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),81200.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,a,19,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),82992.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,a,20,Zakup zasobu od dostawcy: FullService,0.0,0.0,10608.5,0.0,0.0,0.0
+MDEM,4,a,21,Zakup zasobu od dostawcy: Traftixx,0.0,0.0,1665.0,0.0,0.0,0.0
+MDEM,4,a,22,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,4,a,23,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,4,a,24,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,27.5
+MDEM,4,a,25,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,370.0
+MDEM,4,a,26,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,1925.0
+MDEM,5,a,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,20.0
+MDEM,5,a,2,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,5,a,3,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,5,a,4,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,5,a,5,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,5,a,6,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,5,a,7,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,5,a,8,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,5,a,9,Koszt zakupu: Wałki i piłki do rolowania,0.0,0.0,0.0,0.0,0.0,90.0
+MDEM,5,a,10,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,5,a,11,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+MDEM,5,a,12,Koszt zatrudnienia: Marek Kopeć,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,5,a,13,Koszt zatrudnienia: Arkadiusz Smoła,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,5,a,14,Koszt zatrudnienia: Dawid Szymański,0.0,0.0,0.0,0.0,0.0,600.0
+MDEM,5,a,15,Koszt zakupu: Automat z napojami dla klientów,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,5,a,16,Koszt zakupu: Telewizor w strefie klienta,0.0,0.0,0.0,0.0,0.0,2300.0
+MDEM,5,a,17,Koszt zakupu: Fotele w strefie klienta,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,5,a,18,Reklama tradycyjna: Super Fit (dziennik),0.0,0.0,0.0,0.0,0.0,10500.0
+MDEM,5,a,19,Reklama tradycyjna: Głos Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,6825.0
+MDEM,5,a,20,Reklama tradycyjna: Newsy Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,2700.0
+MDEM,5,a,21,Reklama tradycyjna: Billboard (tradycyjny),0.0,0.0,0.0,0.0,0.0,1700.0
+MDEM,5,a,22,Reklama tradycyjna: Ekrany LED,0.0,0.0,0.0,0.0,0.0,5390.0
+MDEM,5,a,23,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,3080.0
+MDEM,5,a,24,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,71600.0,0.0
+MDEM,5,a,25,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,13604.0
+MDEM,5,a,26,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),34956.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,a,27,Sprzedaż usługi: Step<br>(wejście jednorazowe),26560.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,a,28,Sprzedaż usługi: TRX<br>(wejście jednorazowe),28476.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,a,29,Sprzedaż usługi: Joga<br>(wejście jednorazowe),34496.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,a,30,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),24786.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,a,31,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),117180.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,a,32,Sprzedaż usługi: TBC<br>(wejście jednorazowe),34650.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,a,33,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),8772.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,a,34,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),7620.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,a,35,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),87391.5,0.0,0.0,0.0,0.0,0.0
+MDEM,5,a,36,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),89376.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,a,37,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,11884.0,0.0,0.0,0.0
+MDEM,5,a,38,Zakup zasobu od dostawcy: FullService,0.0,0.0,2062.0,0.0,0.0,0.0
+MDEM,5,a,39,Zakup zasobu od dostawcy: DealTag,0.0,0.0,115.0,0.0,0.0,0.0
+MDEM,5,a,40,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,5,a,41,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,5,a,42,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,47.3
+MDEM,5,a,43,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,481.0
+MDEM,5,a,44,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,2135.0
+MDEM,6,a,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,20.0
+MDEM,6,a,2,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,2200.0
+MDEM,6,a,3,Koszt zakupu: Kettlebell - zestaw 8-12 kg,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,6,a,4,Koszt zakupu: Kettlebell - zestaw 16-24 kg,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,6,a,5,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,6,a,6,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,6,a,7,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,6,a,8,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,6,a,9,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,6,a,10,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,6,a,11,Koszt zatrudnienia: Marek Potocki,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,6,a,12,Koszt zatrudnienia: Anna Jędrzejewska,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,6,a,13,Koszt zakupu: Fotel do masażu,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,6,a,14,Koszt zakupu udogodnień: Roślinność do biura,0.0,0.0,0.0,0.0,0.0,1100.0
+MDEM,6,a,15,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,3080.0
+MDEM,6,a,16,Reklama tradycyjna: Ekrany LED,0.0,0.0,0.0,0.0,0.0,7350.0
+MDEM,6,a,17,Reklama tradycyjna: Billboard (tradycyjny),0.0,0.0,0.0,0.0,0.0,3850.0
+MDEM,6,a,18,Reklama tradycyjna: Super Fit (dziennik),0.0,0.0,0.0,0.0,0.0,10500.0
+MDEM,6,a,19,Reklama tradycyjna: Głos Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,6825.0
+MDEM,6,a,20,Reklama tradycyjna: Newsy Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,2700.0
+MDEM,6,a,21,Reklama tradycyjna: Radio fakty,0.0,0.0,0.0,0.0,0.0,5880.0
+MDEM,6,a,22,Reklama tradycyjna: Fit FM,0.0,0.0,0.0,0.0,0.0,5040.0
+MDEM,6,a,23,Reklama tradycyjna: Radio city,0.0,0.0,0.0,0.0,0.0,1800.0
+MDEM,6,a,24,Uruchomienie reklamy internetowej: Informacja na portalu branżowym,0.0,0.0,0.0,0.0,0.0,3000.0
+MDEM,6,a,25,Uruchomienie reklamy internetowej: Informacja na portalu Panorama firm,0.0,0.0,0.0,0.0,0.0,3500.0
+MDEM,6,a,26,Uruchomienie reklamy internetowej: Strona www firmy,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,6,a,27,Uruchomienie reklamy internetowej: Informacje na forach internetowych,0.0,0.0,0.0,0.0,0.0,100.0
+MDEM,6,a,28,Uruchomienie reklamy internetowej: Informacja na portalu lokalnym miejscowości,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,6,a,29,Utrzymanie reklamy internetowej: Strona www firmy,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,6,a,30,Utrzymanie reklamy internetowej: Informacja na portalu Panorama firm,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,6,a,31,Utrzymanie reklamy internetowej: Informacja na portalu branżowym,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,6,a,32,Utrzymanie reklamy internetowej: Informacja na portalu lokalnym miejscowości,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,6,a,33,Utrzymanie reklamy internetowej: Informacje na forach internetowych,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,6,a,34,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,82200.0,0.0
+MDEM,6,a,35,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,15618.0
+MDEM,6,a,36,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),43400.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,a,37,Sprzedaż usługi: Step<br>(wejście jednorazowe),33210.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,a,38,Sprzedaż usługi: TBC<br>(wejście jednorazowe),42924.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,a,39,Sprzedaż usługi: TRX<br>(wejście jednorazowe),33040.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,a,40,Sprzedaż usługi: Joga<br>(wejście jednorazowe),39928.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,a,41,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),24057.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,a,42,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),109910.5,0.0,0.0,0.0,0.0,0.0
+MDEM,6,a,43,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),9384.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,a,44,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),93684.5,0.0,0.0,0.0,0.0,0.0
+MDEM,6,a,45,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),95760.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,a,46,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),7128.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,a,47,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,13830.0,0.0,0.0,0.0
+MDEM,6,a,48,Zakup zasobu od dostawcy: FullService,0.0,0.0,2800.0,0.0,0.0,0.0
+MDEM,6,a,49,Zakup zasobu od dostawcy: Traftixx,0.0,0.0,115.0,0.0,0.0,0.0
+MDEM,6,a,50,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,6,a,51,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,6,a,52,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,58.3
+MDEM,6,a,53,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,555.0
+MDEM,6,a,54,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,2145.0
+MDEM,1,Apex Fitness,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,1,Apex Fitness,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,2200.0
+MDEM,1,Apex Fitness,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,2200.0
+MDEM,1,Apex Fitness,4,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,1,Apex Fitness,5,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,6.0
+MDEM,2,Apex Fitness,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,2,Apex Fitness,2,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1000.0
+MDEM,2,Apex Fitness,3,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,125.0
+MDEM,2,Apex Fitness,4,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,220.0
+MDEM,2,Apex Fitness,5,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,2,Apex Fitness,6,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3200.0
+MDEM,2,Apex Fitness,7,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1000.0
+MDEM,2,Apex Fitness,8,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,125.0
+MDEM,2,Apex Fitness,9,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,220.0
+MDEM,2,Apex Fitness,10,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,2,Apex Fitness,11,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3200.0
+MDEM,2,Apex Fitness,12,Koszt zakupu: Zestaw ciężarków dla grupy,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,2,Apex Fitness,13,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,800.0
+MDEM,2,Apex Fitness,14,Koszt zakupu: Zestaw ciężarków dla grupy,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,2,Apex Fitness,15,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,800.0
+MDEM,2,Apex Fitness,16,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,180.0
+MDEM,2,Apex Fitness,17,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,2,Apex Fitness,18,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,180.0
+MDEM,2,Apex Fitness,19,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,2,Apex Fitness,20,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,800.0
+MDEM,2,Apex Fitness,21,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,100.0
+MDEM,2,Apex Fitness,22,Koszt zakupu: Zestaw stepów dla grupy,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,2,Apex Fitness,23,Koszt zatrudnienia: Anna Jędrzejewska,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,2,Apex Fitness,24,Koszt zatrudnienia: Marek Potocki,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,2,Apex Fitness,25,Koszt zatrudnienia: Wiktoria Karoluk,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,2,Apex Fitness,26,Koszt zatrudnienia: Grażyna Małka,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,2,Apex Fitness,27,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,19587.0,0.0
+MDEM,2,Apex Fitness,28,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,3721.53
+MDEM,2,Apex Fitness,29,Sprzedaż usługi: TBC<br>(wejście jednorazowe),17100.0,0.0,0.0,0.0,0.0,0.0
+MDEM,2,Apex Fitness,30,Sprzedaż usługi: Step<br>(wejście jednorazowe),12520.0,0.0,0.0,0.0,0.0,0.0
+MDEM,2,Apex Fitness,31,Zakup zasobu od dostawcy: FullService,0.0,0.0,832.89,0.0,0.0,0.0
+MDEM,2,Apex Fitness,32,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,2,Apex Fitness,33,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,2,Apex Fitness,34,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,44.4
+MDEM,2,Apex Fitness,35,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,128.0
+MDEM,2,Apex Fitness,36,Koszty utrzymania sprzętu,0.0,0.0,0.0,0.0,0.0,60.0
+MDEM,3,Apex Fitness,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,3,Apex Fitness,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,2200.0
+MDEM,3,Apex Fitness,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,3,Apex Fitness,4,Koszt zakupu: Wałki i piłki do rolowania,0.0,0.0,0.0,0.0,0.0,60.0
+MDEM,3,Apex Fitness,5,Koszt zakupu: Zestaw stepów dla grupy,0.0,0.0,0.0,0.0,0.0,3000.0
+MDEM,3,Apex Fitness,6,Koszt zakupu: Wałki i piłki do rolowania,0.0,0.0,0.0,0.0,0.0,60.0
+MDEM,3,Apex Fitness,7,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,3,Apex Fitness,8,Koszt zakupu: Zestaw ciężarków dla grupy,0.0,0.0,0.0,0.0,0.0,3000.0
+MDEM,3,Apex Fitness,9,Koszt zakupu: Atlas,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,3,Apex Fitness,10,Koszt zakupu: Pomost do podnoszenia ciężarów,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,3,Apex Fitness,11,Koszt zakupu: Zestaw gum Power Band,0.0,0.0,0.0,0.0,0.0,190.0
+MDEM,3,Apex Fitness,12,Koszt zakupu: Zestaw sztang,0.0,0.0,0.0,0.0,0.0,600.0
+MDEM,3,Apex Fitness,13,Koszt zakupu: Zestaw ławek do ćwiczeń,0.0,0.0,0.0,0.0,0.0,450.0
+MDEM,3,Apex Fitness,14,Koszt zakupu: Skakanki,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,3,Apex Fitness,15,Koszt zakupu: Zestaw drabinek i płotków,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,3,Apex Fitness,16,Koszt zakupu: Zestaw lin treningowych,0.0,0.0,0.0,0.0,0.0,160.0
+MDEM,3,Apex Fitness,17,Koszt zakupu: Zestaw worków treningowych,0.0,0.0,0.0,0.0,0.0,800.0
+MDEM,3,Apex Fitness,18,Koszt zakupu: Kettlebell - zestaw 16-24 kg,0.0,0.0,0.0,0.0,0.0,600.0
+MDEM,3,Apex Fitness,19,Koszt zakupu: Kettlebell - zestaw 8-12 kg,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,3,Apex Fitness,20,Koszt zakupu: Box do skoków - zestaw,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,3,Apex Fitness,21,Koszt zwolnienia Anna Jędrzejewska,0.0,0.0,0.0,0.0,0.0,1675.0
+MDEM,3,Apex Fitness,22,Koszt zwolnienia Wiktoria Karoluk,0.0,0.0,0.0,0.0,0.0,1436.0
+MDEM,3,Apex Fitness,23,Koszt zatrudnienia: Małgorzata Miś,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,3,Apex Fitness,24,Koszt zatrudnienia: Grzegorz Mruka,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,3,Apex Fitness,25,Koszt zakupu: Automat z kawą fair trade,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,3,Apex Fitness,26,Koszt zakupu: Kuchenka mikrofalowa,0.0,0.0,0.0,0.0,0.0,202.0
+MDEM,3,Apex Fitness,27,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,19895.0,0.0
+MDEM,3,Apex Fitness,28,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,3780.05
+MDEM,3,Apex Fitness,29,Sprzedaż usługi: Trening wzmacniający<br>(wejście jednorazowe),9180.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,Apex Fitness,30,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),4550.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,Apex Fitness,31,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),13635.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,Apex Fitness,32,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),40300.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,Apex Fitness,33,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),43355.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,Apex Fitness,34,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),38400.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,Apex Fitness,35,Zakup zasobu od dostawcy: FullService,0.0,0.0,2401.98,0.0,0.0,0.0
+MDEM,3,Apex Fitness,36,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,494.0,0.0,0.0,0.0
+MDEM,3,Apex Fitness,37,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,3,Apex Fitness,38,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,3,Apex Fitness,39,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,51.6
+MDEM,3,Apex Fitness,40,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,128.0
+MDEM,3,Apex Fitness,41,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,205.0
+MDEM,3,Apex Fitness,42,Koszty utrzymania sprzętu,0.0,0.0,0.0,0.0,0.0,60.0
+MDEM,4,Apex Fitness,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,4,Apex Fitness,2,Koszt zakupu: Zestaw taśm TRX dla grupy,0.0,0.0,0.0,0.0,0.0,1300.0
+MDEM,4,Apex Fitness,3,Koszt zakupu: Darmowe Wifi,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,4,Apex Fitness,4,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,19895.0,0.0
+MDEM,4,Apex Fitness,5,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,3780.05
+MDEM,4,Apex Fitness,6,Sprzedaż usługi: Trening wzmacniający<br>(wejście jednorazowe),4760.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,Apex Fitness,7,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),4480.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,Apex Fitness,8,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),700.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,Apex Fitness,9,Sprzedaż usługi: TBC<br>(wejście jednorazowe),7000.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,Apex Fitness,10,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),7200.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,Apex Fitness,11,Sprzedaż usługi: TRX<br>(wejście jednorazowe),4050.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,Apex Fitness,12,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),18600.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,Apex Fitness,13,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),17400.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,Apex Fitness,14,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),12000.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,Apex Fitness,15,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,4,Apex Fitness,16,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,4,Apex Fitness,17,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,25.2
+MDEM,4,Apex Fitness,18,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,128.0
+MDEM,4,Apex Fitness,19,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,1825.0
+MDEM,4,Apex Fitness,20,Koszty utrzymania sprzętu,0.0,0.0,0.0,0.0,0.0,60.0
+MDEM,5,Apex Fitness,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,5,Apex Fitness,2,Koszt zakupu: Zestaw pasków do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,5,Apex Fitness,3,Koszt zakupu: Zestaw kostek do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,5,Apex Fitness,4,Koszt zakupu: Zestaw kocy do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,5,Apex Fitness,5,Reklama tradycyjna: Ekrany LED,0.0,0.0,0.0,0.0,0.0,2240.0
+MDEM,5,Apex Fitness,6,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,748.0
+MDEM,5,Apex Fitness,7,Reklama tradycyjna: Super Fit (dziennik),0.0,0.0,0.0,0.0,0.0,750.0
+MDEM,5,Apex Fitness,8,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,19895.0,0.0
+MDEM,5,Apex Fitness,9,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,3780.05
+MDEM,5,Apex Fitness,10,Sprzedaż usługi: Step<br>(wejście jednorazowe),4200.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,Apex Fitness,11,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),4800.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,Apex Fitness,12,Sprzedaż usługi: Trening wzmacniający<br>(wejście jednorazowe),1870.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,Apex Fitness,13,Sprzedaż usługi: TBC<br>(wejście jednorazowe),5000.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,Apex Fitness,14,Sprzedaż usługi: Joga<br>(wejście jednorazowe),4500.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,Apex Fitness,15,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),1430.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,Apex Fitness,16,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),1500.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,Apex Fitness,17,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),225.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,Apex Fitness,18,Zakup zasobu od dostawcy: Bis,0.0,0.0,84.0,0.0,0.0,0.0
+MDEM,5,Apex Fitness,19,Zakup zasobu od dostawcy: DealTag,0.0,0.0,4169.55,0.0,0.0,0.0
+MDEM,5,Apex Fitness,20,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,5,Apex Fitness,21,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,5,Apex Fitness,22,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,31.2
+MDEM,5,Apex Fitness,23,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,128.0
+MDEM,5,Apex Fitness,24,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,1825.0
+MDEM,5,Apex Fitness,25,Koszty utrzymania sprzętu,0.0,0.0,0.0,0.0,0.0,60.0
+MDEM,6,Apex Fitness,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,6,Apex Fitness,2,Koszt zatrudnienia: Paulina Nowak,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,6,Apex Fitness,3,Koszt zatrudnienia: Arkadiusz Smoła,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,6,Apex Fitness,4,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,7700.0
+MDEM,6,Apex Fitness,5,Uruchomienie reklamy internetowej: Strona www firmy,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,6,Apex Fitness,6,Utrzymanie reklamy internetowej: Strona www firmy,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,6,Apex Fitness,7,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,29970.0,0.0
+MDEM,6,Apex Fitness,8,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,5694.3
+MDEM,6,Apex Fitness,9,Sprzedaż usługi: Trening wzmacniający<br>(wejście jednorazowe),3150.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,Apex Fitness,10,Sprzedaż usługi: TBC<br>(wejście jednorazowe),7000.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,Apex Fitness,11,Sprzedaż usługi: Step<br>(wejście jednorazowe),3600.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,Apex Fitness,12,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),3500.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,Apex Fitness,13,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),1215.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,Apex Fitness,14,Sprzedaż usługi: Joga<br>(wejście jednorazowe),3600.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,Apex Fitness,15,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),1240.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,Apex Fitness,16,Sprzedaż usługi: TRX<br>(wejście jednorazowe),3000.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,Apex Fitness,17,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),2700.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,Apex Fitness,18,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),16275.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,Apex Fitness,19,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),13050.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,Apex Fitness,20,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),9600.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,Apex Fitness,21,Zakup zasobu od dostawcy: FullService,0.0,0.0,648.0,0.0,0.0,0.0
+MDEM,6,Apex Fitness,22,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,6,Apex Fitness,23,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,6,Apex Fitness,24,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,33.6
+MDEM,6,Apex Fitness,25,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,192.0
+MDEM,6,Apex Fitness,26,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,1825.0
+MDEM,6,Apex Fitness,27,Koszty utrzymania sprzętu,0.0,0.0,0.0,0.0,0.0,60.0
+MDEM,1,B,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,1,B,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,3000.0
+MDEM,1,B,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,3000.0
+MDEM,1,B,4,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,1,B,5,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,6.0
+MDEM,2,B,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,2,B,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,2,B,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,2,B,4,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,2,B,5,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,2,B,6,Koszt zakupu: Zestaw stepów dla grupy,0.0,0.0,0.0,0.0,0.0,3500.0
+MDEM,2,B,7,Koszt zakupu: Zestaw ciężarków dla grupy,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,2,B,8,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,2,B,9,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,2,B,10,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+MDEM,2,B,11,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,2,B,12,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,2,B,13,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,2,B,14,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,2,B,15,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,2,B,16,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,2,B,17,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,2,B,18,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,2,B,19,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,2,B,20,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,2,B,21,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,2,B,22,Koszt zatrudnienia: Małgorzata Miś,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,2,B,23,Koszt zatrudnienia: Michał Mroczkowski,0.0,0.0,0.0,0.0,0.0,600.0
+MDEM,2,B,24,Koszt zatrudnienia: Edyta Tarnowska,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,2,B,25,Koszt zatrudnienia: Paulina Nowak,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,2,B,26,Koszt zatrudnienia: Małgorzata Tytus,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,2,B,27,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,26600.0,0.0
+MDEM,2,B,28,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,5054.0
+MDEM,2,B,29,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),31846.5,0.0,0.0,0.0,0.0,0.0
+MDEM,2,B,30,Sprzedaż usługi: TBC<br>(wejście jednorazowe),38600.0,0.0,0.0,0.0,0.0,0.0
+MDEM,2,B,31,Sprzedaż usługi: Step<br>(wejście jednorazowe),22860.0,0.0,0.0,0.0,0.0,0.0
+MDEM,2,B,32,Zakup zasobu od dostawcy: FullService,0.0,0.0,825.0,0.0,0.0,0.0
+MDEM,2,B,33,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,3245.0,0.0,0.0,0.0
+MDEM,2,B,34,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,2,B,35,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,2,B,36,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,43.2
+MDEM,2,B,37,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,160.0
+MDEM,3,B,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,3,B,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,2200.0
+MDEM,3,B,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,2200.0
+MDEM,3,B,4,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,3,B,5,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,3,B,6,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,3,B,7,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,3,B,8,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,3,B,9,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,3,B,10,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,3,B,11,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,3,B,12,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,3,B,13,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,3,B,14,Koszt zakupu: Atlas,0.0,0.0,0.0,0.0,0.0,3500.0
+MDEM,3,B,15,Koszt zakupu: Kettlebell - zestaw 8-12 kg,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,3,B,16,Koszt zakupu: Kettlebell - zestaw 16-24 kg,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,3,B,17,Koszt zakupu: Pomost do podnoszenia ciężarów,0.0,0.0,0.0,0.0,0.0,5500.0
+MDEM,3,B,18,Koszt zakupu: Zestaw gum Power Band,0.0,0.0,0.0,0.0,0.0,230.0
+MDEM,3,B,19,Koszt zakupu: Zestaw sztang,0.0,0.0,0.0,0.0,0.0,900.0
+MDEM,3,B,20,Koszt zakupu: Zestaw ławek do ćwiczeń,0.0,0.0,0.0,0.0,0.0,600.0
+MDEM,3,B,21,Koszt zakupu: Box do skoków - zestaw,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,3,B,22,Koszt zakupu: Kettlebell - zestaw 16-24 kg,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,3,B,23,Koszt zakupu: Kettlebell - zestaw 8-12 kg,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,3,B,24,Koszt zakupu: Skakanki,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,3,B,25,Koszt zakupu: Zestaw drabinek i płotków,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,3,B,26,Koszt zakupu: Zestaw lin treningowych,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,3,B,27,Koszt zakupu: Zestaw worków treningowych,0.0,0.0,0.0,0.0,0.0,1000.0
+MDEM,3,B,28,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,3,B,29,Koszt zakupu: Zestaw kocy do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,900.0
+MDEM,3,B,30,Koszt zakupu: Zestaw kostek do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,3,B,31,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,3,B,32,Koszt zakupu: Zestaw pasków do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,3,B,33,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+MDEM,3,B,34,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,3,B,35,Koszt zakupu: Zestaw kocy do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,900.0
+MDEM,3,B,36,Koszt zakupu: Zestaw kostek do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,3,B,37,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,3,B,38,Koszt zakupu: Zestaw pasków do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,3,B,39,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+MDEM,3,B,40,Koszt zatrudnienia: Arkadiusz Rak,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,3,B,41,Koszt zatrudnienia: Katarzyna Prus,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,3,B,42,Koszt zatrudnienia: Grażyna Małka,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,3,B,43,Koszt zatrudnienia: Krzysztof Woś,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,3,B,44,Koszt zatrudnienia: Marzena Mazur,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,3,B,45,Bonus dla pracownika: Małgorzata Miś,0.0,0.0,0.0,0.0,500.0,0.0
+MDEM,3,B,46,Bonus dla pracownika: Michał Mroczkowski,0.0,0.0,0.0,0.0,500.0,0.0
+MDEM,3,B,47,Bonus dla pracownika: Paulina Nowak,0.0,0.0,0.0,0.0,500.0,0.0
+MDEM,3,B,48,Bonus dla pracownika: Edyta Tarnowska,0.0,0.0,0.0,0.0,500.0,0.0
+MDEM,3,B,49,Bonus dla pracownika: Małgorzata Tytus,0.0,0.0,0.0,0.0,500.0,0.0
+MDEM,3,B,50,Koszt zakupu: Automat z kawą fair trade,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,3,B,51,Koszt zakupu: Kuchenka mikrofalowa,0.0,0.0,0.0,0.0,0.0,202.0
+MDEM,3,B,52,Koszt zakupu: Stojak na rowery,0.0,0.0,0.0,0.0,0.0,1000.0
+MDEM,3,B,53,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,55200.0,0.0
+MDEM,3,B,54,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,10488.0
+MDEM,3,B,55,Sprzedaż usługi: TBC<br>(wejście jednorazowe),38160.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,B,56,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),37100.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,B,57,Sprzedaż usługi: Joga<br>(wejście jednorazowe),40404.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,B,58,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),98843.5,0.0,0.0,0.0,0.0,0.0
+MDEM,3,B,59,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),87391.5,0.0,0.0,0.0,0.0,0.0
+MDEM,3,B,60,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),86240.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,B,61,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,9914.4,0.0,0.0,0.0
+MDEM,3,B,62,Zakup zasobu od dostawcy: FullService,0.0,0.0,2427.0,0.0,0.0,0.0
+MDEM,3,B,63,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,3,B,64,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,3,B,65,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,79.2
+MDEM,3,B,66,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,320.0
+MDEM,3,B,67,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,205.0
+MDEM,4,B,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,4,B,2,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,4,B,3,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,4,B,4,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,4,B,5,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,4,B,6,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,4,B,7,Koszt zakupu: Zestaw ciężarków dla grupy,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,4,B,8,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,4,B,9,Koszt zakupu: Zestaw taśm TRX dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+MDEM,4,B,10,Koszt zatrudnienia: Marek Potocki,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,4,B,11,Koszt zatrudnienia: Arkadiusz Smoła,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,4,B,12,Koszt zakupu: Darmowe Wifi,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,4,B,13,Koszt zakupu: Klimatyzacja,0.0,0.0,0.0,0.0,0.0,3000.0
+MDEM,4,B,14,Koszt zakupu: Fotel do masażu,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,4,B,15,Koszt zakupu udogodnień: Roślinność do biura,0.0,0.0,0.0,0.0,0.0,1100.0
+MDEM,4,B,16,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,65200.0,0.0
+MDEM,4,B,17,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,12388.0
+MDEM,4,B,18,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),35770.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,B,19,Sprzedaż usługi: TBC<br>(wejście jednorazowe),35070.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,B,20,Sprzedaż usługi: Step<br>(wejście jednorazowe),25956.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,B,21,Sprzedaż usługi: Joga<br>(wejście jednorazowe),34818.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,B,22,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),23719.5,0.0,0.0,0.0,0.0,0.0
+MDEM,4,B,23,Sprzedaż usługi: TRX<br>(wejście jednorazowe),26250.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,B,24,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),95263.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,B,25,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),81200.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,B,26,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),82992.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,B,27,Zakup zasobu od dostawcy: FullService,0.0,0.0,12028.0,0.0,0.0,0.0
+MDEM,4,B,28,Zakup zasobu od dostawcy: Traftixx,0.0,0.0,1850.0,0.0,0.0,0.0
+MDEM,4,B,29,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,4,B,30,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,4,B,31,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,38.4
+MDEM,4,B,32,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,384.0
+MDEM,4,B,33,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,1935.0
+MDEM,5,B,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,5,B,2,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,5,B,3,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,5,B,4,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,5,B,5,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,5,B,6,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,5,B,7,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,5,B,8,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,5,B,9,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,5,B,10,Koszt zakupu: Wałki i piłki do rolowania,0.0,0.0,0.0,0.0,0.0,90.0
+MDEM,5,B,11,Koszt zatrudnienia: Anna Jędrzejewska,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,5,B,12,Koszt zatrudnienia: Dawid Szymański,0.0,0.0,0.0,0.0,0.0,600.0
+MDEM,5,B,13,Koszt zatrudnienia: Marek Kopeć,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,5,B,14,Koszt zakupu: Automat z napojami dla klientów,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,5,B,15,Koszt zakupu: Fotele w strefie klienta,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,5,B,16,Koszt zakupu: Telewizor w strefie klienta,0.0,0.0,0.0,0.0,0.0,2300.0
+MDEM,5,B,17,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,3080.0
+MDEM,5,B,18,Reklama tradycyjna: Ekrany LED,0.0,0.0,0.0,0.0,0.0,5390.0
+MDEM,5,B,19,Reklama tradycyjna: Billboard (tradycyjny),0.0,0.0,0.0,0.0,0.0,3850.0
+MDEM,5,B,20,Reklama tradycyjna: Newsy Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,5600.0
+MDEM,5,B,21,Reklama tradycyjna: Głos Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,7312.5
+MDEM,5,B,22,Reklama tradycyjna: Super Fit (dziennik),0.0,0.0,0.0,0.0,0.0,11550.0
+MDEM,5,B,23,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,80700.0,0.0
+MDEM,5,B,24,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,15333.0
+MDEM,5,B,25,Sprzedaż usługi: TBC<br>(wejście jednorazowe),51975.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,B,26,Sprzedaż usługi: Step<br>(wejście jednorazowe),31864.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,B,27,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),11760.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,B,28,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),36365.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,B,29,Sprzedaż usługi: Joga<br>(wejście jednorazowe),36456.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,B,30,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),27072.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,B,31,Sprzedaż usługi: TRX<br>(wejście jednorazowe),29470.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,B,32,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),120869.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,B,33,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),87822.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,B,34,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),92512.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,B,35,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,14855.0,0.0,0.0,0.0
+MDEM,5,B,36,Zakup zasobu od dostawcy: FullService,0.0,0.0,3340.0,0.0,0.0,0.0
+MDEM,5,B,37,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,5,B,38,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,5,B,39,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,48.0
+MDEM,5,B,40,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,480.0
+MDEM,5,B,41,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,2145.0
+MDEM,6,B,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,6,B,2,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,2200.0
+MDEM,6,B,3,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,6,B,4,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,6,B,5,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,6,B,6,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,6,B,7,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,6,B,8,Koszt zakupu: Zestaw stepów dla grupy,0.0,0.0,0.0,0.0,0.0,3500.0
+MDEM,6,B,9,Koszt zakupu: Kettlebell - zestaw 16-24 kg,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,6,B,10,Koszt zakupu: Kettlebell - zestaw 8-12 kg,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,6,B,11,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,6,B,12,Koszt zakupu: Wałki i piłki do rolowania,0.0,0.0,0.0,0.0,0.0,90.0
+MDEM,6,B,13,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,6,B,14,Koszt zakupu: Wałki i piłki do rolowania,0.0,0.0,0.0,0.0,0.0,90.0
+MDEM,6,B,15,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,6,B,16,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+MDEM,6,B,17,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+MDEM,6,B,18,Koszt zatrudnienia: Grzegorz Krokus,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,6,B,19,Koszt zatrudnienia: Renata Gałan,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,6,B,20,Koszt zatrudnienia: Grzegorz Mruka,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,6,B,21,Koszt zatrudnienia: Katarzyna Dziura,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,6,B,22,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,3080.0
+MDEM,6,B,23,Reklama tradycyjna: Ekrany LED,0.0,0.0,0.0,0.0,0.0,7350.0
+MDEM,6,B,24,Reklama tradycyjna: Billboard (tradycyjny),0.0,0.0,0.0,0.0,0.0,3850.0
+MDEM,6,B,25,Reklama tradycyjna: Super Fit (dziennik),0.0,0.0,0.0,0.0,0.0,10500.0
+MDEM,6,B,26,Reklama tradycyjna: Głos Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,6825.0
+MDEM,6,B,27,Reklama tradycyjna: Newsy Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,2700.0
+MDEM,6,B,28,Reklama tradycyjna: Radio fakty,0.0,0.0,0.0,0.0,0.0,7000.0
+MDEM,6,B,29,Reklama tradycyjna: Fit FM,0.0,0.0,0.0,0.0,0.0,5040.0
+MDEM,6,B,30,Reklama tradycyjna: Radio city,0.0,0.0,0.0,0.0,0.0,2700.0
+MDEM,6,B,31,Uruchomienie reklamy internetowej: Strona www firmy,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,6,B,32,Uruchomienie reklamy internetowej: Informacja na portalu branżowym,0.0,0.0,0.0,0.0,0.0,3000.0
+MDEM,6,B,33,Uruchomienie reklamy internetowej: Informacja na portalu Panorama firm,0.0,0.0,0.0,0.0,0.0,3500.0
+MDEM,6,B,34,Uruchomienie reklamy internetowej: Profil na Facebook,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,6,B,35,Uruchomienie reklamy internetowej: Informacja na portalu lokalnym miejscowości,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,6,B,36,Uruchomienie reklamy internetowej: Informacje na forach internetowych,0.0,0.0,0.0,0.0,0.0,100.0
+MDEM,6,B,37,Utrzymanie reklamy internetowej: Strona www firmy,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,6,B,38,Utrzymanie reklamy internetowej: Profil na Facebook,0.0,0.0,0.0,0.0,0.0,1000.0
+MDEM,6,B,39,Utrzymanie reklamy internetowej: Informacja na portalu Panorama firm,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,6,B,40,Utrzymanie reklamy internetowej: Informacja na portalu branżowym,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,6,B,41,Utrzymanie reklamy internetowej: Informacja na portalu lokalnym miejscowości,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,6,B,42,Utrzymanie reklamy internetowej: Informacje na forach internetowych,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,6,B,43,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,100900.0,0.0
+MDEM,6,B,44,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,19171.0
+MDEM,6,B,45,Sprzedaż usługi: TBC<br>(wejście jednorazowe),53060.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,B,46,Sprzedaż usługi: Step<br>(wejście jednorazowe),36176.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,B,47,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),13335.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,B,48,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),11375.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,B,49,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),43400.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,B,50,Sprzedaż usługi: Joga<br>(wejście jednorazowe),44688.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,B,51,Sprzedaż usługi: TRX<br>(wejście jednorazowe),33040.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,B,52,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),25568.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,B,53,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),110417.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,B,54,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),94146.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,B,55,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),95760.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,B,56,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,13830.0,0.0,0.0,0.0
+MDEM,6,B,57,Zakup zasobu od dostawcy: FullService,0.0,0.0,2974.0,0.0,0.0,0.0
+MDEM,6,B,58,Zakup zasobu od dostawcy: Traftixx,0.0,0.0,230.0,0.0,0.0,0.0
+MDEM,6,B,59,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,6,B,60,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,6,B,61,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,74.4
+MDEM,6,B,62,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,608.0
+MDEM,6,B,63,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,2145.0
+MDEM,1,SEXY Boiler,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,1,SEXY Boiler,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,1,SEXY Boiler,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,1,SEXY Boiler,4,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,1,SEXY Boiler,5,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,6.0
+MDEM,2,SEXY Boiler,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,2,SEXY Boiler,2,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,2,SEXY Boiler,3,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,2,SEXY Boiler,4,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,2,SEXY Boiler,5,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,2,SEXY Boiler,6,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,2,SEXY Boiler,7,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,2,SEXY Boiler,8,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+MDEM,2,SEXY Boiler,9,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,2,SEXY Boiler,10,Koszt zakupu: Zestaw ciężarków dla grupy,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,2,SEXY Boiler,11,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,2,SEXY Boiler,12,Koszt zakupu: Zestaw stepów dla grupy,0.0,0.0,0.0,0.0,0.0,3500.0
+MDEM,2,SEXY Boiler,13,Koszt zatrudnienia: Edyta Tarnowska,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,2,SEXY Boiler,14,Koszt zatrudnienia: Małgorzata Miś,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,2,SEXY Boiler,15,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,10700.0,0.0
+MDEM,2,SEXY Boiler,16,Sprzedaż usługi: Step<br>(wejście jednorazowe),17248.0,0.0,0.0,0.0,0.0,0.0
+MDEM,2,SEXY Boiler,17,Sprzedaż usługi: TBC<br>(wejście jednorazowe),20400.0,0.0,0.0,0.0,0.0,0.0
+MDEM,2,SEXY Boiler,18,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),12402.0,0.0,0.0,0.0,0.0,0.0
+MDEM,2,SEXY Boiler,19,Zakup zasobu od dostawcy: FullService,0.0,0.0,330.0,0.0,0.0,0.0
+MDEM,2,SEXY Boiler,20,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,1180.0,0.0,0.0,0.0
+MDEM,2,SEXY Boiler,21,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,2,SEXY Boiler,22,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,2,SEXY Boiler,23,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,27.6
+MDEM,2,SEXY Boiler,24,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,20.0
+MDEM,3,SEXY Boiler,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,3,SEXY Boiler,2,Koszt zakupu: Zestaw kocy do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,900.0
+MDEM,3,SEXY Boiler,3,Koszt zakupu: Zestaw kostek do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,3,SEXY Boiler,4,Koszt zakupu: Zestaw pasków do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,3,SEXY Boiler,5,Koszt zakupu: Box do skoków - zestaw,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,3,SEXY Boiler,6,Koszt zakupu: Skakanki,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,3,SEXY Boiler,7,Koszt zakupu: Zestaw drabinek i płotków,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,3,SEXY Boiler,8,Koszt zakupu: Zestaw lin treningowych,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,3,SEXY Boiler,9,Koszt zakupu: Zestaw worków treningowych,0.0,0.0,0.0,0.0,0.0,1000.0
+MDEM,3,SEXY Boiler,10,Koszt zakupu: Atlas,0.0,0.0,0.0,0.0,0.0,3500.0
+MDEM,3,SEXY Boiler,11,Koszt zakupu: Kettlebell - zestaw 16-24 kg,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,3,SEXY Boiler,12,Koszt zakupu: Kettlebell - zestaw 8-12 kg,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,3,SEXY Boiler,13,Koszt zakupu: Pomost do podnoszenia ciężarów,0.0,0.0,0.0,0.0,0.0,5500.0
+MDEM,3,SEXY Boiler,14,Koszt zakupu: Zestaw gum Power Band,0.0,0.0,0.0,0.0,0.0,230.0
+MDEM,3,SEXY Boiler,15,Koszt zakupu: Zestaw sztang,0.0,0.0,0.0,0.0,0.0,900.0
+MDEM,3,SEXY Boiler,16,Koszt zakupu: Zestaw ławek do ćwiczeń,0.0,0.0,0.0,0.0,0.0,600.0
+MDEM,3,SEXY Boiler,17,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,3,SEXY Boiler,18,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,3,SEXY Boiler,19,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,3,SEXY Boiler,20,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,3,SEXY Boiler,21,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,3,SEXY Boiler,22,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,3,SEXY Boiler,23,Koszt zatrudnienia: Małgorzata Tytus,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,3,SEXY Boiler,24,Koszt zatrudnienia: Arkadiusz Rak,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,3,SEXY Boiler,25,Koszt zatrudnienia: Michał Mroczkowski,0.0,0.0,0.0,0.0,0.0,600.0
+MDEM,3,SEXY Boiler,26,Bonus dla pracownika: Małgorzata Miś,0.0,0.0,0.0,0.0,500.0,0.0
+MDEM,3,SEXY Boiler,27,Bonus dla pracownika: Edyta Tarnowska,0.0,0.0,0.0,0.0,500.0,0.0
+MDEM,3,SEXY Boiler,28,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,28201.0,0.0
+MDEM,3,SEXY Boiler,29,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),97554.58,0.0,0.0,0.0,0.0,0.0
+MDEM,3,SEXY Boiler,30,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),84103.5,0.0,0.0,0.0,0.0,0.0
+MDEM,3,SEXY Boiler,31,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),80073.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,SEXY Boiler,32,Sprzedaż usługi: TBC<br>(wejście jednorazowe),20605.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,SEXY Boiler,33,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),18525.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,SEXY Boiler,34,Sprzedaż usługi: Joga<br>(wejście jednorazowe),20547.56,0.0,0.0,0.0,0.0,0.0
+MDEM,3,SEXY Boiler,35,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,5508.0,0.0,0.0,0.0
+MDEM,3,SEXY Boiler,36,Zakup zasobu od dostawcy: FullService,0.0,0.0,1506.0,0.0,0.0,0.0
+MDEM,3,SEXY Boiler,37,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,3,SEXY Boiler,38,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,3,SEXY Boiler,39,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,46.8
+MDEM,3,SEXY Boiler,40,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,4,SEXY Boiler,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,20.0
+MDEM,4,SEXY Boiler,2,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,4,SEXY Boiler,3,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,4,SEXY Boiler,4,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,4,SEXY Boiler,5,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,4,SEXY Boiler,6,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,4,SEXY Boiler,7,Koszt zakupu: Zestaw pasków do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,4,SEXY Boiler,8,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,4,SEXY Boiler,9,Koszt zakupu: Zestaw kostek do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,4,SEXY Boiler,10,Koszt zakupu: Zestaw kocy do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,900.0
+MDEM,4,SEXY Boiler,11,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,4,SEXY Boiler,12,Koszt zakupu: Zestaw taśm TRX dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+MDEM,4,SEXY Boiler,13,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,4,SEXY Boiler,14,Koszt zatrudnienia: Dawid Szymański,0.0,0.0,0.0,0.0,0.0,600.0
+MDEM,4,SEXY Boiler,15,Koszt zatrudnienia: Grażyna Małka,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,4,SEXY Boiler,16,Koszt zakupu: Automat z kawą fair trade,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,4,SEXY Boiler,17,Koszt zakupu: Stojak na rowery,0.0,0.0,0.0,0.0,0.0,1000.0
+MDEM,4,SEXY Boiler,18,Koszt zakupu: Klimatyzacja,0.0,0.0,0.0,0.0,0.0,3000.0
+MDEM,4,SEXY Boiler,19,Koszt zakupu: Kuchenka mikrofalowa,0.0,0.0,0.0,0.0,0.0,202.0
+MDEM,4,SEXY Boiler,20,Koszt zakupu: Darmowe Wifi,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,4,SEXY Boiler,21,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,37610.0,0.0
+MDEM,4,SEXY Boiler,22,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),22695.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,SEXY Boiler,23,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),95263.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,SEXY Boiler,24,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),81200.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,SEXY Boiler,25,Sprzedaż usługi: Joga<br>(wejście jednorazowe),20280.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,SEXY Boiler,26,Sprzedaż usługi: TBC<br>(wejście jednorazowe),18720.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,SEXY Boiler,27,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),65520.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,SEXY Boiler,28,Sprzedaż usługi: Step<br>(wejście jednorazowe),16800.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,SEXY Boiler,29,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),13440.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,SEXY Boiler,30,Sprzedaż usługi: TRX<br>(wejście jednorazowe),13020.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,SEXY Boiler,31,Zakup zasobu od dostawcy: FullService,0.0,0.0,7433.5,0.0,0.0,0.0
+MDEM,4,SEXY Boiler,32,Zakup zasobu od dostawcy: Traftixx,0.0,0.0,925.0,0.0,0.0,0.0
+MDEM,4,SEXY Boiler,33,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,4,SEXY Boiler,34,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,4,SEXY Boiler,35,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,43.2
+MDEM,4,SEXY Boiler,36,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,70.0
+MDEM,4,SEXY Boiler,37,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,1925.0
+MDEM,5,SEXY Boiler,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,20.0
+MDEM,5,SEXY Boiler,2,Koszt zakupu: Wałki i piłki do rolowania,0.0,0.0,0.0,0.0,0.0,90.0
+MDEM,5,SEXY Boiler,3,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+MDEM,5,SEXY Boiler,4,Koszt zakupu: Box do skoków - zestaw,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,5,SEXY Boiler,5,Koszt zakupu: Skakanki,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,5,SEXY Boiler,6,Koszt zakupu: Zestaw lin treningowych,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,5,SEXY Boiler,7,Koszt zakupu: Zestaw drabinek i płotków,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,5,SEXY Boiler,8,Koszt zakupu: Zestaw worków treningowych,0.0,0.0,0.0,0.0,0.0,1000.0
+MDEM,5,SEXY Boiler,9,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,5,SEXY Boiler,10,Koszt zakupu: Zestaw kocy do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,900.0
+MDEM,5,SEXY Boiler,11,Koszt zakupu: Zestaw kostek do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,5,SEXY Boiler,12,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,5,SEXY Boiler,13,Koszt zakupu: Zestaw pasków do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,5,SEXY Boiler,14,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,5,SEXY Boiler,15,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,5,SEXY Boiler,16,Koszt zatrudnienia: Marek Kopeć,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,5,SEXY Boiler,17,Koszt zatrudnienia: Katarzyna Prus,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,5,SEXY Boiler,18,Koszt zatrudnienia: Paulina Nowak,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,5,SEXY Boiler,19,Koszt zatrudnienia: Arkadiusz Smoła,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,5,SEXY Boiler,20,Bonus dla pracownika: Dawid Szymański,0.0,0.0,0.0,0.0,200.0,0.0
+MDEM,5,SEXY Boiler,21,Bonus dla pracownika: Małgorzata Miś,0.0,0.0,0.0,0.0,200.0,0.0
+MDEM,5,SEXY Boiler,22,Bonus dla pracownika: Arkadiusz Rak,0.0,0.0,0.0,0.0,200.0,0.0
+MDEM,5,SEXY Boiler,23,Bonus dla pracownika: Michał Mroczkowski,0.0,0.0,0.0,0.0,200.0,0.0
+MDEM,5,SEXY Boiler,24,Bonus dla pracownika: Edyta Tarnowska,0.0,0.0,0.0,0.0,200.0,0.0
+MDEM,5,SEXY Boiler,25,Bonus dla pracownika: Małgorzata Tytus,0.0,0.0,0.0,0.0,200.0,0.0
+MDEM,5,SEXY Boiler,26,Bonus dla pracownika: Grażyna Małka,0.0,0.0,0.0,0.0,200.0,0.0
+MDEM,5,SEXY Boiler,27,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,3080.0
+MDEM,5,SEXY Boiler,28,Reklama tradycyjna: Super Fit (dziennik),0.0,0.0,0.0,0.0,0.0,7350.0
+MDEM,5,SEXY Boiler,29,Reklama tradycyjna: Newsy Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,2700.0
+MDEM,5,SEXY Boiler,30,Reklama tradycyjna: Billboard (tradycyjny),0.0,0.0,0.0,0.0,0.0,3850.0
+MDEM,5,SEXY Boiler,31,Reklama tradycyjna: Ekrany LED,0.0,0.0,0.0,0.0,0.0,2240.0
+MDEM,5,SEXY Boiler,32,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,58210.0,0.0
+MDEM,5,SEXY Boiler,33,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),29749.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,SEXY Boiler,34,Sprzedaż usługi: TBC<br>(wejście jednorazowe),34452.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,SEXY Boiler,35,Sprzedaż usługi: Joga<br>(wejście jednorazowe),31416.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,SEXY Boiler,36,Sprzedaż usługi: TRX<br>(wejście jednorazowe),24804.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,SEXY Boiler,37,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),7956.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,SEXY Boiler,38,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),7320.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,SEXY Boiler,39,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),20304.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,SEXY Boiler,40,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),74907.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,SEXY Boiler,41,Sprzedaż usługi: Step<br>(wejście jednorazowe),18440.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,SEXY Boiler,42,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),68544.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,SEXY Boiler,43,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),68045.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,SEXY Boiler,44,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,7427.5,0.0,0.0,0.0
+MDEM,5,SEXY Boiler,45,Zakup zasobu od dostawcy: FullService,0.0,0.0,1678.0,0.0,0.0,0.0
+MDEM,5,SEXY Boiler,46,Zakup zasobu od dostawcy: DealTag,0.0,0.0,115.0,0.0,0.0,0.0
+MDEM,5,SEXY Boiler,47,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,5,SEXY Boiler,48,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,5,SEXY Boiler,49,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,60.0
+MDEM,5,SEXY Boiler,50,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,110.0
+MDEM,5,SEXY Boiler,51,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,1925.0
+MDEM,6,SEXY Boiler,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,20.0
+MDEM,6,SEXY Boiler,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,2200.0
+MDEM,6,SEXY Boiler,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,3000.0
+MDEM,6,SEXY Boiler,4,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+MDEM,6,SEXY Boiler,5,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,6,SEXY Boiler,6,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+MDEM,6,SEXY Boiler,7,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,6,SEXY Boiler,8,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,6,SEXY Boiler,9,Koszt zakupu: Kettlebell - zestaw 16-24 kg,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,6,SEXY Boiler,10,Koszt zakupu: Kettlebell - zestaw 8-12 kg,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,6,SEXY Boiler,11,Koszt zakupu: Automat z napojami dla klientów,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,6,SEXY Boiler,12,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,3080.0
+MDEM,6,SEXY Boiler,13,Reklama tradycyjna: Newsy Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,5600.0
+MDEM,6,SEXY Boiler,14,Reklama tradycyjna: Super Fit (dziennik),0.0,0.0,0.0,0.0,0.0,3600.0
+MDEM,6,SEXY Boiler,15,Reklama tradycyjna: Radio city,0.0,0.0,0.0,0.0,0.0,3360.0
+MDEM,6,SEXY Boiler,16,Reklama tradycyjna: Ekrany LED,0.0,0.0,0.0,0.0,0.0,5390.0
+MDEM,6,SEXY Boiler,17,Reklama tradycyjna: Billboard (tradycyjny),0.0,0.0,0.0,0.0,0.0,3850.0
+MDEM,6,SEXY Boiler,18,Uruchomienie reklamy internetowej: Strona www firmy,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,6,SEXY Boiler,19,Uruchomienie reklamy internetowej: Informacja na portalu branżowym,0.0,0.0,0.0,0.0,0.0,3000.0
+MDEM,6,SEXY Boiler,20,Uruchomienie reklamy internetowej: Informacje na forach internetowych,0.0,0.0,0.0,0.0,0.0,100.0
+MDEM,6,SEXY Boiler,21,Uruchomienie reklamy internetowej: Informacja na portalu lokalnym miejscowości,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,6,SEXY Boiler,22,Utrzymanie reklamy internetowej: Strona www firmy,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,6,SEXY Boiler,23,Utrzymanie reklamy internetowej: Informacja na portalu branżowym,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,6,SEXY Boiler,24,Utrzymanie reklamy internetowej: Informacja na portalu lokalnym miejscowości,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,6,SEXY Boiler,25,Utrzymanie reklamy internetowej: Informacje na forach internetowych,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,6,SEXY Boiler,26,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,58210.0,0.0
+MDEM,6,SEXY Boiler,27,Sprzedaż usługi: Joga<br>(wejście jednorazowe),31584.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,SEXY Boiler,28,Sprzedaż usługi: TBC<br>(wejście jednorazowe),31490.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,SEXY Boiler,29,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),26532.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,SEXY Boiler,30,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),7906.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,SEXY Boiler,31,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),87885.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,SEXY Boiler,32,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),74907.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,SEXY Boiler,33,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),76608.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,SEXY Boiler,34,Sprzedaż usługi: TRX<br>(wejście jednorazowe),20196.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,SEXY Boiler,35,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),5888.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,SEXY Boiler,36,Sprzedaż usługi: Step<br>(wejście jednorazowe),18533.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,SEXY Boiler,37,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),15179.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,SEXY Boiler,38,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,6915.0,0.0,0.0,0.0
+MDEM,6,SEXY Boiler,39,Zakup zasobu od dostawcy: FullService,0.0,0.0,1458.0,0.0,0.0,0.0
+MDEM,6,SEXY Boiler,40,Zakup zasobu od dostawcy: Traftixx,0.0,0.0,46.0,0.0,0.0,0.0
+MDEM,6,SEXY Boiler,41,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,6,SEXY Boiler,42,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,6,SEXY Boiler,43,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,52.8
+MDEM,6,SEXY Boiler,44,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,110.0
+MDEM,6,SEXY Boiler,45,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,2125.0
+MDEM,1,vela studio,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,1,vela studio,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,1000.0
+MDEM,1,vela studio,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,1800.0
+MDEM,1,vela studio,4,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,1,vela studio,5,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,6.0
+MDEM,2,vela studio,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,2,vela studio,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,2200.0
+MDEM,2,vela studio,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,2200.0
+MDEM,2,vela studio,4,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3200.0
+MDEM,2,vela studio,5,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,2,vela studio,6,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,2,vela studio,7,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,2,vela studio,8,Koszt zakupu: Zestaw stepów dla grupy,0.0,0.0,0.0,0.0,0.0,3500.0
+MDEM,2,vela studio,9,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,2,vela studio,10,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,220.0
+MDEM,2,vela studio,11,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,180.0
+MDEM,2,vela studio,12,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+MDEM,2,vela studio,13,Koszt zatrudnienia: Grażyna Małka,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,2,vela studio,14,Koszt zatrudnienia: Małgorzata Miś,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,2,vela studio,15,Koszt zatrudnienia: Arkadiusz Smoła,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,2,vela studio,16,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,14607.0,0.0
+MDEM,2,vela studio,17,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,2775.33
+MDEM,2,vela studio,18,Sprzedaż usługi: Step<br>(wejście jednorazowe),3072.0,0.0,0.0,0.0,0.0,0.0
+MDEM,2,vela studio,19,Zakup zasobu od dostawcy: FullService,0.0,0.0,137.32,0.0,0.0,0.0
+MDEM,2,vela studio,20,Koszt zwrotu zasobów do dostawcy:  FullService,0.0,0.0,0.0,0.0,0.0,6.8
+MDEM,2,vela studio,21,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,52.0,0.0,0.0,0.0
+MDEM,2,vela studio,22,Koszt zwrotu zasobów do dostawcy:  OfficeShop,0.0,0.0,0.0,0.0,0.0,10.4
+MDEM,2,vela studio,23,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,2,vela studio,24,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,2,vela studio,25,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,30.0
+MDEM,2,vela studio,26,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,96.0
+MDEM,3,vela studio,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,3,vela studio,2,Koszt zakupu: Atlas,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,3,vela studio,3,Koszt zakupu: Pomost do podnoszenia ciężarów,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,3,vela studio,4,Koszt zakupu: Zestaw gum Power Band,0.0,0.0,0.0,0.0,0.0,190.0
+MDEM,3,vela studio,5,Koszt zakupu: Zestaw ławek do ćwiczeń,0.0,0.0,0.0,0.0,0.0,450.0
+MDEM,3,vela studio,6,Koszt zakupu: Box do skoków - zestaw,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,3,vela studio,7,Koszt zakupu: Skakanki,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,3,vela studio,8,Koszt zakupu: Zestaw drabinek i płotków,0.0,0.0,0.0,0.0,0.0,350.0
+MDEM,3,vela studio,9,Koszt zakupu: Zestaw lin treningowych,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,3,vela studio,10,Koszt zakupu: Zestaw worków treningowych,0.0,0.0,0.0,0.0,0.0,800.0
+MDEM,3,vela studio,11,Koszt zakupu: Kettlebell - zestaw 16-24 kg,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,3,vela studio,12,Koszt zakupu: Kettlebell - zestaw 8-12 kg,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,3,vela studio,13,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,220.0
+MDEM,3,vela studio,14,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,3,vela studio,15,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,180.0
+MDEM,3,vela studio,16,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,3,vela studio,17,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3200.0
+MDEM,3,vela studio,18,Koszt zakupu: Zestaw sztang,0.0,0.0,0.0,0.0,0.0,600.0
+MDEM,3,vela studio,19,Koszt zatrudnienia: Edyta Tarnowska,0.0,0.0,0.0,0.0,0.0,400.0
+MDEM,3,vela studio,20,Koszt zakupu: Automat z kawą fair trade,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,3,vela studio,21,Koszt zakupu: Kuchenka mikrofalowa,0.0,0.0,0.0,0.0,0.0,202.0
+MDEM,3,vela studio,22,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,19414.0,0.0
+MDEM,3,vela studio,23,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,3688.66
+MDEM,3,vela studio,24,Sprzedaż usługi: Step<br>(wejście jednorazowe),8800.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,vela studio,25,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),8400.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,vela studio,26,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),42750.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,vela studio,27,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),21000.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,vela studio,28,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),16275.0,0.0,0.0,0.0,0.0,0.0
+MDEM,3,vela studio,29,Zakup zasobu od dostawcy: FullService,0.0,0.0,1095.6,0.0,0.0,0.0
+MDEM,3,vela studio,30,Zakup zasobu od dostawcy: InterShop,0.0,0.0,1745.0,0.0,0.0,0.0
+MDEM,3,vela studio,31,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,3,vela studio,32,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,3,vela studio,33,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,40.8
+MDEM,3,vela studio,34,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,128.0
+MDEM,3,vela studio,35,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,205.0
+MDEM,4,vela studio,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,4,vela studio,2,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,2200.0
+MDEM,4,vela studio,3,Sprzedaż sprzętu: Zestaw mat dla grupy,0.0,70.0,0.0,0.0,0.0,0.0
+MDEM,4,vela studio,4,Sprzedaż sprzętu: Zestaw stepów dla grupy,0.0,1700.0,0.0,0.0,0.0,0.0
+MDEM,4,vela studio,5,Sprzedaż sprzętu: Zestaw do nagłośnienia,0.0,600.0,0.0,0.0,0.0,0.0
+MDEM,4,vela studio,6,Koszt zakupu: Wałki i piłki do rolowania,0.0,0.0,0.0,0.0,0.0,90.0
+MDEM,4,vela studio,7,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,4,vela studio,8,Koszt zakupu: Wałki i piłki do rolowania,0.0,0.0,0.0,0.0,0.0,90.0
+MDEM,4,vela studio,9,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+MDEM,4,vela studio,10,Koszt zatrudnienia: Dawid Szymański,0.0,0.0,0.0,0.0,0.0,600.0
+MDEM,4,vela studio,11,Koszt zakupu: Darmowe Wifi,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,4,vela studio,12,Koszt zakupu: Klimatyzacja,0.0,0.0,0.0,0.0,0.0,3000.0
+MDEM,4,vela studio,13,Koszt zakupu udogodnień: Roślinność do biura,0.0,0.0,0.0,0.0,0.0,1100.0
+MDEM,4,vela studio,14,Koszt zakupu: Stojak na rowery,0.0,0.0,0.0,0.0,0.0,1000.0
+MDEM,4,vela studio,15,Koszt zakupu: Fotel do masażu,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,4,vela studio,16,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,24221.0,0.0
+MDEM,4,vela studio,17,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,4601.99
+MDEM,4,vela studio,18,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),8850.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,vela studio,19,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),7280.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,vela studio,20,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),60750.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,vela studio,21,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),51660.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,vela studio,22,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),53010.0,0.0,0.0,0.0,0.0,0.0
+MDEM,4,vela studio,23,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,3021.0,0.0,0.0,0.0
+MDEM,4,vela studio,24,Zakup zasobu od dostawcy: Traftixx,0.0,0.0,2300.0,0.0,0.0,0.0
+MDEM,4,vela studio,25,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,4,vela studio,26,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,4,vela studio,27,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,33.6
+MDEM,4,vela studio,28,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,160.0
+MDEM,4,vela studio,29,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,1935.0
+MDEM,5,vela studio,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,5,vela studio,2,Koszt zakupu: Wałki i piłki do rolowania,0.0,0.0,0.0,0.0,0.0,90.0
+MDEM,5,vela studio,3,Koszt zakupu: Zestaw ciężarków dla grupy,0.0,0.0,0.0,0.0,0.0,4000.0
+MDEM,5,vela studio,4,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,5,vela studio,5,Koszt zakupu: Zestaw stepów dla grupy,0.0,0.0,0.0,0.0,0.0,3500.0
+MDEM,5,vela studio,6,Koszt zakupu: Automat z napojami dla klientów,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,5,vela studio,7,Koszt zakupu: Fotele w strefie klienta,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,5,vela studio,8,Koszt zakupu: Telewizor w strefie klienta,0.0,0.0,0.0,0.0,0.0,2300.0
+MDEM,5,vela studio,9,Reklama tradycyjna: Super Fit (dziennik),0.0,0.0,0.0,0.0,0.0,2250.0
+MDEM,5,vela studio,10,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,1848.0
+MDEM,5,vela studio,11,Reklama tradycyjna: Billboard (tradycyjny),0.0,0.0,0.0,0.0,0.0,1500.0
+MDEM,5,vela studio,12,Reklama tradycyjna: Ekrany LED,0.0,0.0,0.0,0.0,0.0,1400.0
+MDEM,5,vela studio,13,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,24221.0,0.0
+MDEM,5,vela studio,14,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,4601.99
+MDEM,5,vela studio,15,Sprzedaż usługi: Trening wzmacniający<br>(wejście jednorazowe),8160.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,vela studio,16,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),5460.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,vela studio,17,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),4200.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,vela studio,18,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),46500.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,vela studio,19,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),33600.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,vela studio,20,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),27900.0,0.0,0.0,0.0,0.0,0.0
+MDEM,5,vela studio,21,Zakup zasobu od dostawcy: Bis,0.0,0.0,8640.0,0.0,0.0,0.0
+MDEM,5,vela studio,22,Zakup zasobu od dostawcy: DealTag,0.0,0.0,2760.0,0.0,0.0,0.0
+MDEM,5,vela studio,23,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,5,vela studio,24,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,5,vela studio,25,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,31.2
+MDEM,5,vela studio,26,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,160.0
+MDEM,5,vela studio,27,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,2145.0
+MDEM,6,vela studio,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+MDEM,6,vela studio,2,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,1870.0
+MDEM,6,vela studio,3,Reklama tradycyjna: Super Fit (dziennik),0.0,0.0,0.0,0.0,0.0,750.0
+MDEM,6,vela studio,4,Reklama tradycyjna: Fit FM,0.0,0.0,0.0,0.0,0.0,300.0
+MDEM,6,vela studio,5,Reklama tradycyjna: Billboard (tradycyjny),0.0,0.0,0.0,0.0,0.0,1500.0
+MDEM,6,vela studio,6,Reklama tradycyjna: Ekrany LED,0.0,0.0,0.0,0.0,0.0,1400.0
+MDEM,6,vela studio,7,Reklama tradycyjna: Radio city,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,6,vela studio,8,Uruchomienie reklamy internetowej: Strona www firmy,0.0,0.0,0.0,0.0,0.0,2500.0
+MDEM,6,vela studio,9,Uruchomienie reklamy internetowej: Informacja na portalu branżowym,0.0,0.0,0.0,0.0,0.0,3000.0
+MDEM,6,vela studio,10,Uruchomienie reklamy internetowej: Profil na Facebook,0.0,0.0,0.0,0.0,0.0,1200.0
+MDEM,6,vela studio,11,Uruchomienie reklamy internetowej: Informacja na portalu lokalnym miejscowości,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,6,vela studio,12,Uruchomienie reklamy internetowej: Informacje na forach internetowych,0.0,0.0,0.0,0.0,0.0,100.0
+MDEM,6,vela studio,13,Uruchomienie reklamy internetowej: Informacja na portalu Panorama firm,0.0,0.0,0.0,0.0,0.0,3500.0
+MDEM,6,vela studio,14,Utrzymanie reklamy internetowej: Strona www firmy,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,6,vela studio,15,Utrzymanie reklamy internetowej: Profil na Facebook,0.0,0.0,0.0,0.0,0.0,1000.0
+MDEM,6,vela studio,16,Utrzymanie reklamy internetowej: Informacja na portalu Panorama firm,0.0,0.0,0.0,0.0,0.0,250.0
+MDEM,6,vela studio,17,Utrzymanie reklamy internetowej: Informacja na portalu branżowym,0.0,0.0,0.0,0.0,0.0,200.0
+MDEM,6,vela studio,18,Utrzymanie reklamy internetowej: Informacja na portalu lokalnym miejscowości,0.0,0.0,0.0,0.0,0.0,700.0
+MDEM,6,vela studio,19,Utrzymanie reklamy internetowej: Informacje na forach internetowych,0.0,0.0,0.0,0.0,0.0,500.0
+MDEM,6,vela studio,20,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,24221.0,0.0
+MDEM,6,vela studio,21,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,4601.99
+MDEM,6,vela studio,22,Sprzedaż usługi: Trening wzmacniający<br>(wejście jednorazowe),7650.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,vela studio,23,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),5550.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,vela studio,24,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),4810.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,vela studio,25,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),12852.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,vela studio,26,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),50700.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,vela studio,27,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),47320.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,vela studio,28,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),44175.0,0.0,0.0,0.0,0.0,0.0
+MDEM,6,vela studio,29,Zakup zasobu od dostawcy: Bis,0.0,0.0,1170.0,0.0,0.0,0.0
+MDEM,6,vela studio,30,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+MDEM,6,vela studio,31,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+MDEM,6,vela studio,32,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,39.6
+MDEM,6,vela studio,33,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,160.0
+MDEM,6,vela studio,34,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,2145.0
+ATH,1,ATH,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+ATH,1,ATH,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,2200.0
+ATH,1,ATH,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,2200.0
+ATH,1,ATH,4,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+ATH,1,ATH,5,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,6.0
+ATH,2,ATH,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+ATH,2,ATH,2,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,2200.0
+ATH,2,ATH,3,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+ATH,2,ATH,4,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+ATH,2,ATH,5,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+ATH,2,ATH,6,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+ATH,2,ATH,7,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+ATH,2,ATH,8,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+ATH,2,ATH,9,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,2,ATH,10,Koszt zakupu: Zestaw stepów dla grupy,0.0,0.0,0.0,0.0,0.0,3500.0
+ATH,2,ATH,11,Koszt zakupu: Zestaw ciężarków dla grupy,0.0,0.0,0.0,0.0,0.0,4000.0
+ATH,2,ATH,12,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+ATH,2,ATH,13,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,2,ATH,14,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+ATH,2,ATH,15,Koszt zatrudnienia: Małgorzata Miś,0.0,0.0,0.0,0.0,0.0,400.0
+ATH,2,ATH,16,Koszt zatrudnienia: Michał Mroczkowski,0.0,0.0,0.0,0.0,0.0,600.0
+ATH,2,ATH,17,Koszt zatrudnienia: Edyta Tarnowska,0.0,0.0,0.0,0.0,0.0,400.0
+ATH,2,ATH,18,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,16000.0,0.0
+ATH,2,ATH,19,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,3040.0
+ATH,2,ATH,20,Sprzedaż usługi: TBC<br>(wejście jednorazowe),30798.0,0.0,0.0,0.0,0.0,0.0
+ATH,2,ATH,21,Sprzedaż usługi: Step<br>(wejście jednorazowe),25900.0,0.0,0.0,0.0,0.0,0.0
+ATH,2,ATH,22,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),21764.5,0.0,0.0,0.0,0.0,0.0
+ATH,2,ATH,23,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,2950.0,0.0,0.0,0.0
+ATH,2,ATH,24,Zakup zasobu od dostawcy: FullService,0.0,0.0,753.0,0.0,0.0,0.0
+ATH,2,ATH,25,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+ATH,2,ATH,26,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+ATH,2,ATH,27,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,32.4
+ATH,2,ATH,28,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,96.0
+ATH,3,ATH,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+ATH,3,ATH,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,4000.0
+ATH,3,ATH,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,4000.0
+ATH,3,ATH,4,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+ATH,3,ATH,5,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+ATH,3,ATH,6,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+ATH,3,ATH,7,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+ATH,3,ATH,8,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+ATH,3,ATH,9,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+ATH,3,ATH,10,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+ATH,3,ATH,11,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+ATH,3,ATH,12,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+ATH,3,ATH,13,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+ATH,3,ATH,14,Koszt zakupu: Box do skoków - zestaw,0.0,0.0,0.0,0.0,0.0,350.0
+ATH,3,ATH,15,Koszt zakupu: Skakanki,0.0,0.0,0.0,0.0,0.0,300.0
+ATH,3,ATH,16,Koszt zakupu: Zestaw drabinek i płotków,0.0,0.0,0.0,0.0,0.0,350.0
+ATH,3,ATH,17,Koszt zakupu: Zestaw worków treningowych,0.0,0.0,0.0,0.0,0.0,1000.0
+ATH,3,ATH,18,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+ATH,3,ATH,19,Koszt zakupu: Zestaw kocy do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,900.0
+ATH,3,ATH,20,Koszt zakupu: Zestaw kostek do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,400.0
+ATH,3,ATH,21,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,3,ATH,22,Koszt zakupu: Zestaw pasków do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,700.0
+ATH,3,ATH,23,Koszt zakupu: Atlas,0.0,0.0,0.0,0.0,0.0,3500.0
+ATH,3,ATH,24,Koszt zakupu: Kettlebell - zestaw 8-12 kg,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,3,ATH,25,Koszt zakupu: Kettlebell - zestaw 16-24 kg,0.0,0.0,0.0,0.0,0.0,700.0
+ATH,3,ATH,26,Koszt zakupu: Zestaw gum Power Band,0.0,0.0,0.0,0.0,0.0,230.0
+ATH,3,ATH,27,Koszt zakupu: Pomost do podnoszenia ciężarów,0.0,0.0,0.0,0.0,0.0,5500.0
+ATH,3,ATH,28,Koszt zakupu: Zestaw ławek do ćwiczeń,0.0,0.0,0.0,0.0,0.0,600.0
+ATH,3,ATH,29,Koszt zakupu: Zestaw sztang,0.0,0.0,0.0,0.0,0.0,900.0
+ATH,3,ATH,30,Koszt zakupu: Zestaw lin treningowych,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,3,ATH,31,Koszt zatrudnienia: Arkadiusz Rak,0.0,0.0,0.0,0.0,0.0,500.0
+ATH,3,ATH,32,Koszt zatrudnienia: Katarzyna Prus,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,3,ATH,33,Koszt zatrudnienia: Małgorzata Tytus,0.0,0.0,0.0,0.0,0.0,700.0
+ATH,3,ATH,34,Koszt zatrudnienia: Grażyna Małka,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,3,ATH,35,Koszt zakupu: Automat z kawą fair trade,0.0,0.0,0.0,0.0,0.0,2500.0
+ATH,3,ATH,36,Koszt zakupu: Kuchenka mikrofalowa,0.0,0.0,0.0,0.0,0.0,202.0
+ATH,3,ATH,37,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,37001.0,0.0
+ATH,3,ATH,38,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,7030.19
+ATH,3,ATH,39,Sprzedaż usługi: Joga<br>(wejście jednorazowe),41797.0,0.0,0.0,0.0,0.0,0.0
+ATH,3,ATH,40,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),37092.0,0.0,0.0,0.0,0.0,0.0
+ATH,3,ATH,41,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),127848.5,0.0,0.0,0.0,0.0,0.0
+ATH,3,ATH,42,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),120175.0,0.0,0.0,0.0,0.0,0.0
+ATH,3,ATH,43,Sprzedaż usługi: TBC<br>(wejście jednorazowe),32529.5,0.0,0.0,0.0,0.0,0.0
+ATH,3,ATH,44,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),112672.0,0.0,0.0,0.0,0.0,0.0
+ATH,3,ATH,45,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,8262.0,0.0,0.0,0.0
+ATH,3,ATH,46,Zakup zasobu od dostawcy: FullService,0.0,0.0,1813.0,0.0,0.0,0.0
+ATH,3,ATH,47,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+ATH,3,ATH,48,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+ATH,3,ATH,49,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,60.0
+ATH,3,ATH,50,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,224.0
+ATH,3,ATH,51,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,205.0
+ATH,4,ATH,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,15.0
+ATH,4,ATH,2,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+ATH,4,ATH,3,Koszt zakupu: Zestaw taśm TRX dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+ATH,4,ATH,4,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+ATH,4,ATH,5,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,4,ATH,6,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+ATH,4,ATH,7,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+ATH,4,ATH,8,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+ATH,4,ATH,9,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+ATH,4,ATH,10,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+ATH,4,ATH,11,Koszt zatrudnienia: Paulina Nowak,0.0,0.0,0.0,0.0,0.0,300.0
+ATH,4,ATH,12,Koszt zatrudnienia: Marzena Mazur,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,4,ATH,13,Koszt zatrudnienia: Krzysztof Woś,0.0,0.0,0.0,0.0,0.0,500.0
+ATH,4,ATH,14,Koszt zakupu: Darmowe Wifi,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,4,ATH,15,Koszt zakupu udogodnień: Roślinność do biura,0.0,0.0,0.0,0.0,0.0,1100.0
+ATH,4,ATH,16,Koszt zakupu: Klimatyzacja,0.0,0.0,0.0,0.0,0.0,3000.0
+ATH,4,ATH,17,Koszt zakupu: Stojak na rowery,0.0,0.0,0.0,0.0,0.0,1000.0
+ATH,4,ATH,18,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,52401.0,0.0
+ATH,4,ATH,19,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,9956.19
+ATH,4,ATH,20,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),22200.0,0.0,0.0,0.0,0.0,0.0
+ATH,4,ATH,21,Sprzedaż usługi: TBC<br>(wejście jednorazowe),17020.0,0.0,0.0,0.0,0.0,0.0
+ATH,4,ATH,22,Sprzedaż usługi: Joga<br>(wejście jednorazowe),19320.0,0.0,0.0,0.0,0.0,0.0
+ATH,4,ATH,23,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),97650.0,0.0,0.0,0.0,0.0,0.0
+ATH,4,ATH,24,Sprzedaż usługi: TRX<br>(wejście jednorazowe),17520.0,0.0,0.0,0.0,0.0,0.0
+ATH,4,ATH,25,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),91350.0,0.0,0.0,0.0,0.0,0.0
+ATH,4,ATH,26,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),15410.0,0.0,0.0,0.0,0.0,0.0
+ATH,4,ATH,27,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),63840.0,0.0,0.0,0.0,0.0,0.0
+ATH,4,ATH,28,Sprzedaż usługi: Step<br>(wejście jednorazowe),9690.0,0.0,0.0,0.0,0.0,0.0
+ATH,4,ATH,29,Zakup zasobu od dostawcy: FullService,0.0,0.0,9936.5,0.0,0.0,0.0
+ATH,4,ATH,30,Zakup zasobu od dostawcy: Traftixx,0.0,0.0,1850.0,0.0,0.0,0.0
+ATH,4,ATH,31,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+ATH,4,ATH,32,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+ATH,4,ATH,33,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,34.0
+ATH,4,ATH,34,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,320.0
+ATH,4,ATH,35,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,1925.0
+ATH,5,ATH,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,20.0
+ATH,5,ATH,2,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,4000.0
+ATH,5,ATH,3,Koszt zakupu: Wałki i piłki do rolowania,0.0,0.0,0.0,0.0,0.0,90.0
+ATH,5,ATH,4,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+ATH,5,ATH,5,Koszt zakupu: Zestaw piłek gimmnastycznych dla grupy,0.0,0.0,0.0,0.0,0.0,1600.0
+ATH,5,ATH,6,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+ATH,5,ATH,7,Koszt zakupu: Zestaw kocy do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,900.0
+ATH,5,ATH,8,Koszt zakupu: Zestaw kostek do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,400.0
+ATH,5,ATH,9,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,5,ATH,10,Koszt zakupu: Zestaw pasków do jogi dla grupy,0.0,0.0,0.0,0.0,0.0,700.0
+ATH,5,ATH,11,Koszt zakupu: Box do skoków - zestaw,0.0,0.0,0.0,0.0,0.0,350.0
+ATH,5,ATH,12,Koszt zakupu: Kettlebell - zestaw 16-24 kg,0.0,0.0,0.0,0.0,0.0,700.0
+ATH,5,ATH,13,Koszt zakupu: Kettlebell - zestaw 8-12 kg,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,5,ATH,14,Koszt zakupu: Skakanki,0.0,0.0,0.0,0.0,0.0,300.0
+ATH,5,ATH,15,Koszt zakupu: Zestaw drabinek i płotków,0.0,0.0,0.0,0.0,0.0,350.0
+ATH,5,ATH,16,Koszt zakupu: Zestaw lin treningowych,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,5,ATH,17,Koszt zakupu: Zestaw worków treningowych,0.0,0.0,0.0,0.0,0.0,1000.0
+ATH,5,ATH,18,Koszt zatrudnienia: Dawid Szymański,0.0,0.0,0.0,0.0,0.0,600.0
+ATH,5,ATH,19,Koszt zatrudnienia: Arkadiusz Smoła,0.0,0.0,0.0,0.0,0.0,400.0
+ATH,5,ATH,20,Koszt zatrudnienia: Anna Jędrzejewska,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,5,ATH,21,Koszt zatrudnienia: Marek Kopeć,0.0,0.0,0.0,0.0,0.0,350.0
+ATH,5,ATH,22,Koszt zatrudnienia: Marek Potocki,0.0,0.0,0.0,0.0,0.0,300.0
+ATH,5,ATH,23,Koszt zakupu: Automat z napojami dla klientów,0.0,0.0,0.0,0.0,0.0,2000.0
+ATH,5,ATH,24,Koszt zakupu: Fotele w strefie klienta,0.0,0.0,0.0,0.0,0.0,2500.0
+ATH,5,ATH,25,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,3080.0
+ATH,5,ATH,26,Reklama tradycyjna: Ekrany LED,0.0,0.0,0.0,0.0,0.0,5390.0
+ATH,5,ATH,27,Reklama tradycyjna: Billboard (tradycyjny),0.0,0.0,0.0,0.0,0.0,3850.0
+ATH,5,ATH,28,Reklama tradycyjna: Newsy Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,5600.0
+ATH,5,ATH,29,Reklama tradycyjna: Głos Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,6825.0
+ATH,5,ATH,30,Reklama tradycyjna: Super Fit (dziennik),0.0,0.0,0.0,0.0,0.0,10500.0
+ATH,5,ATH,31,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,79910.0,0.0
+ATH,5,ATH,32,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,9956.19
+ATH,5,ATH,33,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),43836.0,0.0,0.0,0.0,0.0,0.0
+ATH,5,ATH,34,Sprzedaż usługi: Joga<br>(wejście jednorazowe),36556.8,0.0,0.0,0.0,0.0,0.0
+ATH,5,ATH,35,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),120490.5,0.0,0.0,0.0,0.0,0.0
+ATH,5,ATH,36,Sprzedaż usługi: Step<br>(wejście jednorazowe),29580.0,0.0,0.0,0.0,0.0,0.0
+ATH,5,ATH,37,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),10875.0,0.0,0.0,0.0,0.0,0.0
+ATH,5,ATH,38,Sprzedaż usługi: TBC<br>(wejście jednorazowe),32430.0,0.0,0.0,0.0,0.0,0.0
+ATH,5,ATH,39,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),103093.55,0.0,0.0,0.0,0.0,0.0
+ATH,5,ATH,40,Sprzedaż usługi: TRX<br>(wejście jednorazowe),32103.0,0.0,0.0,0.0,0.0,0.0
+ATH,5,ATH,41,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),26390.0,0.0,0.0,0.0,0.0,0.0
+ATH,5,ATH,42,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),68208.0,0.0,0.0,0.0,0.0,0.0
+ATH,5,ATH,43,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),7420.0,0.0,0.0,0.0,0.0,0.0
+ATH,5,ATH,44,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,16489.05,0.0,0.0,0.0
+ATH,5,ATH,45,Zakup zasobu od dostawcy: FullService,0.0,0.0,3758.0,0.0,0.0,0.0
+ATH,5,ATH,46,Zakup zasobu od dostawcy: DealTag,0.0,0.0,230.0,0.0,0.0,0.0
+ATH,5,ATH,47,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+ATH,5,ATH,48,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+ATH,5,ATH,49,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,50.0
+ATH,5,ATH,50,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,380.0
+ATH,5,ATH,51,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,2125.0
+ATH,6,ATH,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,20.0
+ATH,6,ATH,2,Uruchomienie stanowiska dla recepcjonisty,0.0,0.0,0.0,0.0,0.0,2200.0
+ATH,6,ATH,3,Uruchomienie stanowiska dla trenera/instruktora,0.0,0.0,0.0,0.0,0.0,2200.0
+ATH,6,ATH,4,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+ATH,6,ATH,5,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+ATH,6,ATH,6,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+ATH,6,ATH,7,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+ATH,6,ATH,8,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+ATH,6,ATH,9,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+ATH,6,ATH,10,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+ATH,6,ATH,11,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+ATH,6,ATH,12,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+ATH,6,ATH,13,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+ATH,6,ATH,14,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,3600.0
+ATH,6,ATH,15,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,400.0
+ATH,6,ATH,16,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,210.0
+ATH,6,ATH,17,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,350.0
+ATH,6,ATH,18,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,260.0
+ATH,6,ATH,19,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+ATH,6,ATH,20,Koszt zakupu: Kettlebell - zestaw 16-24 kg,0.0,0.0,0.0,0.0,0.0,700.0
+ATH,6,ATH,21,Koszt zakupu: Kettlebell - zestaw 8-12 kg,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,6,ATH,22,Koszt zakupu: Wałki i piłki do rolowania,0.0,0.0,0.0,0.0,0.0,90.0
+ATH,6,ATH,23,Koszt zakupu: Zestaw do nagłośnienia,0.0,0.0,0.0,0.0,0.0,1200.0
+ATH,6,ATH,24,Koszt zatrudnienia: Renata Gałan,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,6,ATH,25,Koszt zatrudnienia: Grzegorz Mruka,0.0,0.0,0.0,0.0,0.0,300.0
+ATH,6,ATH,26,Koszt zatrudnienia: Grzegorz Krokus,0.0,0.0,0.0,0.0,0.0,300.0
+ATH,6,ATH,27,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,3080.0
+ATH,6,ATH,28,Reklama tradycyjna: Ekrany LED,0.0,0.0,0.0,0.0,0.0,5390.0
+ATH,6,ATH,29,Reklama tradycyjna: Billboard (tradycyjny),0.0,0.0,0.0,0.0,0.0,3850.0
+ATH,6,ATH,30,Reklama tradycyjna: Super Fit (dziennik),0.0,0.0,0.0,0.0,0.0,7350.0
+ATH,6,ATH,31,Reklama tradycyjna: Głos Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,6825.0
+ATH,6,ATH,32,Reklama tradycyjna: Newsy Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,5600.0
+ATH,6,ATH,33,Reklama tradycyjna: Radio fakty,0.0,0.0,0.0,0.0,0.0,5880.0
+ATH,6,ATH,34,Reklama tradycyjna: Fit FM,0.0,0.0,0.0,0.0,0.0,5040.0
+ATH,6,ATH,35,Reklama tradycyjna: Radio city,0.0,0.0,0.0,0.0,0.0,3360.0
+ATH,6,ATH,36,Uruchomienie reklamy internetowej: Strona www firmy,0.0,0.0,0.0,0.0,0.0,2500.0
+ATH,6,ATH,37,Uruchomienie reklamy internetowej: Informacja na portalu branżowym,0.0,0.0,0.0,0.0,0.0,3000.0
+ATH,6,ATH,38,Uruchomienie reklamy internetowej: Informacja na portalu Panorama firm,0.0,0.0,0.0,0.0,0.0,3500.0
+ATH,6,ATH,39,Uruchomienie reklamy internetowej: Informacje na forach internetowych,0.0,0.0,0.0,0.0,0.0,100.0
+ATH,6,ATH,40,Uruchomienie reklamy internetowej: Informacja na portalu lokalnym miejscowości,0.0,0.0,0.0,0.0,0.0,500.0
+ATH,6,ATH,41,Utrzymanie reklamy internetowej: Strona www firmy,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,6,ATH,42,Utrzymanie reklamy internetowej: Informacja na portalu Panorama firm,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,6,ATH,43,Utrzymanie reklamy internetowej: Informacja na portalu branżowym,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,6,ATH,44,Utrzymanie reklamy internetowej: Informacja na portalu lokalnym miejscowości,0.0,0.0,0.0,0.0,0.0,700.0
+ATH,6,ATH,45,Utrzymanie reklamy internetowej: Informacje na forach internetowych,0.0,0.0,0.0,0.0,0.0,500.0
+ATH,6,ATH,46,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,95010.0,0.0
+ATH,6,ATH,47,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),67785.83,0.0,0.0,0.0,0.0,0.0
+ATH,6,ATH,48,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),14520.0,0.0,0.0,0.0,0.0,0.0
+ATH,6,ATH,49,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),12240.0,0.0,0.0,0.0,0.0,0.0
+ATH,6,ATH,50,Sprzedaż usługi: Joga<br>(wejście jednorazowe),49816.0,0.0,0.0,0.0,0.0,0.0
+ATH,6,ATH,51,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),140680.8,0.0,0.0,0.0,0.0,0.0
+ATH,6,ATH,52,Sprzedaż usługi: TBC<br>(wejście jednorazowe),40924.0,0.0,0.0,0.0,0.0,0.0
+ATH,6,ATH,53,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),119954.17,0.0,0.0,0.0,0.0,0.0
+ATH,6,ATH,54,Sprzedaż usługi: TRX<br>(wejście jednorazowe),34320.0,0.0,0.0,0.0,0.0,0.0
+ATH,6,ATH,55,Sprzedaż usługi: Step<br>(wejście jednorazowe),30094.0,0.0,0.0,0.0,0.0,0.0
+ATH,6,ATH,56,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),122528.0,0.0,0.0,0.0,0.0,0.0
+ATH,6,ATH,57,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),27036.03,0.0,0.0,0.0,0.0,0.0
+ATH,6,ATH,58,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,16596.0,0.0,0.0,0.0
+ATH,6,ATH,59,Zakup zasobu od dostawcy: FullService,0.0,0.0,3895.0,0.0,0.0,0.0
+ATH,6,ATH,60,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+ATH,6,ATH,61,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+ATH,6,ATH,62,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,63.0
+ATH,6,ATH,63,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,216.0
+ATH,6,ATH,64,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,2125.0
+ATH,7,ATH,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,20.0
+ATH,7,ATH,2,Szkolenie w firmie: Edu for fitness,0.0,0.0,0.0,0.0,0.0,4800.0
+ATH,7,ATH,3,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,3080.0
+ATH,7,ATH,4,Reklama tradycyjna: Ekrany LED,0.0,0.0,0.0,0.0,0.0,5390.0
+ATH,7,ATH,5,Reklama tradycyjna: Billboard (tradycyjny),0.0,0.0,0.0,0.0,0.0,3850.0
+ATH,7,ATH,6,Reklama tradycyjna: Newsy Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,5600.0
+ATH,7,ATH,7,Reklama tradycyjna: Głos Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,6825.0
+ATH,7,ATH,8,Reklama tradycyjna: Super Fit (dziennik),0.0,0.0,0.0,0.0,0.0,7350.0
+ATH,7,ATH,9,Reklama tradycyjna: Fitness TV,0.0,0.0,0.0,0.0,0.0,72000.0
+ATH,7,ATH,10,Reklama tradycyjna: Radio city,0.0,0.0,0.0,0.0,0.0,1800.0
+ATH,7,ATH,11,Reklama tradycyjna: Fit FM,0.0,0.0,0.0,0.0,0.0,2550.0
+ATH,7,ATH,12,Reklama tradycyjna: Radio fakty,0.0,0.0,0.0,0.0,0.0,5880.0
+ATH,7,ATH,13,Reklama tradycyjna: FIT TV,0.0,0.0,0.0,0.0,0.0,67500.0
+ATH,7,ATH,14,Reklama tradycyjna: Yoga TV,0.0,0.0,0.0,0.0,0.0,34000.0
+ATH,7,ATH,15,Uruchomienie reklamy internetowej: Kanał na Youtube,0.0,0.0,0.0,0.0,0.0,500.0
+ATH,7,ATH,16,Utrzymanie reklamy internetowej: Strona www firmy,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,7,ATH,17,Utrzymanie reklamy internetowej: Kanał na Youtube,0.0,0.0,0.0,0.0,0.0,750.0
+ATH,7,ATH,18,Utrzymanie reklamy internetowej: Informacja na portalu Panorama firm,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,7,ATH,19,Utrzymanie reklamy internetowej: Informacja na portalu branżowym,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,7,ATH,20,Utrzymanie reklamy internetowej: Informacja na portalu lokalnym miejscowości,0.0,0.0,0.0,0.0,0.0,700.0
+ATH,7,ATH,21,Utrzymanie reklamy internetowej: Informacje na forach internetowych,0.0,0.0,0.0,0.0,0.0,500.0
+ATH,7,ATH,22,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,95010.0,0.0
+ATH,7,ATH,23,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),46650.0,0.0,0.0,0.0,0.0,0.0
+ATH,7,ATH,24,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),10660.0,0.0,0.0,0.0,0.0,0.0
+ATH,7,ATH,25,Sprzedaż usługi: TBC<br>(wejście jednorazowe),37250.0,0.0,0.0,0.0,0.0,0.0
+ATH,7,ATH,26,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),11250.0,0.0,0.0,0.0,0.0,0.0
+ATH,7,ATH,27,Sprzedaż usługi: Step<br>(wejście jednorazowe),25880.0,0.0,0.0,0.0,0.0,0.0
+ATH,7,ATH,28,Sprzedaż usługi: Joga<br>(wejście jednorazowe),37620.0,0.0,0.0,0.0,0.0,0.0
+ATH,7,ATH,29,Sprzedaż usługi: TRX<br>(wejście jednorazowe),27700.0,0.0,0.0,0.0,0.0,0.0
+ATH,7,ATH,30,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),21645.0,0.0,0.0,0.0,0.0,0.0
+ATH,7,ATH,31,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),110825.0,0.0,0.0,0.0,0.0,0.0
+ATH,7,ATH,32,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),92800.0,0.0,0.0,0.0,0.0,0.0
+ATH,7,ATH,33,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),91520.0,0.0,0.0,0.0,0.0,0.0
+ATH,7,ATH,34,Zakup zasobu od dostawcy: OfficeShop,0.0,0.0,13785.0,0.0,0.0,0.0
+ATH,7,ATH,35,Zakup zasobu od dostawcy: DealTag,0.0,0.0,3869.0,0.0,0.0,0.0
+ATH,7,ATH,36,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+ATH,7,ATH,37,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+ATH,7,ATH,38,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,39.0
+ATH,7,ATH,39,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,216.0
+ATH,7,ATH,40,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,2125.0
+ATH,8,ATH,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,20.0
+ATH,8,ATH,2,Koszt zakupu: Zestaw mat dla grupy,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,8,ATH,3,Szkolenie w firmie: Edu for fitness,0.0,0.0,0.0,0.0,0.0,3300.0
+ATH,8,ATH,4,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,4620.0
+ATH,8,ATH,5,Reklama tradycyjna: Ekrany LED,0.0,0.0,0.0,0.0,0.0,5390.0
+ATH,8,ATH,6,Reklama tradycyjna: Głos Miasta (dziennik),0.0,0.0,0.0,0.0,0.0,3315.0
+ATH,8,ATH,7,Reklama tradycyjna: Super Fit (dziennik),0.0,0.0,0.0,0.0,0.0,7350.0
+ATH,8,ATH,8,Reklama tradycyjna: Radio fakty,0.0,0.0,0.0,0.0,0.0,3200.0
+ATH,8,ATH,9,Reklama tradycyjna: FIT TV,0.0,0.0,0.0,0.0,0.0,25000.0
+ATH,8,ATH,10,Uruchomienie reklamy internetowej: Profil na Facebook,0.0,0.0,0.0,0.0,0.0,1200.0
+ATH,8,ATH,11,Utrzymanie reklamy internetowej: Strona www firmy,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,8,ATH,12,Utrzymanie reklamy internetowej: Profil na Facebook,0.0,0.0,0.0,0.0,0.0,1000.0
+ATH,8,ATH,13,Utrzymanie reklamy internetowej: Informacja na portalu Panorama firm,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,8,ATH,14,Utrzymanie reklamy internetowej: Informacja na portalu branżowym,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,8,ATH,15,Utrzymanie reklamy internetowej: Informacja na portalu lokalnym miejscowości,0.0,0.0,0.0,0.0,0.0,700.0
+ATH,8,ATH,16,Utrzymanie reklamy internetowej: Informacje na forach internetowych,0.0,0.0,0.0,0.0,0.0,500.0
+ATH,8,ATH,17,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,95010.0,0.0
+ATH,8,ATH,18,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),43890.0,0.0,0.0,0.0,0.0,0.0
+ATH,8,ATH,19,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),12976.5,0.0,0.0,0.0,0.0,0.0
+ATH,8,ATH,20,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),10914.0,0.0,0.0,0.0,0.0,0.0
+ATH,8,ATH,21,Sprzedaż usługi: Step<br>(wejście jednorazowe),26932.5,0.0,0.0,0.0,0.0,0.0
+ATH,8,ATH,22,Sprzedaż usługi: Joga<br>(wejście jednorazowe),39774.0,0.0,0.0,0.0,0.0,0.0
+ATH,8,ATH,23,Sprzedaż usługi: TRX<br>(wejście jednorazowe),30415.0,0.0,0.0,0.0,0.0,0.0
+ATH,8,ATH,24,Sprzedaż usługi: TBC<br>(wejście jednorazowe),34944.0,0.0,0.0,0.0,0.0,0.0
+ATH,8,ATH,25,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),24034.5,0.0,0.0,0.0,0.0,0.0
+ATH,8,ATH,26,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),118048.0,0.0,0.0,0.0,0.0,0.0
+ATH,8,ATH,27,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),105154.0,0.0,0.0,0.0,0.0,0.0
+ATH,8,ATH,28,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),101248.0,0.0,0.0,0.0,0.0,0.0
+ATH,8,ATH,29,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+ATH,8,ATH,30,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+ATH,8,ATH,31,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,32.0
+ATH,8,ATH,32,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,216.0
+ATH,8,ATH,33,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,2125.0
+ATH,9,ATH,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,20.0
+ATH,9,ATH,2,Sprzedaż sprzętu: Atlas,0.0,1700.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,3,Sprzedaż sprzętu: Pomost do podnoszenia ciężarów,0.0,2700.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,4,Sprzedaż sprzętu: Zestaw gum Power Band,0.0,110.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,5,Sprzedaż sprzętu: Zestaw ławek do ćwiczeń,0.0,300.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,6,Sprzedaż sprzętu: Zestaw sztang,0.0,400.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,7,Sprzedaż sprzętu: Box do skoków - zestaw,0.0,170.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,8,Sprzedaż sprzętu: Skakanki,0.0,150.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,9,Sprzedaż sprzętu: Zestaw drabinek i płotków,0.0,170.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,10,Sprzedaż sprzętu: Zestaw worków treningowych,0.0,500.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,11,Sprzedaż sprzętu: Zestaw lin treningowych,0.0,100.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,12,Sprzedaż sprzętu: Box do skoków - zestaw,0.0,170.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,13,Sprzedaż sprzętu: Skakanki,0.0,150.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,14,Sprzedaż sprzętu: Zestaw lin treningowych,0.0,100.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,15,Sprzedaż sprzętu: Zestaw drabinek i płotków,0.0,170.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,16,Sprzedaż sprzętu: Zestaw worków treningowych,0.0,500.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,17,Koszt zakupu: Atlas,0.0,0.0,0.0,0.0,0.0,1500.0
+ATH,9,ATH,18,Koszt zakupu: Pomost do podnoszenia ciężarów,0.0,0.0,0.0,0.0,0.0,2500.0
+ATH,9,ATH,19,Koszt zakupu: Zestaw gum Power Band,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,9,ATH,20,Koszt zakupu: Zestaw ławek do ćwiczeń,0.0,0.0,0.0,0.0,0.0,300.0
+ATH,9,ATH,21,Koszt zakupu: Zestaw sztang,0.0,0.0,0.0,0.0,0.0,300.0
+ATH,9,ATH,22,Koszt zakupu: Box do skoków - zestaw,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,9,ATH,23,Koszt zakupu: Skakanki,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,9,ATH,24,Koszt zakupu: Zestaw drabinek i płotków,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,9,ATH,25,Koszt zakupu: Zestaw lin treningowych,0.0,0.0,0.0,0.0,0.0,160.0
+ATH,9,ATH,26,Koszt zakupu: Zestaw worków treningowych,0.0,0.0,0.0,0.0,0.0,800.0
+ATH,9,ATH,27,Koszt zwolnienia Dawid Szymański,0.0,0.0,0.0,0.0,0.0,2695.0
+ATH,9,ATH,28,Koszt zatrudnienia: Wiktoria Karoluk,0.0,0.0,0.0,0.0,0.0,400.0
+ATH,9,ATH,29,Koszt zatrudnienia: Adrianna Kowalska,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,9,ATH,30,Sprzedaż udogodnień: Fotele w strefie klienta,0.0,1250.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,31,Sprzedaż udogodnień: Automat z napojami dla klientów,0.0,1000.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,32,Sprzedaż udogodnień: Darmowe Wifi,0.0,100.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,33,Sprzedaż udogodnień: Automat z kawą fair trade,0.0,1250.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,34,Sprzedaż udogodnień: Klimatyzacja,0.0,1500.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,35,Sprzedaż udogodnień: Kuchenka mikrofalowa,0.0,101.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,36,Sprzedaż udogodnień: Roślinność do biura,0.0,550.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,37,Sprzedaż udogodnień: Stojak na rowery,0.0,500.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,38,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,98822.0,0.0
+ATH,9,ATH,39,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),25480.0,0.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,40,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),6224.5,0.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,41,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),5406.0,0.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,42,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),77035.0,0.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,43,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),65817.36,0.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,44,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),68656.0,0.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,45,Sprzedaż usługi: Joga<br>(wejście jednorazowe),11616.0,0.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,46,Sprzedaż usługi: Step<br>(wejście jednorazowe),7040.0,0.0,0.0,0.0,0.0,0.0
+ATH,9,ATH,47,Zakup zasobu od dostawcy: Traftixx,0.0,0.0,210.0,0.0,0.0,0.0
+ATH,9,ATH,48,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+ATH,9,ATH,49,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+ATH,9,ATH,50,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,52.0
+ATH,9,ATH,51,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,228.0
+ATH,9,ATH,52,Koszty utrzymania sprzętu,0.0,0.0,0.0,0.0,0.0,65.0
+ATH,10,ATH,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,20.0
+ATH,10,ATH,2,Odsetki od kredytu,0.0,0.0,0.0,0.0,0.0,0.83
+ATH,10,ATH,3,Sprzedaż sprzętu: Kettlebell - zestaw 8-12 kg,0.0,120.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,4,Sprzedaż sprzętu: Kettlebell - zestaw 16-24 kg,0.0,350.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,5,Sprzedaż sprzętu: Kettlebell - zestaw 16-24 kg,0.0,350.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,6,Sprzedaż sprzętu: Kettlebell - zestaw 8-12 kg,0.0,120.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,7,Sprzedaż sprzętu: Kettlebell - zestaw 16-24 kg,0.0,350.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,8,Sprzedaż sprzętu: Kettlebell - zestaw 8-12 kg,0.0,120.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,9,Sprzedaż sprzętu: Zestaw taśm TRX dla grupy,0.0,800.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,10,Sprzedaż sprzętu: Telefon,0.0,200.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,11,Sprzedaż sprzętu: Biurko,0.0,130.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,12,Sprzedaż sprzętu: Zestaw komputerowy,0.0,1800.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,13,Sprzedaż sprzętu: Drukarka,0.0,170.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,14,Sprzedaż sprzętu: Fotel,0.0,100.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,15,Sprzedaż sprzętu: Biurko,0.0,130.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,16,Sprzedaż sprzętu: Zestaw komputerowy,0.0,1800.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,17,Sprzedaż sprzętu: Telefon,0.0,200.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,18,Sprzedaż sprzętu: Fotel,0.0,100.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,19,Sprzedaż sprzętu: Drukarka,0.0,170.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,20,Sprzedaż sprzętu: Zestaw komputerowy,0.0,1800.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,21,Sprzedaż sprzętu: Telefon,0.0,200.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,22,Sprzedaż sprzętu: Fotel,0.0,100.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,23,Sprzedaż sprzętu: Drukarka,0.0,170.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,24,Sprzedaż sprzętu: Biurko,0.0,130.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,25,Sprzedaż sprzętu: Zestaw komputerowy,0.0,1800.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,26,Sprzedaż sprzętu: Telefon,0.0,200.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,27,Sprzedaż sprzętu: Drukarka,0.0,170.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,28,Sprzedaż sprzętu: Fotel,0.0,100.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,29,Sprzedaż sprzętu: Biurko,0.0,130.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,30,Sprzedaż sprzętu: Zestaw komputerowy,0.0,1800.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,31,Sprzedaż sprzętu: Telefon,0.0,200.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,32,Sprzedaż sprzętu: Fotel,0.0,100.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,33,Sprzedaż sprzętu: Drukarka,0.0,170.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,34,Sprzedaż sprzętu: Biurko,0.0,130.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,35,Sprzedaż sprzętu: Zestaw komputerowy,0.0,1800.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,36,Sprzedaż sprzętu: Telefon,0.0,200.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,37,Sprzedaż sprzętu: Fotel,0.0,100.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,38,Sprzedaż sprzętu: Drukarka,0.0,170.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,39,Sprzedaż sprzętu: Biurko,0.0,130.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,40,Sprzedaż sprzętu: Zestaw komputerowy,0.0,1800.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,41,Sprzedaż sprzętu: Telefon,0.0,200.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,42,Sprzedaż sprzętu: Fotel,0.0,100.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,43,Sprzedaż sprzętu: Drukarka,0.0,170.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,44,Sprzedaż sprzętu: Biurko,0.0,130.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,45,Koszt zakupu: Kettlebell - zestaw 16-24 kg,0.0,0.0,0.0,0.0,0.0,500.0
+ATH,10,ATH,46,Koszt zakupu: Kettlebell - zestaw 8-12 kg,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,10,ATH,47,Koszt zakupu: Zestaw taśm TRX dla grupy,0.0,0.0,0.0,0.0,0.0,1000.0
+ATH,10,ATH,48,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,180.0
+ATH,10,ATH,49,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,10,ATH,50,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,10,ATH,51,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,10,ATH,52,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,2800.0
+ATH,10,ATH,53,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,180.0
+ATH,10,ATH,54,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,10,ATH,55,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,10,ATH,56,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,10,ATH,57,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,2800.0
+ATH,10,ATH,58,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,180.0
+ATH,10,ATH,59,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,10,ATH,60,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,10,ATH,61,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,10,ATH,62,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,2800.0
+ATH,10,ATH,63,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,180.0
+ATH,10,ATH,64,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,10,ATH,65,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,10,ATH,66,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,10,ATH,67,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,2800.0
+ATH,10,ATH,68,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,180.0
+ATH,10,ATH,69,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,10,ATH,70,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,10,ATH,71,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,10,ATH,72,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,2800.0
+ATH,10,ATH,73,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,180.0
+ATH,10,ATH,74,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,10,ATH,75,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,10,ATH,76,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,10,ATH,77,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,2800.0
+ATH,10,ATH,78,Koszt zakupu: Biurko,0.0,0.0,0.0,0.0,0.0,180.0
+ATH,10,ATH,79,Koszt zakupu: Drukarka,0.0,0.0,0.0,0.0,0.0,250.0
+ATH,10,ATH,80,Koszt zakupu: Fotel,0.0,0.0,0.0,0.0,0.0,150.0
+ATH,10,ATH,81,Koszt zakupu: Telefon,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,10,ATH,82,Koszt zakupu: Zestaw komputerowy,0.0,0.0,0.0,0.0,0.0,2800.0
+ATH,10,ATH,83,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,9240.0
+ATH,10,ATH,84,Uruchomienie reklamy internetowej: Profil na Instangram,0.0,0.0,0.0,0.0,0.0,1200.0
+ATH,10,ATH,85,Utrzymanie reklamy internetowej: Profil na Instangram,0.0,0.0,0.0,0.0,0.0,1000.0
+ATH,10,ATH,86,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,98822.0,0.0
+ATH,10,ATH,87,Sprzedaż usługi: Step<br>(wejście jednorazowe),22344.0,0.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,88,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),26985.0,0.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,89,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),6541.0,0.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,90,Sprzedaż usługi: TRX<br>(wejście jednorazowe),19810.0,0.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,91,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),15624.0,0.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,92,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),76926.5,0.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,93,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),4896.0,0.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,94,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),65614.22,0.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,95,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),72128.0,0.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,96,Sprzedaż usługi: Trening wzmacniający<br>(wejście jednorazowe),6460.0,0.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,97,Sprzedaż usługi: TBC<br>(wejście jednorazowe),19240.0,0.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,98,Sprzedaż usługi: Joga<br>(wejście jednorazowe),21360.0,0.0,0.0,0.0,0.0,0.0
+ATH,10,ATH,99,Zakup zasobu od dostawcy: Bis,0.0,0.0,22790.0,0.0,0.0,0.0
+ATH,10,ATH,100,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+ATH,10,ATH,101,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+ATH,10,ATH,102,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,104.0
+ATH,10,ATH,103,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,228.0
+ATH,10,ATH,104,Koszty utrzymania sprzętu,0.0,0.0,0.0,0.0,0.0,65.0
+ATH,11,ATH,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,20.0
+ATH,11,ATH,2,Odsetki od kredytu,0.0,0.0,0.0,0.0,0.0,1665.83
+ATH,11,ATH,3,Odsetki od lokaty: Lokata (Luty - Grudzień),0.0,1250.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,4,Odsetki od lokaty: Lokata (Marzec - Grudzień),0.0,1143.72,0.0,0.0,0.0,0.0
+ATH,11,ATH,5,Odsetki od lokaty: Lokata (Kwiecień - Grudzień),0.0,10000.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,6,Odsetki od lokaty: Lokata (Maj - Grudzień),0.0,8803.69,0.0,0.0,0.0,0.0
+ATH,11,ATH,7,Odsetki od lokaty: Lokata (Czerwiec - Grudzień),0.0,9645.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,8,Odsetki od lokaty: Lokata (Sierpień - Grudzień),0.0,11666.68,0.0,0.0,0.0,0.0
+ATH,11,ATH,9,Odsetki od lokaty: Lokata (Listopad - Grudzień),0.0,4909.56,0.0,0.0,0.0,0.0
+ATH,11,ATH,10,Sprzedaż sprzętu: Atlas,0.0,750.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,11,Sprzedaż sprzętu: Zestaw ławek do ćwiczeń,0.0,150.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,12,Sprzedaż sprzętu: Pomost do podnoszenia ciężarów,0.0,1250.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,13,Sprzedaż sprzętu: Zestaw gum Power Band,0.0,75.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,14,Sprzedaż sprzętu: Zestaw sztang,0.0,150.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,15,Koszt zakupu: Atlas,0.0,0.0,0.0,0.0,0.0,3500.0
+ATH,11,ATH,16,Koszt zakupu: Pomost do podnoszenia ciężarów,0.0,0.0,0.0,0.0,0.0,5500.0
+ATH,11,ATH,17,Koszt zakupu: Zestaw gum Power Band,0.0,0.0,0.0,0.0,0.0,230.0
+ATH,11,ATH,18,Koszt zakupu: Zestaw ławek do ćwiczeń,0.0,0.0,0.0,0.0,0.0,600.0
+ATH,11,ATH,19,Koszt zakupu: Zestaw sztang,0.0,0.0,0.0,0.0,0.0,900.0
+ATH,11,ATH,20,Koszt zwolnienia Adrianna Kowalska,0.0,0.0,0.0,0.0,0.0,1436.0
+ATH,11,ATH,21,Koszt zatrudnienia: Katarzyna Dziura,0.0,0.0,0.0,0.0,0.0,500.0
+ATH,11,ATH,22,Koszt zakupu: Darmowe Wifi,0.0,0.0,0.0,0.0,0.0,200.0
+ATH,11,ATH,23,Koszt zakupu: Telewizor w strefie klienta,0.0,0.0,0.0,0.0,0.0,2300.0
+ATH,11,ATH,24,Koszt zakupu: Fotele w strefie klienta,0.0,0.0,0.0,0.0,0.0,2500.0
+ATH,11,ATH,25,Koszt zakupu: Automat z napojami dla klientów,0.0,0.0,0.0,0.0,0.0,2000.0
+ATH,11,ATH,26,Koszt zakupu udogodnień: Roślinność do biura,0.0,0.0,0.0,0.0,0.0,1100.0
+ATH,11,ATH,27,Koszt zakupu: Strefa relaksu,0.0,0.0,0.0,0.0,0.0,4000.0
+ATH,11,ATH,28,Koszt zakupu: Fotel do masażu,0.0,0.0,0.0,0.0,0.0,2500.0
+ATH,11,ATH,29,Koszt zakupu: Lodówka z napojami,0.0,0.0,0.0,0.0,0.0,1000.0
+ATH,11,ATH,30,Koszt zakupu: Kuchenka mikrofalowa,0.0,0.0,0.0,0.0,0.0,202.0
+ATH,11,ATH,31,Koszt zakupu: Stojak na rowery,0.0,0.0,0.0,0.0,0.0,1000.0
+ATH,11,ATH,32,Koszt zakupu: Klimatyzacja,0.0,0.0,0.0,0.0,0.0,3000.0
+ATH,11,ATH,33,Koszt zakupu: Automat z kawą fair trade,0.0,0.0,0.0,0.0,0.0,2500.0
+ATH,11,ATH,34,Koszt zakupu: Głośnik bluetooth,0.0,0.0,0.0,0.0,0.0,75.0
+ATH,11,ATH,35,Reklama tradycyjna: Ulotki,0.0,0.0,0.0,0.0,0.0,3080.0
+ATH,11,ATH,36,Utrzymanie reklamy internetowej: Profil na Instangram,0.0,0.0,0.0,0.0,0.0,1000.0
+ATH,11,ATH,37,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,99021.0,0.0
+ATH,11,ATH,38,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,18813.99
+ATH,11,ATH,39,Sprzedaż usługi: Step<br>(wejście jednorazowe),31640.0,0.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,40,Sprzedaż usługi: TBC<br>(wejście jednorazowe),39480.0,0.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,41,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),33075.0,0.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,42,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),10022.5,0.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,43,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),21325.5,0.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,44,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),6324.0,0.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,45,Sprzedaż usługi: TRX<br>(wejście jednorazowe),20895.0,0.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,46,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),87885.0,0.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,47,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),86240.0,0.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,48,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),74958.66,0.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,49,Sprzedaż usługi: Joga<br>(wejście jednorazowe),19200.0,0.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,50,Sprzedaż usługi: Trening wzmacniający<br>(wejście jednorazowe),4080.0,0.0,0.0,0.0,0.0,0.0
+ATH,11,ATH,51,Zakup zasobu od dostawcy: FullService,0.0,0.0,965.0,0.0,0.0,0.0
+ATH,11,ATH,52,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+ATH,11,ATH,53,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+ATH,11,ATH,54,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,55.0
+ATH,11,ATH,55,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,608.0
+ATH,11,ATH,56,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,2270.0
+ATH,12,ATH,1,Opłata za konto,0.0,0.0,0.0,0.0,0.0,20.0
+ATH,12,ATH,2,Sprzedaż sprzętu: Atlas,0.0,1700.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,3,Sprzedaż sprzętu: Pomost do podnoszenia ciężarów,0.0,2700.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,4,Sprzedaż sprzętu: Zestaw gum Power Band,0.0,110.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,5,Sprzedaż sprzętu: Zestaw ławek do ćwiczeń,0.0,300.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,6,Sprzedaż sprzętu: Zestaw sztang,0.0,400.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,7,Koszt zakupu: Atlas,0.0,0.0,0.0,0.0,0.0,2500.0
+ATH,12,ATH,8,Koszt zakupu: Pomost do podnoszenia ciężarów,0.0,0.0,0.0,0.0,0.0,4000.0
+ATH,12,ATH,9,Koszt zakupu: Zestaw gum Power Band,0.0,0.0,0.0,0.0,0.0,190.0
+ATH,12,ATH,10,Koszt zakupu: Zestaw ławek do ćwiczeń,0.0,0.0,0.0,0.0,0.0,450.0
+ATH,12,ATH,11,Koszt zakupu: Zestaw sztang,0.0,0.0,0.0,0.0,0.0,600.0
+ATH,12,ATH,12,Bonus dla pracownika: Małgorzata Miś,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,13,Bonus dla pracownika: Michał Mroczkowski,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,14,Bonus dla pracownika: Arkadiusz Rak,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,15,Bonus dla pracownika: Katarzyna Prus,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,16,Bonus dla pracownika: Paulina Nowak,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,17,Bonus dla pracownika: Marzena Mazur,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,18,Bonus dla pracownika: Wiktoria Karoluk,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,19,Bonus dla pracownika: Arkadiusz Smoła,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,20,Bonus dla pracownika: Anna Jędrzejewska,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,21,Bonus dla pracownika: Renata Gałan,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,22,Bonus dla pracownika: Grzegorz Mruka,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,23,Bonus dla pracownika: Katarzyna Dziura,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,24,Bonus dla pracownika: Edyta Tarnowska,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,25,Bonus dla pracownika: Małgorzata Tytus,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,26,Bonus dla pracownika: Grażyna Małka,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,27,Bonus dla pracownika: Krzysztof Woś,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,28,Bonus dla pracownika: Marek Kopeć,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,29,Bonus dla pracownika: Marek Potocki,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,30,Bonus dla pracownika: Grzegorz Krokus,0.0,0.0,0.0,0.0,1000.0,0.0
+ATH,12,ATH,31,Szkolenie w firmie: Edu for fitness,0.0,0.0,0.0,0.0,0.0,3850.0
+ATH,12,ATH,32,Reklama tradycyjna: Fitness TV,0.0,0.0,0.0,0.0,0.0,60000.0
+ATH,12,ATH,33,Uruchomienie reklamy internetowej: Profil na Facebook,0.0,0.0,0.0,0.0,0.0,1200.0
+ATH,12,ATH,34,Utrzymanie reklamy internetowej: Profil na Facebook,0.0,0.0,0.0,0.0,0.0,1000.0
+ATH,12,ATH,35,Utrzymanie reklamy internetowej: Profil na Instangram,0.0,0.0,0.0,0.0,0.0,1000.0
+ATH,12,ATH,36,Wynagrodzenia pracowników,0.0,0.0,0.0,0.0,99021.0,0.0
+ATH,12,ATH,37,Składki ZUS pracodawcy,0.0,0.0,0.0,0.0,0.0,18813.99
+ATH,12,ATH,38,Sprzedaż usługi: Trening - zdrowy kręgosłup<br>(wejście jednorazowe),4853.0,0.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,39,Sprzedaż usługi: Pilates<br>(wejście jednorazowe),14700.0,0.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,40,Sprzedaż usługi: Zumba<br>(wejście jednorazowe),11340.0,0.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,41,Sprzedaż usługi: TRX<br>(wejście jednorazowe),11900.0,0.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,42,Sprzedaż usługi: Trening dla kobiet po ciąży<br>(wejście jednorazowe),6120.0,0.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,43,Sprzedaż usługi: Bodybuilding<br>(wejście jednorazowe),65100.0,0.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,44,Sprzedaż usługi: Kettlebell trening<br>(wejście jednorazowe),57894.9,0.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,45,Sprzedaż usługi: Joga<br>(wejście jednorazowe),9438.0,0.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,46,Sprzedaż usługi: TBC<br>(wejście jednorazowe),8250.0,0.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,47,Sprzedaż usługi: Step<br>(wejście jednorazowe),7280.0,0.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,48,Sprzedaż usługi: Trening wzmacniający<br>(wejście jednorazowe),3060.0,0.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,49,Sprzedaż usługi: Crossfit<br>(wejście jednorazowe),25920.0,0.0,0.0,0.0,0.0,0.0
+ATH,12,ATH,50,Miesięczny koszt utrzymania klubu,0.0,0.0,0.0,0.0,0.0,2000.0
+ATH,12,ATH,51,Koszt magazynowania,0.0,0.0,0.0,0.0,0.0,50.0
+ATH,12,ATH,52,Koszt biura rachunkowego,0.0,0.0,0.0,0.0,0.0,53.0
+ATH,12,ATH,53,Obsługa kadrowo-płacowa,0.0,0.0,0.0,0.0,0.0,608.0
+ATH,12,ATH,54,Koszty utrzymania udogodnień i benefitów,0.0,0.0,0.0,0.0,0.0,2270.0

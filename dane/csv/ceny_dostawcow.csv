@@ -1,0 +1,1081 @@
+﻿gra,runda,dostawca,zasob,jakosc,cena
+MDEM,2,FullService,Napój izotoniczny,1,22.41
+MDEM,2,FullService,Napój izotoniczny,2,25.83
+MDEM,2,FullService,Napój izotoniczny,3,29.78
+MDEM,2,FullService,Płyn do dezynfekcji,1,51.0
+MDEM,2,FullService,Płyn do dezynfekcji,2,53.0
+MDEM,2,FullService,Płyn do dezynfekcji,3,57.0
+MDEM,2,FullService,Ręcznik papierowy,1,33.0
+MDEM,2,FullService,Ręcznik papierowy,2,34.0
+MDEM,2,FullService,Ręcznik papierowy,3,36.0
+MDEM,2,FullService,Woda,1,20.0
+MDEM,2,FullService,Woda,2,22.0
+MDEM,2,FullService,Woda,3,27.0
+MDEM,2,InterShop,Napój izotoniczny,1,25.0
+MDEM,2,InterShop,Napój izotoniczny,2,29.77
+MDEM,2,InterShop,Napój izotoniczny,3,33.86
+MDEM,2,InterShop,Płyn do dezynfekcji,1,52.0
+MDEM,2,InterShop,Płyn do dezynfekcji,2,57.0
+MDEM,2,InterShop,Płyn do dezynfekcji,3,58.0
+MDEM,2,InterShop,Ręcznik papierowy,1,35.0
+MDEM,2,InterShop,Ręcznik papierowy,2,40.0
+MDEM,2,InterShop,Ręcznik papierowy,3,41.0
+MDEM,2,InterShop,Woda,1,21.0
+MDEM,2,InterShop,Woda,2,23.0
+MDEM,2,InterShop,Woda,3,24.0
+MDEM,2,OfficeShop,Napój izotoniczny,1,26.8
+MDEM,2,OfficeShop,Napój izotoniczny,2,27.4
+MDEM,2,OfficeShop,Napój izotoniczny,3,29.5
+MDEM,2,OfficeShop,Płyn do dezynfekcji,1,46.0
+MDEM,2,OfficeShop,Płyn do dezynfekcji,2,52.0
+MDEM,2,OfficeShop,Płyn do dezynfekcji,3,64.0
+MDEM,2,OfficeShop,Ręcznik papierowy,1,35.0
+MDEM,2,OfficeShop,Ręcznik papierowy,2,41.0
+MDEM,2,OfficeShop,Ręcznik papierowy,3,42.0
+MDEM,2,OfficeShop,Woda,1,20.0
+MDEM,2,OfficeShop,Woda,2,21.0
+MDEM,2,OfficeShop,Woda,3,31.0
+MDEM,3,FullService,Napój izotoniczny,1,21.81
+MDEM,3,FullService,Napój izotoniczny,2,27.39
+MDEM,3,FullService,Napój izotoniczny,3,30.17
+MDEM,3,FullService,Płyn do dezynfekcji,1,50.0
+MDEM,3,FullService,Płyn do dezynfekcji,2,52.0
+MDEM,3,FullService,Płyn do dezynfekcji,3,56.0
+MDEM,3,FullService,Ręcznik papierowy,1,33.0
+MDEM,3,FullService,Ręcznik papierowy,2,38.0
+MDEM,3,FullService,Ręcznik papierowy,3,39.0
+MDEM,3,FullService,Woda,1,20.0
+MDEM,3,FullService,Woda,2,22.0
+MDEM,3,FullService,Woda,3,26.0
+MDEM,3,InterShop,Napój izotoniczny,1,24.0
+MDEM,3,InterShop,Napój izotoniczny,2,29.6
+MDEM,3,InterShop,Napój izotoniczny,3,32.49
+MDEM,3,InterShop,Płyn do dezynfekcji,1,50.0
+MDEM,3,InterShop,Płyn do dezynfekcji,2,55.0
+MDEM,3,InterShop,Płyn do dezynfekcji,3,58.0
+MDEM,3,InterShop,Ręcznik papierowy,1,37.0
+MDEM,3,InterShop,Ręcznik papierowy,2,39.0
+MDEM,3,InterShop,Ręcznik papierowy,3,41.0
+MDEM,3,InterShop,Woda,1,20.0
+MDEM,3,InterShop,Woda,2,22.0
+MDEM,3,InterShop,Woda,3,25.0
+MDEM,3,OfficeShop,Napój izotoniczny,1,26.52
+MDEM,3,OfficeShop,Napój izotoniczny,2,27.49
+MDEM,3,OfficeShop,Napój izotoniczny,3,27.54
+MDEM,3,OfficeShop,Płyn do dezynfekcji,1,49.0
+MDEM,3,OfficeShop,Płyn do dezynfekcji,2,52.0
+MDEM,3,OfficeShop,Płyn do dezynfekcji,3,60.0
+MDEM,3,OfficeShop,Ręcznik papierowy,1,35.0
+MDEM,3,OfficeShop,Ręcznik papierowy,2,37.0
+MDEM,3,OfficeShop,Ręcznik papierowy,3,41.0
+MDEM,3,OfficeShop,Woda,1,21.0
+MDEM,3,OfficeShop,Woda,2,25.0
+MDEM,3,OfficeShop,Woda,3,29.0
+MDEM,4,FullService,Napój izotoniczny,1,21.31
+MDEM,4,FullService,Napój izotoniczny,2,26.45
+MDEM,4,FullService,Napój izotoniczny,3,28.39
+MDEM,4,FullService,Płyn do dezynfekcji,1,51.0
+MDEM,4,FullService,Płyn do dezynfekcji,2,54.0
+MDEM,4,FullService,Płyn do dezynfekcji,3,56.0
+MDEM,4,FullService,Ręcznik papierowy,1,34.0
+MDEM,4,FullService,Ręcznik papierowy,2,36.0
+MDEM,4,FullService,Ręcznik papierowy,3,40.0
+MDEM,4,FullService,Woda,1,21.0
+MDEM,4,FullService,Woda,2,22.0
+MDEM,4,FullService,Woda,3,26.0
+MDEM,4,InterShop,Napój izotoniczny,1,24.0
+MDEM,4,InterShop,Napój izotoniczny,2,28.44
+MDEM,4,InterShop,Napój izotoniczny,3,32.3
+MDEM,4,InterShop,Płyn do dezynfekcji,1,51.0
+MDEM,4,InterShop,Płyn do dezynfekcji,2,54.0
+MDEM,4,InterShop,Płyn do dezynfekcji,3,58.0
+MDEM,4,InterShop,Ręcznik papierowy,1,37.0
+MDEM,4,InterShop,Ręcznik papierowy,2,39.0
+MDEM,4,InterShop,Ręcznik papierowy,3,41.0
+MDEM,4,InterShop,Woda,1,20.0
+MDEM,4,InterShop,Woda,2,22.0
+MDEM,4,InterShop,Woda,3,24.0
+MDEM,4,OfficeShop,Napój izotoniczny,1,25.32
+MDEM,4,OfficeShop,Napój izotoniczny,2,26.92
+MDEM,4,OfficeShop,Napój izotoniczny,3,30.21
+MDEM,4,OfficeShop,Płyn do dezynfekcji,1,47.0
+MDEM,4,OfficeShop,Płyn do dezynfekcji,2,51.0
+MDEM,4,OfficeShop,Płyn do dezynfekcji,3,63.0
+MDEM,4,OfficeShop,Ręcznik papierowy,1,34.0
+MDEM,4,OfficeShop,Ręcznik papierowy,2,38.0
+MDEM,4,OfficeShop,Ręcznik papierowy,3,39.0
+MDEM,4,OfficeShop,Woda,1,21.0
+MDEM,4,OfficeShop,Woda,2,25.0
+MDEM,4,OfficeShop,Woda,3,29.0
+MDEM,4,Traftixx,Napój izotoniczny,1,23.0
+MDEM,4,Traftixx,Napój izotoniczny,2,28.28
+MDEM,4,Traftixx,Napój izotoniczny,3,30.33
+MDEM,4,Traftixx,Płyn do dezynfekcji,1,56.0
+MDEM,4,Traftixx,Płyn do dezynfekcji,2,57.0
+MDEM,4,Traftixx,Płyn do dezynfekcji,3,58.0
+MDEM,4,Traftixx,Ręcznik papierowy,1,35.0
+MDEM,4,Traftixx,Ręcznik papierowy,2,36.0
+MDEM,4,Traftixx,Ręcznik papierowy,3,37.0
+MDEM,4,Traftixx,Woda,1,21.0
+MDEM,4,Traftixx,Woda,2,22.0
+MDEM,4,Traftixx,Woda,3,23.0
+MDEM,4,DealTag,Napój izotoniczny,1,24.0
+MDEM,4,DealTag,Napój izotoniczny,2,26.75
+MDEM,4,DealTag,Napój izotoniczny,3,32.43
+MDEM,4,DealTag,Płyn do dezynfekcji,1,48.0
+MDEM,4,DealTag,Płyn do dezynfekcji,2,53.0
+MDEM,4,DealTag,Płyn do dezynfekcji,3,60.0
+MDEM,4,DealTag,Ręcznik papierowy,1,36.0
+MDEM,4,DealTag,Ręcznik papierowy,2,37.0
+MDEM,4,DealTag,Ręcznik papierowy,3,39.0
+MDEM,4,DealTag,Woda,1,21.0
+MDEM,4,DealTag,Woda,2,22.0
+MDEM,4,DealTag,Woda,3,23.0
+MDEM,4,Bis,Napój izotoniczny,1,23.0
+MDEM,4,Bis,Napój izotoniczny,2,50.0
+MDEM,4,Bis,Napój izotoniczny,3,75.0
+MDEM,4,Bis,Płyn do dezynfekcji,1,50.0
+MDEM,4,Bis,Płyn do dezynfekcji,2,56.0
+MDEM,4,Bis,Płyn do dezynfekcji,3,63.0
+MDEM,4,Bis,Ręcznik papierowy,1,35.0
+MDEM,4,Bis,Ręcznik papierowy,2,37.0
+MDEM,4,Bis,Ręcznik papierowy,3,38.0
+MDEM,4,Bis,Woda,1,20.0
+MDEM,4,Bis,Woda,2,41.0
+MDEM,4,Bis,Woda,3,63.0
+MDEM,5,FullService,Napój izotoniczny,1,20.62
+MDEM,5,FullService,Napój izotoniczny,2,27.65
+MDEM,5,FullService,Napój izotoniczny,3,29.85
+MDEM,5,FullService,Płyn do dezynfekcji,1,52.0
+MDEM,5,FullService,Płyn do dezynfekcji,2,54.0
+MDEM,5,FullService,Płyn do dezynfekcji,3,58.0
+MDEM,5,FullService,Ręcznik papierowy,1,35.0
+MDEM,5,FullService,Ręcznik papierowy,2,37.0
+MDEM,5,FullService,Ręcznik papierowy,3,38.0
+MDEM,5,FullService,Woda,1,21.0
+MDEM,5,FullService,Woda,2,23.0
+MDEM,5,FullService,Woda,3,27.0
+MDEM,5,InterShop,Napój izotoniczny,1,23.0
+MDEM,5,InterShop,Napój izotoniczny,2,28.9
+MDEM,5,InterShop,Napój izotoniczny,3,32.15
+MDEM,5,InterShop,Płyn do dezynfekcji,1,48.0
+MDEM,5,InterShop,Płyn do dezynfekcji,2,56.0
+MDEM,5,InterShop,Płyn do dezynfekcji,3,61.0
+MDEM,5,InterShop,Ręcznik papierowy,1,37.0
+MDEM,5,InterShop,Ręcznik papierowy,2,38.0
+MDEM,5,InterShop,Ręcznik papierowy,3,42.0
+MDEM,5,InterShop,Woda,1,21.0
+MDEM,5,InterShop,Woda,2,23.0
+MDEM,5,InterShop,Woda,3,25.0
+MDEM,5,OfficeShop,Napój izotoniczny,1,26.92
+MDEM,5,OfficeShop,Napój izotoniczny,2,27.25
+MDEM,5,OfficeShop,Napój izotoniczny,3,29.71
+MDEM,5,OfficeShop,Płyn do dezynfekcji,1,48.0
+MDEM,5,OfficeShop,Płyn do dezynfekcji,2,49.0
+MDEM,5,OfficeShop,Płyn do dezynfekcji,3,64.0
+MDEM,5,OfficeShop,Ręcznik papierowy,1,35.0
+MDEM,5,OfficeShop,Ręcznik papierowy,2,38.0
+MDEM,5,OfficeShop,Ręcznik papierowy,3,40.0
+MDEM,5,OfficeShop,Woda,1,20.0
+MDEM,5,OfficeShop,Woda,2,21.0
+MDEM,5,OfficeShop,Woda,3,29.0
+MDEM,5,Traftixx,Napój izotoniczny,1,24.0
+MDEM,5,Traftixx,Napój izotoniczny,2,27.92
+MDEM,5,Traftixx,Napój izotoniczny,3,30.87
+MDEM,5,Traftixx,Płyn do dezynfekcji,1,53.0
+MDEM,5,Traftixx,Płyn do dezynfekcji,2,56.0
+MDEM,5,Traftixx,Płyn do dezynfekcji,3,59.0
+MDEM,5,Traftixx,Ręcznik papierowy,1,37.0
+MDEM,5,Traftixx,Ręcznik papierowy,2,39.0
+MDEM,5,Traftixx,Ręcznik papierowy,3,41.0
+MDEM,5,Traftixx,Woda,1,22.0
+MDEM,5,Traftixx,Woda,2,24.0
+MDEM,5,Traftixx,Woda,3,25.0
+MDEM,5,DealTag,Napój izotoniczny,1,23.0
+MDEM,5,DealTag,Napój izotoniczny,2,25.27
+MDEM,5,DealTag,Napój izotoniczny,3,32.87
+MDEM,5,DealTag,Płyn do dezynfekcji,1,48.0
+MDEM,5,DealTag,Płyn do dezynfekcji,2,58.0
+MDEM,5,DealTag,Płyn do dezynfekcji,3,59.0
+MDEM,5,DealTag,Ręcznik papierowy,1,36.0
+MDEM,5,DealTag,Ręcznik papierowy,2,38.0
+MDEM,5,DealTag,Ręcznik papierowy,3,39.0
+MDEM,5,DealTag,Woda,1,20.0
+MDEM,5,DealTag,Woda,2,22.0
+MDEM,5,DealTag,Woda,3,23.0
+MDEM,5,Bis,Napój izotoniczny,1,24.0
+MDEM,5,Bis,Napój izotoniczny,2,50.0
+MDEM,5,Bis,Napój izotoniczny,3,72.0
+MDEM,5,Bis,Płyn do dezynfekcji,1,50.0
+MDEM,5,Bis,Płyn do dezynfekcji,2,53.0
+MDEM,5,Bis,Płyn do dezynfekcji,3,61.0
+MDEM,5,Bis,Ręcznik papierowy,1,36.0
+MDEM,5,Bis,Ręcznik papierowy,2,37.0
+MDEM,5,Bis,Ręcznik papierowy,3,38.0
+MDEM,5,Bis,Woda,1,20.0
+MDEM,5,Bis,Woda,2,42.0
+MDEM,5,Bis,Woda,3,60.0
+MDEM,6,FullService,Napój izotoniczny,1,20.77
+MDEM,6,FullService,Napój izotoniczny,2,25.89
+MDEM,6,FullService,Napój izotoniczny,3,28.09
+MDEM,6,FullService,Płyn do dezynfekcji,1,52.0
+MDEM,6,FullService,Płyn do dezynfekcji,2,55.0
+MDEM,6,FullService,Płyn do dezynfekcji,3,58.0
+MDEM,6,FullService,Ręcznik papierowy,1,34.0
+MDEM,6,FullService,Ręcznik papierowy,2,36.0
+MDEM,6,FullService,Ręcznik papierowy,3,37.0
+MDEM,6,FullService,Woda,1,21.0
+MDEM,6,FullService,Woda,2,23.0
+MDEM,6,FullService,Woda,3,25.0
+MDEM,6,InterShop,Napój izotoniczny,1,24.0
+MDEM,6,InterShop,Napój izotoniczny,2,28.95
+MDEM,6,InterShop,Napój izotoniczny,3,35.25
+MDEM,6,InterShop,Płyn do dezynfekcji,1,51.0
+MDEM,6,InterShop,Płyn do dezynfekcji,2,53.0
+MDEM,6,InterShop,Płyn do dezynfekcji,3,61.0
+MDEM,6,InterShop,Ręcznik papierowy,1,37.0
+MDEM,6,InterShop,Ręcznik papierowy,2,38.0
+MDEM,6,InterShop,Ręcznik papierowy,3,39.0
+MDEM,6,InterShop,Woda,1,21.0
+MDEM,6,InterShop,Woda,2,22.0
+MDEM,6,InterShop,Woda,3,24.0
+MDEM,6,OfficeShop,Napój izotoniczny,1,26.1
+MDEM,6,OfficeShop,Napój izotoniczny,2,27.27
+MDEM,6,OfficeShop,Napój izotoniczny,3,27.66
+MDEM,6,OfficeShop,Płyn do dezynfekcji,1,47.0
+MDEM,6,OfficeShop,Płyn do dezynfekcji,2,50.0
+MDEM,6,OfficeShop,Płyn do dezynfekcji,3,60.0
+MDEM,6,OfficeShop,Ręcznik papierowy,1,33.0
+MDEM,6,OfficeShop,Ręcznik papierowy,2,38.0
+MDEM,6,OfficeShop,Ręcznik papierowy,3,39.0
+MDEM,6,OfficeShop,Woda,1,19.0
+MDEM,6,OfficeShop,Woda,2,20.0
+MDEM,6,OfficeShop,Woda,3,29.0
+MDEM,6,Traftixx,Napój izotoniczny,1,24.0
+MDEM,6,Traftixx,Napój izotoniczny,2,27.4
+MDEM,6,Traftixx,Napój izotoniczny,3,30.6
+MDEM,6,Traftixx,Płyn do dezynfekcji,1,53.0
+MDEM,6,Traftixx,Płyn do dezynfekcji,2,57.0
+MDEM,6,Traftixx,Płyn do dezynfekcji,3,58.0
+MDEM,6,Traftixx,Ręcznik papierowy,1,35.0
+MDEM,6,Traftixx,Ręcznik papierowy,2,36.0
+MDEM,6,Traftixx,Ręcznik papierowy,3,40.0
+MDEM,6,Traftixx,Woda,1,21.0
+MDEM,6,Traftixx,Woda,2,22.0
+MDEM,6,Traftixx,Woda,3,23.0
+MDEM,6,DealTag,Napój izotoniczny,1,25.0
+MDEM,6,DealTag,Napój izotoniczny,2,26.32
+MDEM,6,DealTag,Napój izotoniczny,3,35.13
+MDEM,6,DealTag,Płyn do dezynfekcji,1,48.0
+MDEM,6,DealTag,Płyn do dezynfekcji,2,56.0
+MDEM,6,DealTag,Płyn do dezynfekcji,3,60.0
+MDEM,6,DealTag,Ręcznik papierowy,1,36.0
+MDEM,6,DealTag,Ręcznik papierowy,2,38.0
+MDEM,6,DealTag,Ręcznik papierowy,3,39.0
+MDEM,6,DealTag,Woda,1,21.0
+MDEM,6,DealTag,Woda,2,23.0
+MDEM,6,DealTag,Woda,3,25.0
+MDEM,6,Bis,Napój izotoniczny,1,25.0
+MDEM,6,Bis,Napój izotoniczny,2,50.0
+MDEM,6,Bis,Napój izotoniczny,3,69.0
+MDEM,6,Bis,Płyn do dezynfekcji,1,49.0
+MDEM,6,Bis,Płyn do dezynfekcji,2,56.0
+MDEM,6,Bis,Płyn do dezynfekcji,3,58.0
+MDEM,6,Bis,Ręcznik papierowy,1,34.0
+MDEM,6,Bis,Ręcznik papierowy,2,37.0
+MDEM,6,Bis,Ręcznik papierowy,3,39.0
+MDEM,6,Bis,Woda,1,21.0
+MDEM,6,Bis,Woda,2,41.0
+MDEM,6,Bis,Woda,3,58.0
+MDEM,7,FullService,Napój izotoniczny,1,21.5
+MDEM,7,FullService,Napój izotoniczny,2,26.69
+MDEM,7,FullService,Napój izotoniczny,3,29.28
+MDEM,7,FullService,Płyn do dezynfekcji,1,50.0
+MDEM,7,FullService,Płyn do dezynfekcji,2,54.0
+MDEM,7,FullService,Płyn do dezynfekcji,3,56.0
+MDEM,7,FullService,Ręcznik papierowy,1,34.0
+MDEM,7,FullService,Ręcznik papierowy,2,37.0
+MDEM,7,FullService,Ręcznik papierowy,3,38.0
+MDEM,7,FullService,Woda,1,20.0
+MDEM,7,FullService,Woda,2,22.0
+MDEM,7,FullService,Woda,3,25.0
+MDEM,7,InterShop,Napój izotoniczny,1,23.0
+MDEM,7,InterShop,Napój izotoniczny,2,27.8
+MDEM,7,InterShop,Napój izotoniczny,3,34.46
+MDEM,7,InterShop,Płyn do dezynfekcji,1,52.0
+MDEM,7,InterShop,Płyn do dezynfekcji,2,53.0
+MDEM,7,InterShop,Płyn do dezynfekcji,3,57.0
+MDEM,7,InterShop,Ręcznik papierowy,1,36.0
+MDEM,7,InterShop,Ręcznik papierowy,2,37.0
+MDEM,7,InterShop,Ręcznik papierowy,3,42.0
+MDEM,7,InterShop,Woda,1,20.0
+MDEM,7,InterShop,Woda,2,22.0
+MDEM,7,InterShop,Woda,3,25.0
+MDEM,7,OfficeShop,Napój izotoniczny,1,26.89
+MDEM,7,OfficeShop,Napój izotoniczny,2,27.29
+MDEM,7,OfficeShop,Napój izotoniczny,3,27.57
+MDEM,7,OfficeShop,Płyn do dezynfekcji,1,48.0
+MDEM,7,OfficeShop,Płyn do dezynfekcji,2,50.0
+MDEM,7,OfficeShop,Płyn do dezynfekcji,3,64.0
+MDEM,7,OfficeShop,Ręcznik papierowy,1,35.0
+MDEM,7,OfficeShop,Ręcznik papierowy,2,40.0
+MDEM,7,OfficeShop,Ręcznik papierowy,3,42.0
+MDEM,7,OfficeShop,Woda,1,21.0
+MDEM,7,OfficeShop,Woda,2,25.0
+MDEM,7,OfficeShop,Woda,3,29.0
+MDEM,7,Traftixx,Napój izotoniczny,1,23.0
+MDEM,7,Traftixx,Napój izotoniczny,2,28.77
+MDEM,7,Traftixx,Napój izotoniczny,3,30.75
+MDEM,7,Traftixx,Płyn do dezynfekcji,1,55.0
+MDEM,7,Traftixx,Płyn do dezynfekcji,2,57.0
+MDEM,7,Traftixx,Płyn do dezynfekcji,3,58.0
+MDEM,7,Traftixx,Ręcznik papierowy,1,35.0
+MDEM,7,Traftixx,Ręcznik papierowy,2,37.0
+MDEM,7,Traftixx,Ręcznik papierowy,3,38.0
+MDEM,7,Traftixx,Woda,1,21.0
+MDEM,7,Traftixx,Woda,2,22.0
+MDEM,7,Traftixx,Woda,3,25.0
+MDEM,7,DealTag,Napój izotoniczny,1,24.0
+MDEM,7,DealTag,Napój izotoniczny,2,25.43
+MDEM,7,DealTag,Napój izotoniczny,3,35.04
+MDEM,7,DealTag,Płyn do dezynfekcji,1,50.0
+MDEM,7,DealTag,Płyn do dezynfekcji,2,53.0
+MDEM,7,DealTag,Płyn do dezynfekcji,3,56.0
+MDEM,7,DealTag,Ręcznik papierowy,1,36.0
+MDEM,7,DealTag,Ręcznik papierowy,2,38.0
+MDEM,7,DealTag,Ręcznik papierowy,3,39.0
+MDEM,7,DealTag,Woda,1,21.0
+MDEM,7,DealTag,Woda,2,22.0
+MDEM,7,DealTag,Woda,3,23.0
+MDEM,7,Bis,Napój izotoniczny,1,24.0
+MDEM,7,Bis,Napój izotoniczny,2,47.0
+MDEM,7,Bis,Napój izotoniczny,3,75.0
+MDEM,7,Bis,Płyn do dezynfekcji,1,51.0
+MDEM,7,Bis,Płyn do dezynfekcji,2,53.0
+MDEM,7,Bis,Płyn do dezynfekcji,3,63.0
+MDEM,7,Bis,Ręcznik papierowy,1,38.0
+MDEM,7,Bis,Ręcznik papierowy,2,40.0
+MDEM,7,Bis,Ręcznik papierowy,3,42.0
+MDEM,7,Bis,Woda,1,19.0
+MDEM,7,Bis,Woda,2,40.0
+MDEM,7,Bis,Woda,3,61.0
+ATH,2,FullService,Napój izotoniczny,1,22.41
+ATH,2,FullService,Napój izotoniczny,2,25.83
+ATH,2,FullService,Napój izotoniczny,3,29.78
+ATH,2,FullService,Płyn do dezynfekcji,1,51.0
+ATH,2,FullService,Płyn do dezynfekcji,2,53.0
+ATH,2,FullService,Płyn do dezynfekcji,3,57.0
+ATH,2,FullService,Ręcznik papierowy,1,33.0
+ATH,2,FullService,Ręcznik papierowy,2,34.0
+ATH,2,FullService,Ręcznik papierowy,3,36.0
+ATH,2,FullService,Woda,1,20.0
+ATH,2,FullService,Woda,2,22.0
+ATH,2,FullService,Woda,3,27.0
+ATH,2,InterShop,Napój izotoniczny,1,25.0
+ATH,2,InterShop,Napój izotoniczny,2,29.77
+ATH,2,InterShop,Napój izotoniczny,3,33.86
+ATH,2,InterShop,Płyn do dezynfekcji,1,52.0
+ATH,2,InterShop,Płyn do dezynfekcji,2,57.0
+ATH,2,InterShop,Płyn do dezynfekcji,3,58.0
+ATH,2,InterShop,Ręcznik papierowy,1,35.0
+ATH,2,InterShop,Ręcznik papierowy,2,40.0
+ATH,2,InterShop,Ręcznik papierowy,3,41.0
+ATH,2,InterShop,Woda,1,21.0
+ATH,2,InterShop,Woda,2,23.0
+ATH,2,InterShop,Woda,3,24.0
+ATH,2,OfficeShop,Napój izotoniczny,1,26.8
+ATH,2,OfficeShop,Napój izotoniczny,2,27.4
+ATH,2,OfficeShop,Napój izotoniczny,3,29.5
+ATH,2,OfficeShop,Płyn do dezynfekcji,1,46.0
+ATH,2,OfficeShop,Płyn do dezynfekcji,2,52.0
+ATH,2,OfficeShop,Płyn do dezynfekcji,3,64.0
+ATH,2,OfficeShop,Ręcznik papierowy,1,35.0
+ATH,2,OfficeShop,Ręcznik papierowy,2,41.0
+ATH,2,OfficeShop,Ręcznik papierowy,3,42.0
+ATH,2,OfficeShop,Woda,1,20.0
+ATH,2,OfficeShop,Woda,2,21.0
+ATH,2,OfficeShop,Woda,3,31.0
+ATH,3,FullService,Napój izotoniczny,1,21.81
+ATH,3,FullService,Napój izotoniczny,2,27.39
+ATH,3,FullService,Napój izotoniczny,3,30.17
+ATH,3,FullService,Płyn do dezynfekcji,1,50.0
+ATH,3,FullService,Płyn do dezynfekcji,2,52.0
+ATH,3,FullService,Płyn do dezynfekcji,3,56.0
+ATH,3,FullService,Ręcznik papierowy,1,33.0
+ATH,3,FullService,Ręcznik papierowy,2,38.0
+ATH,3,FullService,Ręcznik papierowy,3,39.0
+ATH,3,FullService,Woda,1,20.0
+ATH,3,FullService,Woda,2,22.0
+ATH,3,FullService,Woda,3,26.0
+ATH,3,InterShop,Napój izotoniczny,1,24.0
+ATH,3,InterShop,Napój izotoniczny,2,29.6
+ATH,3,InterShop,Napój izotoniczny,3,32.49
+ATH,3,InterShop,Płyn do dezynfekcji,1,50.0
+ATH,3,InterShop,Płyn do dezynfekcji,2,55.0
+ATH,3,InterShop,Płyn do dezynfekcji,3,58.0
+ATH,3,InterShop,Ręcznik papierowy,1,37.0
+ATH,3,InterShop,Ręcznik papierowy,2,39.0
+ATH,3,InterShop,Ręcznik papierowy,3,41.0
+ATH,3,InterShop,Woda,1,20.0
+ATH,3,InterShop,Woda,2,22.0
+ATH,3,InterShop,Woda,3,25.0
+ATH,3,OfficeShop,Napój izotoniczny,1,26.52
+ATH,3,OfficeShop,Napój izotoniczny,2,27.49
+ATH,3,OfficeShop,Napój izotoniczny,3,27.54
+ATH,3,OfficeShop,Płyn do dezynfekcji,1,49.0
+ATH,3,OfficeShop,Płyn do dezynfekcji,2,52.0
+ATH,3,OfficeShop,Płyn do dezynfekcji,3,60.0
+ATH,3,OfficeShop,Ręcznik papierowy,1,35.0
+ATH,3,OfficeShop,Ręcznik papierowy,2,37.0
+ATH,3,OfficeShop,Ręcznik papierowy,3,41.0
+ATH,3,OfficeShop,Woda,1,21.0
+ATH,3,OfficeShop,Woda,2,25.0
+ATH,3,OfficeShop,Woda,3,29.0
+ATH,4,FullService,Napój izotoniczny,1,21.31
+ATH,4,FullService,Napój izotoniczny,2,26.45
+ATH,4,FullService,Napój izotoniczny,3,28.39
+ATH,4,FullService,Płyn do dezynfekcji,1,51.0
+ATH,4,FullService,Płyn do dezynfekcji,2,54.0
+ATH,4,FullService,Płyn do dezynfekcji,3,56.0
+ATH,4,FullService,Ręcznik papierowy,1,34.0
+ATH,4,FullService,Ręcznik papierowy,2,36.0
+ATH,4,FullService,Ręcznik papierowy,3,40.0
+ATH,4,FullService,Woda,1,21.0
+ATH,4,FullService,Woda,2,22.0
+ATH,4,FullService,Woda,3,26.0
+ATH,4,InterShop,Napój izotoniczny,1,24.0
+ATH,4,InterShop,Napój izotoniczny,2,28.44
+ATH,4,InterShop,Napój izotoniczny,3,32.3
+ATH,4,InterShop,Płyn do dezynfekcji,1,51.0
+ATH,4,InterShop,Płyn do dezynfekcji,2,54.0
+ATH,4,InterShop,Płyn do dezynfekcji,3,58.0
+ATH,4,InterShop,Ręcznik papierowy,1,37.0
+ATH,4,InterShop,Ręcznik papierowy,2,39.0
+ATH,4,InterShop,Ręcznik papierowy,3,41.0
+ATH,4,InterShop,Woda,1,20.0
+ATH,4,InterShop,Woda,2,22.0
+ATH,4,InterShop,Woda,3,24.0
+ATH,4,OfficeShop,Napój izotoniczny,1,25.32
+ATH,4,OfficeShop,Napój izotoniczny,2,26.92
+ATH,4,OfficeShop,Napój izotoniczny,3,30.21
+ATH,4,OfficeShop,Płyn do dezynfekcji,1,47.0
+ATH,4,OfficeShop,Płyn do dezynfekcji,2,51.0
+ATH,4,OfficeShop,Płyn do dezynfekcji,3,63.0
+ATH,4,OfficeShop,Ręcznik papierowy,1,34.0
+ATH,4,OfficeShop,Ręcznik papierowy,2,38.0
+ATH,4,OfficeShop,Ręcznik papierowy,3,39.0
+ATH,4,OfficeShop,Woda,1,21.0
+ATH,4,OfficeShop,Woda,2,25.0
+ATH,4,OfficeShop,Woda,3,29.0
+ATH,4,Traftixx,Napój izotoniczny,1,23.0
+ATH,4,Traftixx,Napój izotoniczny,2,28.28
+ATH,4,Traftixx,Napój izotoniczny,3,30.33
+ATH,4,Traftixx,Płyn do dezynfekcji,1,56.0
+ATH,4,Traftixx,Płyn do dezynfekcji,2,57.0
+ATH,4,Traftixx,Płyn do dezynfekcji,3,58.0
+ATH,4,Traftixx,Ręcznik papierowy,1,35.0
+ATH,4,Traftixx,Ręcznik papierowy,2,36.0
+ATH,4,Traftixx,Ręcznik papierowy,3,37.0
+ATH,4,Traftixx,Woda,1,21.0
+ATH,4,Traftixx,Woda,2,22.0
+ATH,4,Traftixx,Woda,3,23.0
+ATH,4,DealTag,Napój izotoniczny,1,24.0
+ATH,4,DealTag,Napój izotoniczny,2,26.75
+ATH,4,DealTag,Napój izotoniczny,3,32.43
+ATH,4,DealTag,Płyn do dezynfekcji,1,48.0
+ATH,4,DealTag,Płyn do dezynfekcji,2,53.0
+ATH,4,DealTag,Płyn do dezynfekcji,3,60.0
+ATH,4,DealTag,Ręcznik papierowy,1,36.0
+ATH,4,DealTag,Ręcznik papierowy,2,37.0
+ATH,4,DealTag,Ręcznik papierowy,3,39.0
+ATH,4,DealTag,Woda,1,21.0
+ATH,4,DealTag,Woda,2,22.0
+ATH,4,DealTag,Woda,3,23.0
+ATH,4,Bis,Napój izotoniczny,1,23.0
+ATH,4,Bis,Napój izotoniczny,2,50.0
+ATH,4,Bis,Napój izotoniczny,3,75.0
+ATH,4,Bis,Płyn do dezynfekcji,1,50.0
+ATH,4,Bis,Płyn do dezynfekcji,2,56.0
+ATH,4,Bis,Płyn do dezynfekcji,3,63.0
+ATH,4,Bis,Ręcznik papierowy,1,35.0
+ATH,4,Bis,Ręcznik papierowy,2,37.0
+ATH,4,Bis,Ręcznik papierowy,3,38.0
+ATH,4,Bis,Woda,1,20.0
+ATH,4,Bis,Woda,2,41.0
+ATH,4,Bis,Woda,3,63.0
+ATH,5,FullService,Napój izotoniczny,1,20.62
+ATH,5,FullService,Napój izotoniczny,2,27.65
+ATH,5,FullService,Napój izotoniczny,3,29.85
+ATH,5,FullService,Płyn do dezynfekcji,1,52.0
+ATH,5,FullService,Płyn do dezynfekcji,2,54.0
+ATH,5,FullService,Płyn do dezynfekcji,3,58.0
+ATH,5,FullService,Ręcznik papierowy,1,35.0
+ATH,5,FullService,Ręcznik papierowy,2,37.0
+ATH,5,FullService,Ręcznik papierowy,3,38.0
+ATH,5,FullService,Woda,1,21.0
+ATH,5,FullService,Woda,2,23.0
+ATH,5,FullService,Woda,3,27.0
+ATH,5,InterShop,Napój izotoniczny,1,23.0
+ATH,5,InterShop,Napój izotoniczny,2,28.9
+ATH,5,InterShop,Napój izotoniczny,3,32.15
+ATH,5,InterShop,Płyn do dezynfekcji,1,48.0
+ATH,5,InterShop,Płyn do dezynfekcji,2,56.0
+ATH,5,InterShop,Płyn do dezynfekcji,3,61.0
+ATH,5,InterShop,Ręcznik papierowy,1,37.0
+ATH,5,InterShop,Ręcznik papierowy,2,38.0
+ATH,5,InterShop,Ręcznik papierowy,3,42.0
+ATH,5,InterShop,Woda,1,21.0
+ATH,5,InterShop,Woda,2,23.0
+ATH,5,InterShop,Woda,3,25.0
+ATH,5,OfficeShop,Napój izotoniczny,1,26.92
+ATH,5,OfficeShop,Napój izotoniczny,2,27.25
+ATH,5,OfficeShop,Napój izotoniczny,3,29.71
+ATH,5,OfficeShop,Płyn do dezynfekcji,1,48.0
+ATH,5,OfficeShop,Płyn do dezynfekcji,2,49.0
+ATH,5,OfficeShop,Płyn do dezynfekcji,3,64.0
+ATH,5,OfficeShop,Ręcznik papierowy,1,35.0
+ATH,5,OfficeShop,Ręcznik papierowy,2,38.0
+ATH,5,OfficeShop,Ręcznik papierowy,3,40.0
+ATH,5,OfficeShop,Woda,1,20.0
+ATH,5,OfficeShop,Woda,2,21.0
+ATH,5,OfficeShop,Woda,3,29.0
+ATH,5,Traftixx,Napój izotoniczny,1,24.0
+ATH,5,Traftixx,Napój izotoniczny,2,27.92
+ATH,5,Traftixx,Napój izotoniczny,3,30.87
+ATH,5,Traftixx,Płyn do dezynfekcji,1,53.0
+ATH,5,Traftixx,Płyn do dezynfekcji,2,56.0
+ATH,5,Traftixx,Płyn do dezynfekcji,3,59.0
+ATH,5,Traftixx,Ręcznik papierowy,1,37.0
+ATH,5,Traftixx,Ręcznik papierowy,2,39.0
+ATH,5,Traftixx,Ręcznik papierowy,3,41.0
+ATH,5,Traftixx,Woda,1,22.0
+ATH,5,Traftixx,Woda,2,24.0
+ATH,5,Traftixx,Woda,3,25.0
+ATH,5,DealTag,Napój izotoniczny,1,23.0
+ATH,5,DealTag,Napój izotoniczny,2,25.27
+ATH,5,DealTag,Napój izotoniczny,3,32.87
+ATH,5,DealTag,Płyn do dezynfekcji,1,48.0
+ATH,5,DealTag,Płyn do dezynfekcji,2,58.0
+ATH,5,DealTag,Płyn do dezynfekcji,3,59.0
+ATH,5,DealTag,Ręcznik papierowy,1,36.0
+ATH,5,DealTag,Ręcznik papierowy,2,38.0
+ATH,5,DealTag,Ręcznik papierowy,3,39.0
+ATH,5,DealTag,Woda,1,20.0
+ATH,5,DealTag,Woda,2,22.0
+ATH,5,DealTag,Woda,3,23.0
+ATH,5,Bis,Napój izotoniczny,1,24.0
+ATH,5,Bis,Napój izotoniczny,2,50.0
+ATH,5,Bis,Napój izotoniczny,3,72.0
+ATH,5,Bis,Płyn do dezynfekcji,1,50.0
+ATH,5,Bis,Płyn do dezynfekcji,2,53.0
+ATH,5,Bis,Płyn do dezynfekcji,3,61.0
+ATH,5,Bis,Ręcznik papierowy,1,36.0
+ATH,5,Bis,Ręcznik papierowy,2,37.0
+ATH,5,Bis,Ręcznik papierowy,3,38.0
+ATH,5,Bis,Woda,1,20.0
+ATH,5,Bis,Woda,2,42.0
+ATH,5,Bis,Woda,3,60.0
+ATH,6,FullService,Napój izotoniczny,1,20.77
+ATH,6,FullService,Napój izotoniczny,2,25.89
+ATH,6,FullService,Napój izotoniczny,3,28.09
+ATH,6,FullService,Płyn do dezynfekcji,1,52.0
+ATH,6,FullService,Płyn do dezynfekcji,2,55.0
+ATH,6,FullService,Płyn do dezynfekcji,3,58.0
+ATH,6,FullService,Ręcznik papierowy,1,34.0
+ATH,6,FullService,Ręcznik papierowy,2,36.0
+ATH,6,FullService,Ręcznik papierowy,3,37.0
+ATH,6,FullService,Woda,1,21.0
+ATH,6,FullService,Woda,2,23.0
+ATH,6,FullService,Woda,3,25.0
+ATH,6,InterShop,Napój izotoniczny,1,24.0
+ATH,6,InterShop,Napój izotoniczny,2,28.95
+ATH,6,InterShop,Napój izotoniczny,3,35.25
+ATH,6,InterShop,Płyn do dezynfekcji,1,51.0
+ATH,6,InterShop,Płyn do dezynfekcji,2,53.0
+ATH,6,InterShop,Płyn do dezynfekcji,3,61.0
+ATH,6,InterShop,Ręcznik papierowy,1,37.0
+ATH,6,InterShop,Ręcznik papierowy,2,38.0
+ATH,6,InterShop,Ręcznik papierowy,3,39.0
+ATH,6,InterShop,Woda,1,21.0
+ATH,6,InterShop,Woda,2,22.0
+ATH,6,InterShop,Woda,3,24.0
+ATH,6,OfficeShop,Napój izotoniczny,1,26.1
+ATH,6,OfficeShop,Napój izotoniczny,2,27.27
+ATH,6,OfficeShop,Napój izotoniczny,3,27.66
+ATH,6,OfficeShop,Płyn do dezynfekcji,1,47.0
+ATH,6,OfficeShop,Płyn do dezynfekcji,2,50.0
+ATH,6,OfficeShop,Płyn do dezynfekcji,3,60.0
+ATH,6,OfficeShop,Ręcznik papierowy,1,33.0
+ATH,6,OfficeShop,Ręcznik papierowy,2,38.0
+ATH,6,OfficeShop,Ręcznik papierowy,3,39.0
+ATH,6,OfficeShop,Woda,1,19.0
+ATH,6,OfficeShop,Woda,2,20.0
+ATH,6,OfficeShop,Woda,3,29.0
+ATH,6,Traftixx,Napój izotoniczny,1,24.0
+ATH,6,Traftixx,Napój izotoniczny,2,27.4
+ATH,6,Traftixx,Napój izotoniczny,3,30.6
+ATH,6,Traftixx,Płyn do dezynfekcji,1,53.0
+ATH,6,Traftixx,Płyn do dezynfekcji,2,57.0
+ATH,6,Traftixx,Płyn do dezynfekcji,3,58.0
+ATH,6,Traftixx,Ręcznik papierowy,1,35.0
+ATH,6,Traftixx,Ręcznik papierowy,2,36.0
+ATH,6,Traftixx,Ręcznik papierowy,3,40.0
+ATH,6,Traftixx,Woda,1,21.0
+ATH,6,Traftixx,Woda,2,22.0
+ATH,6,Traftixx,Woda,3,23.0
+ATH,6,DealTag,Napój izotoniczny,1,25.0
+ATH,6,DealTag,Napój izotoniczny,2,26.32
+ATH,6,DealTag,Napój izotoniczny,3,35.13
+ATH,6,DealTag,Płyn do dezynfekcji,1,48.0
+ATH,6,DealTag,Płyn do dezynfekcji,2,56.0
+ATH,6,DealTag,Płyn do dezynfekcji,3,60.0
+ATH,6,DealTag,Ręcznik papierowy,1,36.0
+ATH,6,DealTag,Ręcznik papierowy,2,38.0
+ATH,6,DealTag,Ręcznik papierowy,3,39.0
+ATH,6,DealTag,Woda,1,21.0
+ATH,6,DealTag,Woda,2,23.0
+ATH,6,DealTag,Woda,3,25.0
+ATH,6,Bis,Napój izotoniczny,1,25.0
+ATH,6,Bis,Napój izotoniczny,2,50.0
+ATH,6,Bis,Napój izotoniczny,3,69.0
+ATH,6,Bis,Płyn do dezynfekcji,1,49.0
+ATH,6,Bis,Płyn do dezynfekcji,2,56.0
+ATH,6,Bis,Płyn do dezynfekcji,3,58.0
+ATH,6,Bis,Ręcznik papierowy,1,34.0
+ATH,6,Bis,Ręcznik papierowy,2,37.0
+ATH,6,Bis,Ręcznik papierowy,3,39.0
+ATH,6,Bis,Woda,1,21.0
+ATH,6,Bis,Woda,2,41.0
+ATH,6,Bis,Woda,3,58.0
+ATH,7,FullService,Napój izotoniczny,1,21.5
+ATH,7,FullService,Napój izotoniczny,2,26.69
+ATH,7,FullService,Napój izotoniczny,3,29.28
+ATH,7,FullService,Płyn do dezynfekcji,1,50.0
+ATH,7,FullService,Płyn do dezynfekcji,2,54.0
+ATH,7,FullService,Płyn do dezynfekcji,3,56.0
+ATH,7,FullService,Ręcznik papierowy,1,34.0
+ATH,7,FullService,Ręcznik papierowy,2,37.0
+ATH,7,FullService,Ręcznik papierowy,3,38.0
+ATH,7,FullService,Woda,1,20.0
+ATH,7,FullService,Woda,2,22.0
+ATH,7,FullService,Woda,3,25.0
+ATH,7,InterShop,Napój izotoniczny,1,23.0
+ATH,7,InterShop,Napój izotoniczny,2,27.8
+ATH,7,InterShop,Napój izotoniczny,3,34.46
+ATH,7,InterShop,Płyn do dezynfekcji,1,52.0
+ATH,7,InterShop,Płyn do dezynfekcji,2,53.0
+ATH,7,InterShop,Płyn do dezynfekcji,3,57.0
+ATH,7,InterShop,Ręcznik papierowy,1,36.0
+ATH,7,InterShop,Ręcznik papierowy,2,37.0
+ATH,7,InterShop,Ręcznik papierowy,3,42.0
+ATH,7,InterShop,Woda,1,20.0
+ATH,7,InterShop,Woda,2,22.0
+ATH,7,InterShop,Woda,3,25.0
+ATH,7,OfficeShop,Napój izotoniczny,1,26.89
+ATH,7,OfficeShop,Napój izotoniczny,2,27.29
+ATH,7,OfficeShop,Napój izotoniczny,3,27.57
+ATH,7,OfficeShop,Płyn do dezynfekcji,1,48.0
+ATH,7,OfficeShop,Płyn do dezynfekcji,2,50.0
+ATH,7,OfficeShop,Płyn do dezynfekcji,3,64.0
+ATH,7,OfficeShop,Ręcznik papierowy,1,35.0
+ATH,7,OfficeShop,Ręcznik papierowy,2,40.0
+ATH,7,OfficeShop,Ręcznik papierowy,3,42.0
+ATH,7,OfficeShop,Woda,1,21.0
+ATH,7,OfficeShop,Woda,2,25.0
+ATH,7,OfficeShop,Woda,3,29.0
+ATH,7,Traftixx,Napój izotoniczny,1,23.0
+ATH,7,Traftixx,Napój izotoniczny,2,28.77
+ATH,7,Traftixx,Napój izotoniczny,3,30.75
+ATH,7,Traftixx,Płyn do dezynfekcji,1,55.0
+ATH,7,Traftixx,Płyn do dezynfekcji,2,57.0
+ATH,7,Traftixx,Płyn do dezynfekcji,3,58.0
+ATH,7,Traftixx,Ręcznik papierowy,1,35.0
+ATH,7,Traftixx,Ręcznik papierowy,2,37.0
+ATH,7,Traftixx,Ręcznik papierowy,3,38.0
+ATH,7,Traftixx,Woda,1,21.0
+ATH,7,Traftixx,Woda,2,22.0
+ATH,7,Traftixx,Woda,3,25.0
+ATH,7,DealTag,Napój izotoniczny,1,24.0
+ATH,7,DealTag,Napój izotoniczny,2,25.43
+ATH,7,DealTag,Napój izotoniczny,3,35.04
+ATH,7,DealTag,Płyn do dezynfekcji,1,50.0
+ATH,7,DealTag,Płyn do dezynfekcji,2,53.0
+ATH,7,DealTag,Płyn do dezynfekcji,3,56.0
+ATH,7,DealTag,Ręcznik papierowy,1,36.0
+ATH,7,DealTag,Ręcznik papierowy,2,38.0
+ATH,7,DealTag,Ręcznik papierowy,3,39.0
+ATH,7,DealTag,Woda,1,21.0
+ATH,7,DealTag,Woda,2,22.0
+ATH,7,DealTag,Woda,3,23.0
+ATH,7,Bis,Napój izotoniczny,1,24.0
+ATH,7,Bis,Napój izotoniczny,2,47.0
+ATH,7,Bis,Napój izotoniczny,3,75.0
+ATH,7,Bis,Płyn do dezynfekcji,1,51.0
+ATH,7,Bis,Płyn do dezynfekcji,2,53.0
+ATH,7,Bis,Płyn do dezynfekcji,3,63.0
+ATH,7,Bis,Ręcznik papierowy,1,38.0
+ATH,7,Bis,Ręcznik papierowy,2,40.0
+ATH,7,Bis,Ręcznik papierowy,3,42.0
+ATH,7,Bis,Woda,1,19.0
+ATH,7,Bis,Woda,2,40.0
+ATH,7,Bis,Woda,3,61.0
+ATH,8,FullService,Napój izotoniczny,1,22.48
+ATH,8,FullService,Napój izotoniczny,2,25.45
+ATH,8,FullService,Napój izotoniczny,3,29.03
+ATH,8,FullService,Płyn do dezynfekcji,1,48.0
+ATH,8,FullService,Płyn do dezynfekcji,2,55.0
+ATH,8,FullService,Płyn do dezynfekcji,3,61.0
+ATH,8,FullService,Ręcznik papierowy,1,35.0
+ATH,8,FullService,Ręcznik papierowy,2,37.0
+ATH,8,FullService,Ręcznik papierowy,3,38.0
+ATH,8,FullService,Woda,1,20.0
+ATH,8,FullService,Woda,2,21.0
+ATH,8,FullService,Woda,3,27.0
+ATH,8,InterShop,Napój izotoniczny,1,24.0
+ATH,8,InterShop,Napój izotoniczny,2,27.69
+ATH,8,InterShop,Napój izotoniczny,3,34.62
+ATH,8,InterShop,Płyn do dezynfekcji,1,51.0
+ATH,8,InterShop,Płyn do dezynfekcji,2,57.0
+ATH,8,InterShop,Płyn do dezynfekcji,3,61.0
+ATH,8,InterShop,Ręcznik papierowy,1,33.0
+ATH,8,InterShop,Ręcznik papierowy,2,36.0
+ATH,8,InterShop,Ręcznik papierowy,3,38.0
+ATH,8,InterShop,Woda,1,20.0
+ATH,8,InterShop,Woda,2,21.0
+ATH,8,InterShop,Woda,3,25.0
+ATH,8,OfficeShop,Napój izotoniczny,1,25.17
+ATH,8,OfficeShop,Napój izotoniczny,2,27.53
+ATH,8,OfficeShop,Napój izotoniczny,3,27.56
+ATH,8,OfficeShop,Płyn do dezynfekcji,1,50.0
+ATH,8,OfficeShop,Płyn do dezynfekcji,2,54.0
+ATH,8,OfficeShop,Płyn do dezynfekcji,3,62.0
+ATH,8,OfficeShop,Ręcznik papierowy,1,33.0
+ATH,8,OfficeShop,Ręcznik papierowy,2,39.0
+ATH,8,OfficeShop,Ręcznik papierowy,3,41.0
+ATH,8,OfficeShop,Woda,1,20.0
+ATH,8,OfficeShop,Woda,2,21.0
+ATH,8,OfficeShop,Woda,3,29.0
+ATH,8,Traftixx,Napój izotoniczny,1,24.0
+ATH,8,Traftixx,Napój izotoniczny,2,28.52
+ATH,8,Traftixx,Napój izotoniczny,3,32.3
+ATH,8,Traftixx,Płyn do dezynfekcji,1,53.0
+ATH,8,Traftixx,Płyn do dezynfekcji,2,56.0
+ATH,8,Traftixx,Płyn do dezynfekcji,3,58.0
+ATH,8,Traftixx,Ręcznik papierowy,1,35.0
+ATH,8,Traftixx,Ręcznik papierowy,2,36.0
+ATH,8,Traftixx,Ręcznik papierowy,3,37.0
+ATH,8,Traftixx,Woda,1,22.0
+ATH,8,Traftixx,Woda,2,23.0
+ATH,8,Traftixx,Woda,3,24.0
+ATH,8,DealTag,Napój izotoniczny,1,23.0
+ATH,8,DealTag,Napój izotoniczny,2,25.76
+ATH,8,DealTag,Napój izotoniczny,3,34.55
+ATH,8,DealTag,Płyn do dezynfekcji,1,51.0
+ATH,8,DealTag,Płyn do dezynfekcji,2,57.0
+ATH,8,DealTag,Płyn do dezynfekcji,3,58.0
+ATH,8,DealTag,Ręcznik papierowy,1,34.0
+ATH,8,DealTag,Ręcznik papierowy,2,37.0
+ATH,8,DealTag,Ręcznik papierowy,3,39.0
+ATH,8,DealTag,Woda,1,21.0
+ATH,8,DealTag,Woda,2,22.0
+ATH,8,DealTag,Woda,3,24.0
+ATH,8,Bis,Napój izotoniczny,1,25.0
+ATH,8,Bis,Napój izotoniczny,2,47.0
+ATH,8,Bis,Napój izotoniczny,3,70.0
+ATH,8,Bis,Płyn do dezynfekcji,1,51.0
+ATH,8,Bis,Płyn do dezynfekcji,2,54.0
+ATH,8,Bis,Płyn do dezynfekcji,3,59.0
+ATH,8,Bis,Ręcznik papierowy,1,36.0
+ATH,8,Bis,Ręcznik papierowy,2,37.0
+ATH,8,Bis,Ręcznik papierowy,3,38.0
+ATH,8,Bis,Woda,1,19.0
+ATH,8,Bis,Woda,2,38.0
+ATH,8,Bis,Woda,3,59.0
+ATH,9,FullService,Napój izotoniczny,1,20.91
+ATH,9,FullService,Napój izotoniczny,2,27.36
+ATH,9,FullService,Napój izotoniczny,3,29.92
+ATH,9,FullService,Płyn do dezynfekcji,1,51.0
+ATH,9,FullService,Płyn do dezynfekcji,2,53.0
+ATH,9,FullService,Płyn do dezynfekcji,3,59.0
+ATH,9,FullService,Ręcznik papierowy,1,36.0
+ATH,9,FullService,Ręcznik papierowy,2,37.0
+ATH,9,FullService,Ręcznik papierowy,3,39.0
+ATH,9,FullService,Woda,1,20.0
+ATH,9,FullService,Woda,2,22.0
+ATH,9,FullService,Woda,3,26.0
+ATH,9,InterShop,Napój izotoniczny,1,25.0
+ATH,9,InterShop,Napój izotoniczny,2,27.69
+ATH,9,InterShop,Napój izotoniczny,3,34.46
+ATH,9,InterShop,Płyn do dezynfekcji,1,50.0
+ATH,9,InterShop,Płyn do dezynfekcji,2,53.0
+ATH,9,InterShop,Płyn do dezynfekcji,3,57.0
+ATH,9,InterShop,Ręcznik papierowy,1,36.0
+ATH,9,InterShop,Ręcznik papierowy,2,39.0
+ATH,9,InterShop,Ręcznik papierowy,3,40.0
+ATH,9,InterShop,Woda,1,20.0
+ATH,9,InterShop,Woda,2,22.0
+ATH,9,InterShop,Woda,3,25.0
+ATH,9,OfficeShop,Napój izotoniczny,1,26.78
+ATH,9,OfficeShop,Napój izotoniczny,2,26.8
+ATH,9,OfficeShop,Napój izotoniczny,3,27.58
+ATH,9,OfficeShop,Płyn do dezynfekcji,1,49.0
+ATH,9,OfficeShop,Płyn do dezynfekcji,2,54.0
+ATH,9,OfficeShop,Płyn do dezynfekcji,3,59.0
+ATH,9,OfficeShop,Ręcznik papierowy,1,33.0
+ATH,9,OfficeShop,Ręcznik papierowy,2,38.0
+ATH,9,OfficeShop,Ręcznik papierowy,3,41.0
+ATH,9,OfficeShop,Woda,1,20.0
+ATH,9,OfficeShop,Woda,2,21.0
+ATH,9,OfficeShop,Woda,3,30.0
+ATH,9,Traftixx,Napój izotoniczny,1,23.0
+ATH,9,Traftixx,Napój izotoniczny,2,28.95
+ATH,9,Traftixx,Napój izotoniczny,3,30.25
+ATH,9,Traftixx,Płyn do dezynfekcji,1,54.0
+ATH,9,Traftixx,Płyn do dezynfekcji,2,56.0
+ATH,9,Traftixx,Płyn do dezynfekcji,3,59.0
+ATH,9,Traftixx,Ręcznik papierowy,1,36.0
+ATH,9,Traftixx,Ręcznik papierowy,2,38.0
+ATH,9,Traftixx,Ręcznik papierowy,3,40.0
+ATH,9,Traftixx,Woda,1,21.0
+ATH,9,Traftixx,Woda,2,23.0
+ATH,9,Traftixx,Woda,3,24.0
+ATH,9,DealTag,Napój izotoniczny,1,25.0
+ATH,9,DealTag,Napój izotoniczny,2,27.44
+ATH,9,DealTag,Napój izotoniczny,3,32.33
+ATH,9,DealTag,Płyn do dezynfekcji,1,49.0
+ATH,9,DealTag,Płyn do dezynfekcji,2,54.0
+ATH,9,DealTag,Płyn do dezynfekcji,3,59.0
+ATH,9,DealTag,Ręcznik papierowy,1,34.0
+ATH,9,DealTag,Ręcznik papierowy,2,36.0
+ATH,9,DealTag,Ręcznik papierowy,3,39.0
+ATH,9,DealTag,Woda,1,19.0
+ATH,9,DealTag,Woda,2,23.0
+ATH,9,DealTag,Woda,3,25.0
+ATH,9,Bis,Napój izotoniczny,1,25.0
+ATH,9,Bis,Napój izotoniczny,2,49.0
+ATH,9,Bis,Napój izotoniczny,3,73.0
+ATH,9,Bis,Płyn do dezynfekcji,1,49.0
+ATH,9,Bis,Płyn do dezynfekcji,2,55.0
+ATH,9,Bis,Płyn do dezynfekcji,3,58.0
+ATH,9,Bis,Ręcznik papierowy,1,34.0
+ATH,9,Bis,Ręcznik papierowy,2,36.0
+ATH,9,Bis,Ręcznik papierowy,3,37.0
+ATH,9,Bis,Woda,1,19.0
+ATH,9,Bis,Woda,2,39.0
+ATH,9,Bis,Woda,3,58.0
+ATH,10,FullService,Napój izotoniczny,1,20.93
+ATH,10,FullService,Napój izotoniczny,2,27.46
+ATH,10,FullService,Napój izotoniczny,3,29.41
+ATH,10,FullService,Płyn do dezynfekcji,1,50.0
+ATH,10,FullService,Płyn do dezynfekcji,2,54.0
+ATH,10,FullService,Płyn do dezynfekcji,3,57.0
+ATH,10,FullService,Ręcznik papierowy,1,34.0
+ATH,10,FullService,Ręcznik papierowy,2,35.0
+ATH,10,FullService,Ręcznik papierowy,3,39.0
+ATH,10,FullService,Woda,1,20.0
+ATH,10,FullService,Woda,2,21.0
+ATH,10,FullService,Woda,3,26.0
+ATH,10,InterShop,Napój izotoniczny,1,24.0
+ATH,10,InterShop,Napój izotoniczny,2,28.02
+ATH,10,InterShop,Napój izotoniczny,3,33.16
+ATH,10,InterShop,Płyn do dezynfekcji,1,48.0
+ATH,10,InterShop,Płyn do dezynfekcji,2,53.0
+ATH,10,InterShop,Płyn do dezynfekcji,3,57.0
+ATH,10,InterShop,Ręcznik papierowy,1,36.0
+ATH,10,InterShop,Ręcznik papierowy,2,38.0
+ATH,10,InterShop,Ręcznik papierowy,3,40.0
+ATH,10,InterShop,Woda,1,20.0
+ATH,10,InterShop,Woda,2,23.0
+ATH,10,InterShop,Woda,3,25.0
+ATH,10,OfficeShop,Napój izotoniczny,1,25.49
+ATH,10,OfficeShop,Napój izotoniczny,2,26.11
+ATH,10,OfficeShop,Napój izotoniczny,3,27.93
+ATH,10,OfficeShop,Płyn do dezynfekcji,1,48.0
+ATH,10,OfficeShop,Płyn do dezynfekcji,2,53.0
+ATH,10,OfficeShop,Płyn do dezynfekcji,3,60.0
+ATH,10,OfficeShop,Ręcznik papierowy,1,33.0
+ATH,10,OfficeShop,Ręcznik papierowy,2,39.0
+ATH,10,OfficeShop,Ręcznik papierowy,3,42.0
+ATH,10,OfficeShop,Woda,1,19.0
+ATH,10,OfficeShop,Woda,2,21.0
+ATH,10,OfficeShop,Woda,3,30.0
+ATH,10,Traftixx,Napój izotoniczny,1,24.0
+ATH,10,Traftixx,Napój izotoniczny,2,28.92
+ATH,10,Traftixx,Napój izotoniczny,3,30.97
+ATH,10,Traftixx,Płyn do dezynfekcji,1,56.0
+ATH,10,Traftixx,Płyn do dezynfekcji,2,57.0
+ATH,10,Traftixx,Płyn do dezynfekcji,3,58.0
+ATH,10,Traftixx,Ręcznik papierowy,1,37.0
+ATH,10,Traftixx,Ręcznik papierowy,2,39.0
+ATH,10,Traftixx,Ręcznik papierowy,3,40.0
+ATH,10,Traftixx,Woda,1,22.0
+ATH,10,Traftixx,Woda,2,23.0
+ATH,10,Traftixx,Woda,3,26.0
+ATH,10,DealTag,Napój izotoniczny,1,23.0
+ATH,10,DealTag,Napój izotoniczny,2,26.9
+ATH,10,DealTag,Napój izotoniczny,3,32.82
+ATH,10,DealTag,Płyn do dezynfekcji,1,48.0
+ATH,10,DealTag,Płyn do dezynfekcji,2,53.0
+ATH,10,DealTag,Płyn do dezynfekcji,3,58.0
+ATH,10,DealTag,Ręcznik papierowy,1,34.0
+ATH,10,DealTag,Ręcznik papierowy,2,37.0
+ATH,10,DealTag,Ręcznik papierowy,3,38.0
+ATH,10,DealTag,Woda,1,20.0
+ATH,10,DealTag,Woda,2,22.0
+ATH,10,DealTag,Woda,3,24.0
+ATH,10,Bis,Napój izotoniczny,1,23.0
+ATH,10,Bis,Napój izotoniczny,2,46.0
+ATH,10,Bis,Napój izotoniczny,3,72.0
+ATH,10,Bis,Płyn do dezynfekcji,1,50.0
+ATH,10,Bis,Płyn do dezynfekcji,2,53.0
+ATH,10,Bis,Płyn do dezynfekcji,3,59.0
+ATH,10,Bis,Ręcznik papierowy,1,37.0
+ATH,10,Bis,Ręcznik papierowy,2,38.0
+ATH,10,Bis,Ręcznik papierowy,3,40.0
+ATH,10,Bis,Woda,1,21.0
+ATH,10,Bis,Woda,2,41.0
+ATH,10,Bis,Woda,3,57.0
+ATH,11,FullService,Napój izotoniczny,1,21.4
+ATH,11,FullService,Napój izotoniczny,2,27.48
+ATH,11,FullService,Napój izotoniczny,3,29.92
+ATH,11,FullService,Płyn do dezynfekcji,1,50.0
+ATH,11,FullService,Płyn do dezynfekcji,2,51.0
+ATH,11,FullService,Płyn do dezynfekcji,3,61.0
+ATH,11,FullService,Ręcznik papierowy,1,35.0
+ATH,11,FullService,Ręcznik papierowy,2,37.0
+ATH,11,FullService,Ręcznik papierowy,3,39.0
+ATH,11,FullService,Woda,1,20.0
+ATH,11,FullService,Woda,2,23.0
+ATH,11,FullService,Woda,3,27.0
+ATH,11,InterShop,Napój izotoniczny,1,25.0
+ATH,11,InterShop,Napój izotoniczny,2,29.66
+ATH,11,InterShop,Napój izotoniczny,3,33.87
+ATH,11,InterShop,Płyn do dezynfekcji,1,49.0
+ATH,11,InterShop,Płyn do dezynfekcji,2,57.0
+ATH,11,InterShop,Płyn do dezynfekcji,3,62.0
+ATH,11,InterShop,Ręcznik papierowy,1,33.0
+ATH,11,InterShop,Ręcznik papierowy,2,39.0
+ATH,11,InterShop,Ręcznik papierowy,3,40.0
+ATH,11,InterShop,Woda,1,20.0
+ATH,11,InterShop,Woda,2,21.0
+ATH,11,InterShop,Woda,3,24.0
+ATH,11,OfficeShop,Napój izotoniczny,1,25.15
+ATH,11,OfficeShop,Napój izotoniczny,2,27.26
+ATH,11,OfficeShop,Napój izotoniczny,3,29.55
+ATH,11,OfficeShop,Płyn do dezynfekcji,1,46.0
+ATH,11,OfficeShop,Płyn do dezynfekcji,2,51.0
+ATH,11,OfficeShop,Płyn do dezynfekcji,3,59.0
+ATH,11,OfficeShop,Ręcznik papierowy,1,34.0
+ATH,11,OfficeShop,Ręcznik papierowy,2,40.0
+ATH,11,OfficeShop,Ręcznik papierowy,3,41.0
+ATH,11,OfficeShop,Woda,1,20.0
+ATH,11,OfficeShop,Woda,2,26.0
+ATH,11,OfficeShop,Woda,3,31.0
+ATH,11,Traftixx,Napój izotoniczny,1,23.0
+ATH,11,Traftixx,Napój izotoniczny,2,27.53
+ATH,11,Traftixx,Napój izotoniczny,3,31.31
+ATH,11,Traftixx,Płyn do dezynfekcji,1,55.0
+ATH,11,Traftixx,Płyn do dezynfekcji,2,56.0
+ATH,11,Traftixx,Płyn do dezynfekcji,3,58.0
+ATH,11,Traftixx,Ręcznik papierowy,1,35.0
+ATH,11,Traftixx,Ręcznik papierowy,2,36.0
+ATH,11,Traftixx,Ręcznik papierowy,3,40.0
+ATH,11,Traftixx,Woda,1,22.0
+ATH,11,Traftixx,Woda,2,23.0
+ATH,11,Traftixx,Woda,3,26.0
+ATH,11,DealTag,Napój izotoniczny,1,24.0
+ATH,11,DealTag,Napój izotoniczny,2,27.1
+ATH,11,DealTag,Napój izotoniczny,3,35.19
+ATH,11,DealTag,Płyn do dezynfekcji,1,48.0
+ATH,11,DealTag,Płyn do dezynfekcji,2,53.0
+ATH,11,DealTag,Płyn do dezynfekcji,3,57.0
+ATH,11,DealTag,Ręcznik papierowy,1,36.0
+ATH,11,DealTag,Ręcznik papierowy,2,37.0
+ATH,11,DealTag,Ręcznik papierowy,3,39.0
+ATH,11,DealTag,Woda,1,19.0
+ATH,11,DealTag,Woda,2,21.0
+ATH,11,DealTag,Woda,3,24.0
+ATH,11,Bis,Napój izotoniczny,1,24.0
+ATH,11,Bis,Napój izotoniczny,2,49.0
+ATH,11,Bis,Napój izotoniczny,3,73.0
+ATH,11,Bis,Płyn do dezynfekcji,1,49.0
+ATH,11,Bis,Płyn do dezynfekcji,2,53.0
+ATH,11,Bis,Płyn do dezynfekcji,3,63.0
+ATH,11,Bis,Ręcznik papierowy,1,35.0
+ATH,11,Bis,Ręcznik papierowy,2,36.0
+ATH,11,Bis,Ręcznik papierowy,3,37.0
+ATH,11,Bis,Woda,1,21.0
+ATH,11,Bis,Woda,2,40.0
+ATH,11,Bis,Woda,3,61.0
+ATH,12,FullService,Napój izotoniczny,1,21.51
+ATH,12,FullService,Napój izotoniczny,2,27.29
+ATH,12,FullService,Napój izotoniczny,3,28.27
+ATH,12,FullService,Płyn do dezynfekcji,1,49.0
+ATH,12,FullService,Płyn do dezynfekcji,2,51.0
+ATH,12,FullService,Płyn do dezynfekcji,3,59.0
+ATH,12,FullService,Ręcznik papierowy,1,34.0
+ATH,12,FullService,Ręcznik papierowy,2,36.0
+ATH,12,FullService,Ręcznik papierowy,3,37.0
+ATH,12,FullService,Woda,1,21.0
+ATH,12,FullService,Woda,2,22.0
+ATH,12,FullService,Woda,3,26.0
+ATH,12,InterShop,Napój izotoniczny,1,23.0
+ATH,12,InterShop,Napój izotoniczny,2,28.23
+ATH,12,InterShop,Napój izotoniczny,3,34.59
+ATH,12,InterShop,Płyn do dezynfekcji,1,48.0
+ATH,12,InterShop,Płyn do dezynfekcji,2,57.0
+ATH,12,InterShop,Płyn do dezynfekcji,3,59.0
+ATH,12,InterShop,Ręcznik papierowy,1,34.0
+ATH,12,InterShop,Ręcznik papierowy,2,39.0
+ATH,12,InterShop,Ręcznik papierowy,3,42.0
+ATH,12,InterShop,Woda,1,19.0
+ATH,12,InterShop,Woda,2,23.0
+ATH,12,InterShop,Woda,3,24.0
+ATH,12,OfficeShop,Napój izotoniczny,1,26.82
+ATH,12,OfficeShop,Napój izotoniczny,2,27.64
+ATH,12,OfficeShop,Napój izotoniczny,3,27.98
+ATH,12,OfficeShop,Płyn do dezynfekcji,1,47.0
+ATH,12,OfficeShop,Płyn do dezynfekcji,2,54.0
+ATH,12,OfficeShop,Płyn do dezynfekcji,3,61.0
+ATH,12,OfficeShop,Ręcznik papierowy,1,34.0
+ATH,12,OfficeShop,Ręcznik papierowy,2,38.0
+ATH,12,OfficeShop,Ręcznik papierowy,3,40.0
+ATH,12,OfficeShop,Woda,1,20.0
+ATH,12,OfficeShop,Woda,2,21.0
+ATH,12,OfficeShop,Woda,3,30.0
+ATH,12,Traftixx,Napój izotoniczny,1,23.0
+ATH,12,Traftixx,Napój izotoniczny,2,29.3
+ATH,12,Traftixx,Napój izotoniczny,3,30.89
+ATH,12,Traftixx,Płyn do dezynfekcji,1,55.0
+ATH,12,Traftixx,Płyn do dezynfekcji,2,57.0
+ATH,12,Traftixx,Płyn do dezynfekcji,3,59.0
+ATH,12,Traftixx,Ręcznik papierowy,1,35.0
+ATH,12,Traftixx,Ręcznik papierowy,2,36.0
+ATH,12,Traftixx,Ręcznik papierowy,3,37.0
+ATH,12,Traftixx,Woda,1,22.0
+ATH,12,Traftixx,Woda,2,23.0
+ATH,12,Traftixx,Woda,3,24.0
+ATH,12,DealTag,Napój izotoniczny,1,24.0
+ATH,12,DealTag,Napój izotoniczny,2,27.09
+ATH,12,DealTag,Napój izotoniczny,3,32.14
+ATH,12,DealTag,Płyn do dezynfekcji,1,50.0
+ATH,12,DealTag,Płyn do dezynfekcji,2,54.0
+ATH,12,DealTag,Płyn do dezynfekcji,3,60.0
+ATH,12,DealTag,Ręcznik papierowy,1,33.0
+ATH,12,DealTag,Ręcznik papierowy,2,37.0
+ATH,12,DealTag,Ręcznik papierowy,3,38.0
+ATH,12,DealTag,Woda,1,21.0
+ATH,12,DealTag,Woda,2,22.0
+ATH,12,DealTag,Woda,3,24.0
+ATH,12,Bis,Napój izotoniczny,1,23.0
+ATH,12,Bis,Napój izotoniczny,2,47.0
+ATH,12,Bis,Napój izotoniczny,3,73.0
+ATH,12,Bis,Płyn do dezynfekcji,1,52.0
+ATH,12,Bis,Płyn do dezynfekcji,2,56.0
+ATH,12,Bis,Płyn do dezynfekcji,3,58.0
+ATH,12,Bis,Ręcznik papierowy,1,36.0
+ATH,12,Bis,Ręcznik papierowy,2,38.0
+ATH,12,Bis,Ręcznik papierowy,3,40.0
+ATH,12,Bis,Woda,1,20.0
+ATH,12,Bis,Woda,2,42.0
+ATH,12,Bis,Woda,3,58.0

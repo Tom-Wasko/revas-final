@@ -1,0 +1,191 @@
+﻿gra,miesiac,zespol,usluga,popyt,wzrost_proc
+MDEM,5,a,Bodybuilding,1080.0,24.64
+MDEM,5,a,Crossfit,798.0,24.62
+MDEM,5,a,Joga,784.0,24.65
+MDEM,5,a,Kettlebell trening,861.0,24.71
+MDEM,5,a,Pilates,971.0,24.69
+MDEM,5,a,Step,830.0,24.62
+MDEM,5,a,TBC,693.0,24.64
+MDEM,5,a,TRX,791.0,24.67
+MDEM,5,a,Trening - zdrowy kręgosłup,68.0,23.88
+MDEM,5,a,Trening dla kobiet po ciąży,65.0,25.0
+MDEM,5,a,Zumba,729.0,24.64
+MDEM,6,a,Bodybuilding,1013.0,46.23
+MDEM,6,a,Crossfit,855.0,46.27
+MDEM,6,a,Joga,868.0,46.47
+MDEM,6,a,Kettlebell trening,923.0,46.3
+MDEM,6,a,Pilates,1240.0,46.24
+MDEM,6,a,Step,1107.0,46.19
+MDEM,6,a,TBC,1022.0,46.38
+MDEM,6,a,TRX,944.0,46.19
+MDEM,6,a,Trening - zdrowy kręgosłup,68.0,47.17
+MDEM,6,a,Trening dla kobiet po ciąży,54.0,46.67
+MDEM,6,a,Zumba,729.0,46.31
+MDEM,5,Apex Fitness,Bodybuilding,304.0,6.02
+MDEM,5,Apex Fitness,Crossfit,200.0,5.88
+MDEM,5,Apex Fitness,Joga,392.0,5.84
+MDEM,5,Apex Fitness,Kettlebell trening,215.0,5.61
+MDEM,5,Apex Fitness,Pilates,503.0,5.79
+MDEM,5,Apex Fitness,Step,677.0,5.83
+MDEM,5,Apex Fitness,TBC,393.0,5.65
+MDEM,5,Apex Fitness,TRX,230.0,5.95
+MDEM,5,Apex Fitness,Trening - zdrowy kręgosłup,25.0,6.67
+MDEM,5,Apex Fitness,Trening dla kobiet po ciąży,34.0,6.25
+MDEM,5,Apex Fitness,Trening wzmacniający,50.0,6.38
+MDEM,5,Apex Fitness,Zumba,235.0,5.53
+MDEM,6,Apex Fitness,Bodybuilding,203.0,4.05
+MDEM,6,Apex Fitness,Crossfit,171.0,4.08
+MDEM,6,Apex Fitness,Joga,224.0,4.23
+MDEM,6,Apex Fitness,Kettlebell trening,185.0,4.03
+MDEM,6,Apex Fitness,Pilates,268.0,4.06
+MDEM,6,Apex Fitness,Step,277.0,3.81
+MDEM,6,Apex Fitness,TBC,317.0,4.28
+MDEM,6,Apex Fitness,TRX,204.0,4.21
+MDEM,6,Apex Fitness,Trening - zdrowy kręgosłup,22.0,3.85
+MDEM,6,Apex Fitness,Trening dla kobiet po ciąży,23.0,3.7
+MDEM,6,Apex Fitness,Trening wzmacniający,42.0,5.13
+MDEM,6,Apex Fitness,Zumba,165.0,3.77
+MDEM,5,B,Bodybuilding,1114.0,27.36
+MDEM,5,B,Crossfit,826.0,27.29
+MDEM,5,B,Joga,868.0,27.33
+MDEM,5,B,Kettlebell trening,861.0,27.35
+MDEM,5,B,Pilates,1039.0,27.34
+MDEM,5,B,Step,1138.0,27.36
+MDEM,5,B,TBC,1485.0,27.25
+MDEM,5,B,TRX,842.0,27.3
+MDEM,5,B,Trening - zdrowy kręgosłup,112.0,27.36
+MDEM,5,B,Zumba,846.0,27.27
+MDEM,6,B,Bodybuilding,1013.0,47.04
+MDEM,6,B,Crossfit,855.0,47.04
+MDEM,6,B,Joga,1064.0,47.14
+MDEM,6,B,Kettlebell trening,923.0,47.02
+MDEM,6,B,Pilates,1240.0,47.17
+MDEM,6,B,Step,1292.0,47.13
+MDEM,6,B,TBC,1516.0,47.13
+MDEM,6,B,TRX,944.0,47.09
+MDEM,6,B,Trening - zdrowy kręgosłup,127.0,46.46
+MDEM,6,B,Trening dla kobiet po ciąży,125.0,46.23
+MDEM,6,B,Zumba,799.0,47.07
+MDEM,5,SEXY Boiler,Bodybuilding,439.0,20.13
+MDEM,5,SEXY Boiler,Crossfit,684.0,19.97
+MDEM,5,SEXY Boiler,Joga,756.0,19.97
+MDEM,5,SEXY Boiler,Kettlebell trening,738.0,20.05
+MDEM,5,SEXY Boiler,Pilates,838.0,19.93
+MDEM,5,SEXY Boiler,Step,461.0,19.8
+MDEM,5,SEXY Boiler,TBC,783.0,19.91
+MDEM,5,SEXY Boiler,TRX,689.0,19.97
+MDEM,5,SEXY Boiler,Trening - zdrowy kręgosłup,65.0,19.12
+MDEM,5,SEXY Boiler,Trening dla kobiet po ciąży,68.0,19.3
+MDEM,5,SEXY Boiler,Zumba,564.0,19.84
+MDEM,6,SEXY Boiler,Bodybuilding,810.0,27.8
+MDEM,6,SEXY Boiler,Crossfit,684.0,27.87
+MDEM,6,SEXY Boiler,Joga,672.0,27.78
+MDEM,6,SEXY Boiler,Kettlebell trening,738.0,27.73
+MDEM,6,SEXY Boiler,Pilates,603.0,27.89
+MDEM,6,SEXY Boiler,Step,431.0,27.87
+MDEM,6,SEXY Boiler,TBC,670.0,27.86
+MDEM,6,SEXY Boiler,TRX,459.0,27.86
+MDEM,6,SEXY Boiler,Trening - zdrowy kręgosłup,59.0,28.3
+MDEM,6,SEXY Boiler,Trening dla kobiet po ciąży,46.0,28.89
+MDEM,6,SEXY Boiler,Zumba,353.0,27.74
+MDEM,5,vela studio,Bodybuilding,439.0,9.25
+MDEM,5,vela studio,Crossfit,342.0,9.22
+MDEM,5,vela studio,Kettlebell trening,369.0,9.07
+MDEM,5,vela studio,Trening - zdrowy kręgosłup,37.0,9.3
+MDEM,5,vela studio,Trening dla kobiet po ciąży,50.0,8.7
+MDEM,5,vela studio,Trening wzmacniający,71.0,9.23
+MDEM,6,vela studio,Bodybuilding,338.0,6.86
+MDEM,6,vela studio,Crossfit,285.0,6.97
+MDEM,6,vela studio,Kettlebell trening,338.0,6.92
+MDEM,6,vela studio,Trening - zdrowy kręgosłup,37.0,4.88
+MDEM,6,vela studio,Trening dla kobiet po ciąży,37.0,6.98
+MDEM,6,vela studio,Trening wzmacniający,69.0,6.67
+MDEM,6,vela studio,Zumba,306.0,7.0
+ATH,5,ATH,Bodybuilding,1458.0,27.55
+ATH,5,ATH,Crossfit,1026.0,27.57
+ATH,5,ATH,Joga,1193.0,27.6
+ATH,5,ATH,Kettlebell trening,1255.0,27.5
+ATH,5,ATH,Pilates,1768.0,27.56
+ATH,5,ATH,Step,922.0,27.52
+ATH,5,ATH,TBC,835.0,27.68
+ATH,5,ATH,TRX,811.0,27.59
+ATH,5,ATH,Trening - zdrowy kręgosłup,89.0,27.14
+ATH,5,ATH,Trening dla kobiet po ciąży,65.0,27.45
+ATH,5,ATH,Zumba,761.0,27.58
+ATH,6,ATH,Bodybuilding,1296.0,49.36
+ATH,6,ATH,Crossfit,1094.0,49.4
+ATH,6,ATH,Joga,958.0,49.32
+ATH,6,ATH,Kettlebell trening,1181.0,49.51
+ATH,6,ATH,Pilates,1633.0,49.4
+ATH,6,ATH,Step,734.0,49.56
+ATH,6,ATH,TBC,787.0,49.48
+ATH,6,ATH,TRX,780.0,49.26
+ATH,6,ATH,Trening - zdrowy kręgosłup,110.0,47.83
+ATH,6,ATH,Trening dla kobiet po ciąży,102.0,49.21
+ATH,6,ATH,Zumba,651.0,49.25
+ATH,7,ATH,Bodybuilding,715.0,65.04
+ATH,7,ATH,Crossfit,572.0,65.34
+ATH,7,ATH,Joga,627.0,64.9
+ATH,7,ATH,Kettlebell trening,640.0,65.03
+ATH,7,ATH,Pilates,933.0,65.1
+ATH,7,ATH,Step,647.0,65.31
+ATH,7,ATH,TBC,745.0,65.02
+ATH,7,ATH,TRX,554.0,64.98
+ATH,7,ATH,Trening - zdrowy kręgosłup,75.0,66.67
+ATH,7,ATH,Trening dla kobiet po ciąży,82.0,67.39
+ATH,7,ATH,Zumba,481.0,65.09
+ATH,8,ATH,Bodybuilding,1088.0,28.66
+ATH,8,ATH,Crossfit,904.0,28.61
+ATH,8,ATH,Joga,947.0,28.59
+ATH,8,ATH,Kettlebell trening,1036.0,28.68
+ATH,8,ATH,Pilates,1254.0,28.7
+ATH,8,ATH,Step,945.0,28.72
+ATH,8,ATH,TBC,832.0,28.64
+ATH,8,ATH,TRX,869.0,28.68
+ATH,8,ATH,Trening - zdrowy kręgosłup,123.0,28.89
+ATH,8,ATH,Trening dla kobiet po ciąży,107.0,29.49
+ATH,8,ATH,Zumba,763.0,28.8
+ATH,9,ATH,Bodybuilding,710.0,0.0
+ATH,9,ATH,Crossfit,613.0,0.0
+ATH,9,ATH,Joga,121.0,0.0
+ATH,9,ATH,Kettlebell trening,648.0,0.0
+ATH,9,ATH,Pilates,728.0,0.0
+ATH,9,ATH,Step,88.0,0.0
+ATH,9,ATH,Trening - zdrowy kręgosłup,59.0,0.0
+ATH,9,ATH,Trening dla kobiet po ciąży,53.0,0.0
+ATH,10,ATH,Bodybuilding,709.0,4.18
+ATH,10,ATH,Crossfit,644.0,4.05
+ATH,10,ATH,Joga,356.0,4.11
+ATH,10,ATH,Kettlebell trening,646.0,4.08
+ATH,10,ATH,Pilates,771.0,4.05
+ATH,10,ATH,Step,798.0,4.05
+ATH,10,ATH,TBC,370.0,4.23
+ATH,10,ATH,TRX,566.0,4.17
+ATH,10,ATH,Trening - zdrowy kręgosłup,62.0,3.33
+ATH,10,ATH,Trening dla kobiet po ciąży,48.0,4.35
+ATH,10,ATH,Trening wzmacniający,38.0,2.7
+ATH,10,ATH,Zumba,496.0,3.98
+ATH,11,ATH,Bodybuilding,810.0,3.48
+ATH,11,ATH,Crossfit,770.0,3.49
+ATH,11,ATH,Joga,160.0,3.23
+ATH,11,ATH,Kettlebell trening,738.0,3.49
+ATH,11,ATH,Pilates,945.0,3.48
+ATH,11,ATH,Step,1236.0,3.52
+ATH,11,ATH,TBC,952.0,3.42
+ATH,11,ATH,TRX,597.0,3.54
+ATH,11,ATH,Trening - zdrowy kręgosłup,95.0,2.7
+ATH,11,ATH,Trening dla kobiet po ciąży,62.0,2.63
+ATH,11,ATH,Trening wzmacniający,12.0,0.0
+ATH,11,ATH,Zumba,677.0,3.61
+ATH,12,ATH,Bodybuilding,871.0,6.82
+ATH,12,ATH,Crossfit,137.0,6.82
+ATH,12,ATH,Joga,413.0,6.75
+ATH,12,ATH,Kettlebell trening,756.0,6.83
+ATH,12,ATH,Pilates,945.0,6.86
+ATH,12,ATH,Step,341.0,6.58
+ATH,12,ATH,TBC,361.0,6.85
+ATH,12,ATH,TRX,627.0,6.89
+ATH,12,ATH,Trening - zdrowy kręgosłup,97.0,7.32
+ATH,12,ATH,Trening dla kobiet po ciąży,60.0,6.58
+ATH,12,ATH,Trening wzmacniający,16.0,6.67
+ATH,12,ATH,Zumba,663.0,6.76

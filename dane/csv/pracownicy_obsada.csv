@@ -1,0 +1,541 @@
+﻿gra,miesiac,firma,miara,zawod,wartosc
+MDEM,2,a,wykorzystanie_czasu_%,Instruktor,86.0
+MDEM,2,a,wykorzystanie_czasu_%,Recepcjonista,100.0
+MDEM,2,a,wykorzystanie_czasu_%,Trener personalny,
+MDEM,2,Apex Fitness,wykorzystanie_czasu_%,Instruktor,57.8
+MDEM,2,Apex Fitness,wykorzystanie_czasu_%,Recepcjonista,16.4
+MDEM,2,Apex Fitness,wykorzystanie_czasu_%,Trener personalny,0.0
+MDEM,2,B,wykorzystanie_czasu_%,Instruktor,73.5
+MDEM,2,B,wykorzystanie_czasu_%,Recepcjonista,65.3
+MDEM,2,B,wykorzystanie_czasu_%,Trener personalny,
+MDEM,2,SEXY Boiler,wykorzystanie_czasu_%,Instruktor,80.3
+MDEM,2,SEXY Boiler,wykorzystanie_czasu_%,Recepcjonista,47.2
+MDEM,2,SEXY Boiler,wykorzystanie_czasu_%,Trener personalny,
+MDEM,2,vela studio,wykorzystanie_czasu_%,Instruktor,3.9
+MDEM,2,vela studio,wykorzystanie_czasu_%,Recepcjonista,4.8
+MDEM,2,vela studio,wykorzystanie_czasu_%,Trener personalny,
+MDEM,2,a,srednie_wynagrodzenie,Instruktor,5300.0
+MDEM,2,a,srednie_wynagrodzenie,Recepcjonista,5400.0
+MDEM,2,a,srednie_wynagrodzenie,Trener personalny,
+MDEM,2,Apex Fitness,srednie_wynagrodzenie,Instruktor,4806.0
+MDEM,2,Apex Fitness,srednie_wynagrodzenie,Recepcjonista,4988.0
+MDEM,2,Apex Fitness,srednie_wynagrodzenie,Trener personalny,4806.0
+MDEM,2,B,srednie_wynagrodzenie,Instruktor,5233.0
+MDEM,2,B,srednie_wynagrodzenie,Recepcjonista,5450.0
+MDEM,2,B,srednie_wynagrodzenie,Trener personalny,
+MDEM,2,SEXY Boiler,srednie_wynagrodzenie,Instruktor,5300.0
+MDEM,2,SEXY Boiler,srednie_wynagrodzenie,Recepcjonista,5400.0
+MDEM,2,SEXY Boiler,srednie_wynagrodzenie,Trener personalny,
+MDEM,2,vela studio,srednie_wynagrodzenie,Instruktor,4854.0
+MDEM,2,vela studio,srednie_wynagrodzenie,Recepcjonista,4900.0
+MDEM,2,vela studio,srednie_wynagrodzenie,Trener personalny,
+MDEM,2,a,liczba,Instruktor,2.0
+MDEM,2,a,liczba,Recepcjonista,1.0
+MDEM,2,a,liczba,Trener personalny,0.0
+MDEM,2,Apex Fitness,liczba,Instruktor,1.0
+MDEM,2,Apex Fitness,liczba,Recepcjonista,2.0
+MDEM,2,Apex Fitness,liczba,Trener personalny,1.0
+MDEM,2,B,liczba,Instruktor,3.0
+MDEM,2,B,liczba,Recepcjonista,2.0
+MDEM,2,B,liczba,Trener personalny,0.0
+MDEM,2,SEXY Boiler,liczba,Instruktor,1.0
+MDEM,2,SEXY Boiler,liczba,Recepcjonista,1.0
+MDEM,2,SEXY Boiler,liczba,Trener personalny,0.0
+MDEM,2,vela studio,liczba,Instruktor,2.0
+MDEM,2,vela studio,liczba,Recepcjonista,1.0
+MDEM,2,vela studio,liczba,Trener personalny,0.0
+MDEM,3,a,wykorzystanie_czasu_%,Instruktor,68.8
+MDEM,3,a,wykorzystanie_czasu_%,Recepcjonista,62.8
+MDEM,3,a,wykorzystanie_czasu_%,Trener personalny,
+MDEM,3,Apex Fitness,wykorzystanie_czasu_%,Instruktor,63.0
+MDEM,3,Apex Fitness,wykorzystanie_czasu_%,Recepcjonista,29.8
+MDEM,3,Apex Fitness,wykorzystanie_czasu_%,Trener personalny,78.0
+MDEM,3,B,wykorzystanie_czasu_%,Instruktor,66.0
+MDEM,3,B,wykorzystanie_czasu_%,Recepcjonista,70.3
+MDEM,3,B,wykorzystanie_czasu_%,Trener personalny,
+MDEM,3,SEXY Boiler,wykorzystanie_czasu_%,Instruktor,64.3
+MDEM,3,SEXY Boiler,wykorzystanie_czasu_%,Recepcjonista,80.7
+MDEM,3,SEXY Boiler,wykorzystanie_czasu_%,Trener personalny,
+MDEM,3,vela studio,wykorzystanie_czasu_%,Instruktor,28.7
+MDEM,3,vela studio,wykorzystanie_czasu_%,Recepcjonista,24.0
+MDEM,3,vela studio,wykorzystanie_czasu_%,Trener personalny,
+MDEM,3,a,srednie_wynagrodzenie,Instruktor,5740.0
+MDEM,3,a,srednie_wynagrodzenie,Recepcjonista,5800.0
+MDEM,3,a,srednie_wynagrodzenie,Trener personalny,
+MDEM,3,Apex Fitness,srednie_wynagrodzenie,Instruktor,4850.0
+MDEM,3,Apex Fitness,srednie_wynagrodzenie,Recepcjonista,4988.0
+MDEM,3,Apex Fitness,srednie_wynagrodzenie,Trener personalny,5070.0
+MDEM,3,B,srednie_wynagrodzenie,Instruktor,5750.0
+MDEM,3,B,srednie_wynagrodzenie,Recepcjonista,5800.0
+MDEM,3,B,srednie_wynagrodzenie,Trener personalny,
+MDEM,3,SEXY Boiler,srednie_wynagrodzenie,Instruktor,5767.0
+MDEM,3,SEXY Boiler,srednie_wynagrodzenie,Recepcjonista,5950.0
+MDEM,3,SEXY Boiler,srednie_wynagrodzenie,Trener personalny,
+MDEM,3,vela studio,srednie_wynagrodzenie,Instruktor,4854.0
+MDEM,3,vela studio,srednie_wynagrodzenie,Recepcjonista,4854.0
+MDEM,3,vela studio,srednie_wynagrodzenie,Trener personalny,
+MDEM,3,a,liczba,Instruktor,5.0
+MDEM,3,a,liczba,Recepcjonista,4.0
+MDEM,3,a,liczba,Trener personalny,0.0
+MDEM,3,Apex Fitness,liczba,Instruktor,1.0
+MDEM,3,Apex Fitness,liczba,Recepcjonista,2.0
+MDEM,3,Apex Fitness,liczba,Trener personalny,1.0
+MDEM,3,B,liczba,Instruktor,6.0
+MDEM,3,B,liczba,Recepcjonista,4.0
+MDEM,3,B,liczba,Trener personalny,0.0
+MDEM,3,SEXY Boiler,liczba,Instruktor,3.0
+MDEM,3,SEXY Boiler,liczba,Recepcjonista,2.0
+MDEM,3,SEXY Boiler,liczba,Trener personalny,0.0
+MDEM,3,vela studio,liczba,Instruktor,2.0
+MDEM,3,vela studio,liczba,Recepcjonista,2.0
+MDEM,3,vela studio,liczba,Trener personalny,0.0
+MDEM,4,a,wykorzystanie_czasu_%,Instruktor,85.2
+MDEM,4,a,wykorzystanie_czasu_%,Recepcjonista,88.6
+MDEM,4,a,wykorzystanie_czasu_%,Trener personalny,
+MDEM,4,Apex Fitness,wykorzystanie_czasu_%,Instruktor,47.3
+MDEM,4,Apex Fitness,wykorzystanie_czasu_%,Recepcjonista,18.9
+MDEM,4,Apex Fitness,wykorzystanie_czasu_%,Trener personalny,52.0
+MDEM,4,B,wykorzystanie_czasu_%,Instruktor,80.2
+MDEM,4,B,wykorzystanie_czasu_%,Recepcjonista,77.0
+MDEM,4,B,wykorzystanie_czasu_%,Trener personalny,
+MDEM,4,SEXY Boiler,wykorzystanie_czasu_%,Instruktor,99.9
+MDEM,4,SEXY Boiler,wykorzystanie_czasu_%,Recepcjonista,76.2
+MDEM,4,SEXY Boiler,wykorzystanie_czasu_%,Trener personalny,0.0
+MDEM,4,vela studio,wykorzystanie_czasu_%,Instruktor,27.0
+MDEM,4,vela studio,wykorzystanie_czasu_%,Recepcjonista,30.8
+MDEM,4,vela studio,wykorzystanie_czasu_%,Trener personalny,89.8
+MDEM,4,a,srednie_wynagrodzenie,Instruktor,5450.0
+MDEM,4,a,srednie_wynagrodzenie,Recepcjonista,5675.0
+MDEM,4,a,srednie_wynagrodzenie,Trener personalny,
+MDEM,4,Apex Fitness,srednie_wynagrodzenie,Instruktor,4850.0
+MDEM,4,Apex Fitness,srednie_wynagrodzenie,Recepcjonista,4988.0
+MDEM,4,Apex Fitness,srednie_wynagrodzenie,Trener personalny,5070.0
+MDEM,4,B,srednie_wynagrodzenie,Instruktor,5429.0
+MDEM,4,B,srednie_wynagrodzenie,Recepcjonista,5440.0
+MDEM,4,B,srednie_wynagrodzenie,Trener personalny,
+MDEM,4,SEXY Boiler,srednie_wynagrodzenie,Instruktor,5267.0
+MDEM,4,SEXY Boiler,srednie_wynagrodzenie,Recepcjonista,5470.0
+MDEM,4,SEXY Boiler,srednie_wynagrodzenie,Trener personalny,5400.0
+MDEM,4,vela studio,srednie_wynagrodzenie,Instruktor,4854.0
+MDEM,4,vela studio,srednie_wynagrodzenie,Recepcjonista,4854.0
+MDEM,4,vela studio,srednie_wynagrodzenie,Trener personalny,4807.0
+MDEM,4,a,liczba,Instruktor,6.0
+MDEM,4,a,liczba,Recepcjonista,4.0
+MDEM,4,a,liczba,Trener personalny,0.0
+MDEM,4,Apex Fitness,liczba,Instruktor,1.0
+MDEM,4,Apex Fitness,liczba,Recepcjonista,2.0
+MDEM,4,Apex Fitness,liczba,Trener personalny,1.0
+MDEM,4,B,liczba,Instruktor,7.0
+MDEM,4,B,liczba,Recepcjonista,5.0
+MDEM,4,B,liczba,Trener personalny,0.0
+MDEM,4,SEXY Boiler,liczba,Instruktor,3.0
+MDEM,4,SEXY Boiler,liczba,Recepcjonista,3.0
+MDEM,4,SEXY Boiler,liczba,Trener personalny,1.0
+MDEM,4,vela studio,liczba,Instruktor,2.0
+MDEM,4,vela studio,liczba,Recepcjonista,2.0
+MDEM,4,vela studio,liczba,Trener personalny,1.0
+MDEM,5,a,wykorzystanie_czasu_%,Instruktor,76.1
+MDEM,5,a,wykorzystanie_czasu_%,Recepcjonista,76.7
+MDEM,5,a,wykorzystanie_czasu_%,Trener personalny,100.0
+MDEM,5,Apex Fitness,wykorzystanie_czasu_%,Instruktor,38.9
+MDEM,5,Apex Fitness,wykorzystanie_czasu_%,Recepcjonista,12.2
+MDEM,5,Apex Fitness,wykorzystanie_czasu_%,Trener personalny,26.7
+MDEM,5,B,wykorzystanie_czasu_%,Instruktor,82.5
+MDEM,5,B,wykorzystanie_czasu_%,Recepcjonista,76.1
+MDEM,5,B,wykorzystanie_czasu_%,Trener personalny,87.5
+MDEM,5,SEXY Boiler,wykorzystanie_czasu_%,Instruktor,72.3
+MDEM,5,SEXY Boiler,wykorzystanie_czasu_%,Recepcjonista,75.0
+MDEM,5,SEXY Boiler,wykorzystanie_czasu_%,Trener personalny,100.0
+MDEM,5,vela studio,wykorzystanie_czasu_%,Instruktor,17.2
+MDEM,5,vela studio,wykorzystanie_czasu_%,Recepcjonista,21.2
+MDEM,5,vela studio,wykorzystanie_czasu_%,Trener personalny,99.7
+MDEM,5,a,srednie_wynagrodzenie,Instruktor,5414.0
+MDEM,5,a,srednie_wynagrodzenie,Recepcjonista,5600.0
+MDEM,5,a,srednie_wynagrodzenie,Trener personalny,5700.0
+MDEM,5,Apex Fitness,srednie_wynagrodzenie,Instruktor,4850.0
+MDEM,5,Apex Fitness,srednie_wynagrodzenie,Recepcjonista,4988.0
+MDEM,5,Apex Fitness,srednie_wynagrodzenie,Trener personalny,5070.0
+MDEM,5,B,srednie_wynagrodzenie,Instruktor,5375.0
+MDEM,5,B,srednie_wynagrodzenie,Recepcjonista,5383.0
+MDEM,5,B,srednie_wynagrodzenie,Trener personalny,5400.0
+MDEM,5,SEXY Boiler,srednie_wynagrodzenie,Instruktor,5383.0
+MDEM,5,SEXY Boiler,srednie_wynagrodzenie,Recepcjonista,5428.0
+MDEM,5,SEXY Boiler,srednie_wynagrodzenie,Trener personalny,5600.0
+MDEM,5,vela studio,srednie_wynagrodzenie,Instruktor,4854.0
+MDEM,5,vela studio,srednie_wynagrodzenie,Recepcjonista,4854.0
+MDEM,5,vela studio,srednie_wynagrodzenie,Trener personalny,4807.0
+MDEM,5,a,liczba,Instruktor,7.0
+MDEM,5,a,liczba,Recepcjonista,5.0
+MDEM,5,a,liczba,Trener personalny,1.0
+MDEM,5,Apex Fitness,liczba,Instruktor,1.0
+MDEM,5,Apex Fitness,liczba,Recepcjonista,2.0
+MDEM,5,Apex Fitness,liczba,Trener personalny,1.0
+MDEM,5,B,liczba,Instruktor,8.0
+MDEM,5,B,liczba,Recepcjonista,6.0
+MDEM,5,B,liczba,Trener personalny,1.0
+MDEM,5,SEXY Boiler,liczba,Instruktor,6.0
+MDEM,5,SEXY Boiler,liczba,Recepcjonista,4.0
+MDEM,5,SEXY Boiler,liczba,Trener personalny,1.0
+MDEM,5,vela studio,liczba,Instruktor,2.0
+MDEM,5,vela studio,liczba,Recepcjonista,2.0
+MDEM,5,vela studio,liczba,Trener personalny,1.0
+MDEM,6,a,wykorzystanie_czasu_%,Instruktor,78.5
+MDEM,6,a,wykorzystanie_czasu_%,Recepcjonista,73.5
+MDEM,6,a,wykorzystanie_czasu_%,Trener personalny,95.3
+MDEM,6,Apex Fitness,wykorzystanie_czasu_%,Instruktor,17.5
+MDEM,6,Apex Fitness,wykorzystanie_czasu_%,Recepcjonista,19.2
+MDEM,6,Apex Fitness,wykorzystanie_czasu_%,Trener personalny,30.2
+MDEM,6,B,wykorzystanie_czasu_%,Instruktor,79.2
+MDEM,6,B,wykorzystanie_czasu_%,Recepcjonista,70.7
+MDEM,6,B,wykorzystanie_czasu_%,Trener personalny,65.6
+MDEM,6,SEXY Boiler,wykorzystanie_czasu_%,Instruktor,63.5
+MDEM,6,SEXY Boiler,wykorzystanie_czasu_%,Recepcjonista,69.1
+MDEM,6,SEXY Boiler,wykorzystanie_czasu_%,Trener personalny,82.0
+MDEM,6,vela studio,wykorzystanie_czasu_%,Instruktor,35.4
+MDEM,6,vela studio,wykorzystanie_czasu_%,Recepcjonista,34.7
+MDEM,6,vela studio,wykorzystanie_czasu_%,Trener personalny,100.0
+MDEM,6,a,srednie_wynagrodzenie,Instruktor,5400.0
+MDEM,6,a,srednie_wynagrodzenie,Recepcjonista,5550.0
+MDEM,6,a,srednie_wynagrodzenie,Trener personalny,5700.0
+MDEM,6,Apex Fitness,srednie_wynagrodzenie,Instruktor,4975.0
+MDEM,6,Apex Fitness,srednie_wynagrodzenie,Recepcjonista,4988.0
+MDEM,6,Apex Fitness,srednie_wynagrodzenie,Trener personalny,5070.0
+MDEM,6,B,srednie_wynagrodzenie,Instruktor,5322.0
+MDEM,6,B,srednie_wynagrodzenie,Recepcjonista,5343.0
+MDEM,6,B,srednie_wynagrodzenie,Trener personalny,5200.0
+MDEM,6,SEXY Boiler,srednie_wynagrodzenie,Instruktor,5283.0
+MDEM,6,SEXY Boiler,srednie_wynagrodzenie,Recepcjonista,5278.0
+MDEM,6,SEXY Boiler,srednie_wynagrodzenie,Trener personalny,5400.0
+MDEM,6,vela studio,srednie_wynagrodzenie,Instruktor,4854.0
+MDEM,6,vela studio,srednie_wynagrodzenie,Recepcjonista,4854.0
+MDEM,6,vela studio,srednie_wynagrodzenie,Trener personalny,4807.0
+MDEM,6,a,liczba,Instruktor,8.0
+MDEM,6,a,liczba,Recepcjonista,6.0
+MDEM,6,a,liczba,Trener personalny,1.0
+MDEM,6,Apex Fitness,liczba,Instruktor,3.0
+MDEM,6,Apex Fitness,liczba,Recepcjonista,2.0
+MDEM,6,Apex Fitness,liczba,Trener personalny,1.0
+MDEM,6,B,liczba,Instruktor,9.0
+MDEM,6,B,liczba,Recepcjonista,7.0
+MDEM,6,B,liczba,Trener personalny,3.0
+MDEM,6,SEXY Boiler,liczba,Instruktor,6.0
+MDEM,6,SEXY Boiler,liczba,Recepcjonista,4.0
+MDEM,6,SEXY Boiler,liczba,Trener personalny,1.0
+MDEM,6,vela studio,liczba,Instruktor,2.0
+MDEM,6,vela studio,liczba,Recepcjonista,2.0
+MDEM,6,vela studio,liczba,Trener personalny,1.0
+MDEM,2,SEXY Boiler,wykorzystanie_czasu_%,Instruktor,80.3
+MDEM,2,SEXY Boiler,wykorzystanie_czasu_%,Recepcjonista,47.2
+MDEM,2,SEXY Boiler,wykorzystanie_czasu_%,Trener personalny,
+MDEM,2,SEXY Boiler,srednie_wynagrodzenie,Instruktor,5300.0
+MDEM,2,SEXY Boiler,srednie_wynagrodzenie,Recepcjonista,5400.0
+MDEM,2,SEXY Boiler,srednie_wynagrodzenie,Trener personalny,
+MDEM,2,SEXY Boiler,liczba,Instruktor,1.0
+MDEM,2,SEXY Boiler,liczba,Recepcjonista,1.0
+MDEM,2,SEXY Boiler,liczba,Trener personalny,0.0
+MDEM,3,SEXY Boiler,wykorzystanie_czasu_%,Instruktor,64.3
+MDEM,3,SEXY Boiler,wykorzystanie_czasu_%,Recepcjonista,80.7
+MDEM,3,SEXY Boiler,wykorzystanie_czasu_%,Trener personalny,
+MDEM,3,SEXY Boiler,srednie_wynagrodzenie,Instruktor,5767.0
+MDEM,3,SEXY Boiler,srednie_wynagrodzenie,Recepcjonista,5950.0
+MDEM,3,SEXY Boiler,srednie_wynagrodzenie,Trener personalny,
+MDEM,3,SEXY Boiler,liczba,Instruktor,3.0
+MDEM,3,SEXY Boiler,liczba,Recepcjonista,2.0
+MDEM,3,SEXY Boiler,liczba,Trener personalny,0.0
+ATH,2,ATH,wykorzystanie_czasu_%,Instruktor,84.1
+ATH,2,ATH,wykorzystanie_czasu_%,Recepcjonista,100.0
+ATH,2,ATH,wykorzystanie_czasu_%,Trener personalny,
+ATH,2,Firma 1,wykorzystanie_czasu_%,Instruktor,82.2
+ATH,2,Firma 1,wykorzystanie_czasu_%,Recepcjonista,48.2
+ATH,2,Firma 1,wykorzystanie_czasu_%,Trener personalny,
+ATH,2,Firma 2,wykorzystanie_czasu_%,Instruktor,82.8
+ATH,2,Firma 2,wykorzystanie_czasu_%,Recepcjonista,48.9
+ATH,2,Firma 2,wykorzystanie_czasu_%,Trener personalny,
+ATH,2,ATH,srednie_wynagrodzenie,Instruktor,5300.0
+ATH,2,ATH,srednie_wynagrodzenie,Recepcjonista,5400.0
+ATH,2,ATH,srednie_wynagrodzenie,Trener personalny,
+ATH,2,Firma 1,srednie_wynagrodzenie,Instruktor,5170.0
+ATH,2,Firma 1,srednie_wynagrodzenie,Recepcjonista,4950.0
+ATH,2,Firma 1,srednie_wynagrodzenie,Trener personalny,
+ATH,2,Firma 2,srednie_wynagrodzenie,Instruktor,4840.0
+ATH,2,Firma 2,srednie_wynagrodzenie,Recepcjonista,5005.0
+ATH,2,Firma 2,srednie_wynagrodzenie,Trener personalny,
+ATH,2,ATH,liczba,Instruktor,2.0
+ATH,2,ATH,liczba,Recepcjonista,1.0
+ATH,2,ATH,liczba,Trener personalny,0.0
+ATH,2,Firma 1,liczba,Instruktor,1.0
+ATH,2,Firma 1,liczba,Recepcjonista,1.0
+ATH,2,Firma 1,liczba,Trener personalny,0.0
+ATH,2,Firma 2,liczba,Instruktor,1.0
+ATH,2,Firma 2,liczba,Recepcjonista,1.0
+ATH,2,Firma 2,liczba,Trener personalny,0.0
+ATH,3,ATH,wykorzystanie_czasu_%,Instruktor,94.3
+ATH,3,ATH,wykorzystanie_czasu_%,Recepcjonista,95.7
+ATH,3,ATH,wykorzystanie_czasu_%,Trener personalny,
+ATH,3,Firma 1,wykorzystanie_czasu_%,Instruktor,100.0
+ATH,3,Firma 1,wykorzystanie_czasu_%,Recepcjonista,72.4
+ATH,3,Firma 1,wykorzystanie_czasu_%,Trener personalny,
+ATH,3,Firma 2,wykorzystanie_czasu_%,Instruktor,89.8
+ATH,3,Firma 2,wykorzystanie_czasu_%,Recepcjonista,53.3
+ATH,3,Firma 2,wykorzystanie_czasu_%,Trener personalny,
+ATH,3,ATH,srednie_wynagrodzenie,Instruktor,5250.0
+ATH,3,ATH,srednie_wynagrodzenie,Recepcjonista,5334.0
+ATH,3,ATH,srednie_wynagrodzenie,Trener personalny,
+ATH,3,Firma 1,srednie_wynagrodzenie,Instruktor,5170.0
+ATH,3,Firma 1,srednie_wynagrodzenie,Recepcjonista,4950.0
+ATH,3,Firma 1,srednie_wynagrodzenie,Trener personalny,
+ATH,3,Firma 2,srednie_wynagrodzenie,Instruktor,4840.0
+ATH,3,Firma 2,srednie_wynagrodzenie,Recepcjonista,5005.0
+ATH,3,Firma 2,srednie_wynagrodzenie,Trener personalny,
+ATH,3,ATH,liczba,Instruktor,4.0
+ATH,3,ATH,liczba,Recepcjonista,3.0
+ATH,3,ATH,liczba,Trener personalny,0.0
+ATH,3,Firma 1,liczba,Instruktor,1.0
+ATH,3,Firma 1,liczba,Recepcjonista,1.0
+ATH,3,Firma 1,liczba,Trener personalny,0.0
+ATH,3,Firma 2,liczba,Instruktor,1.0
+ATH,3,Firma 2,liczba,Recepcjonista,1.0
+ATH,3,Firma 2,liczba,Trener personalny,0.0
+ATH,4,ATH,wykorzystanie_czasu_%,Instruktor,56.3
+ATH,4,ATH,wykorzystanie_czasu_%,Recepcjonista,63.6
+ATH,4,ATH,wykorzystanie_czasu_%,Trener personalny,
+ATH,4,Firma 1,wykorzystanie_czasu_%,Instruktor,100.0
+ATH,4,Firma 1,wykorzystanie_czasu_%,Recepcjonista,38.0
+ATH,4,Firma 1,wykorzystanie_czasu_%,Trener personalny,
+ATH,4,Firma 2,wykorzystanie_czasu_%,Instruktor,99.7
+ATH,4,Firma 2,wykorzystanie_czasu_%,Recepcjonista,59.0
+ATH,4,Firma 2,wykorzystanie_czasu_%,Trener personalny,
+ATH,4,ATH,srednie_wynagrodzenie,Instruktor,5200.0
+ATH,4,ATH,srednie_wynagrodzenie,Recepcjonista,5300.0
+ATH,4,ATH,srednie_wynagrodzenie,Trener personalny,
+ATH,4,Firma 1,srednie_wynagrodzenie,Instruktor,5170.0
+ATH,4,Firma 1,srednie_wynagrodzenie,Recepcjonista,4993.0
+ATH,4,Firma 1,srednie_wynagrodzenie,Trener personalny,
+ATH,4,Firma 2,srednie_wynagrodzenie,Instruktor,4840.0
+ATH,4,Firma 2,srednie_wynagrodzenie,Recepcjonista,5005.0
+ATH,4,Firma 2,srednie_wynagrodzenie,Trener personalny,
+ATH,4,ATH,liczba,Instruktor,6.0
+ATH,4,ATH,liczba,Recepcjonista,4.0
+ATH,4,ATH,liczba,Trener personalny,0.0
+ATH,4,Firma 1,liczba,Instruktor,1.0
+ATH,4,Firma 1,liczba,Recepcjonista,2.0
+ATH,4,Firma 1,liczba,Trener personalny,0.0
+ATH,4,Firma 2,liczba,Instruktor,1.0
+ATH,4,Firma 2,liczba,Recepcjonista,1.0
+ATH,4,Firma 2,liczba,Trener personalny,0.0
+ATH,5,ATH,wykorzystanie_czasu_%,Instruktor,69.2
+ATH,5,ATH,wykorzystanie_czasu_%,Recepcjonista,66.7
+ATH,5,ATH,wykorzystanie_czasu_%,Trener personalny,100.0
+ATH,5,Firma 1,wykorzystanie_czasu_%,Instruktor,98.1
+ATH,5,Firma 1,wykorzystanie_czasu_%,Recepcjonista,37.3
+ATH,5,Firma 1,wykorzystanie_czasu_%,Trener personalny,
+ATH,5,Firma 2,wykorzystanie_czasu_%,Instruktor,100.0
+ATH,5,Firma 2,wykorzystanie_czasu_%,Recepcjonista,32.2
+ATH,5,Firma 2,wykorzystanie_czasu_%,Trener personalny,
+ATH,5,ATH,srednie_wynagrodzenie,Instruktor,5238.0
+ATH,5,ATH,srednie_wynagrodzenie,Recepcjonista,5368.0
+ATH,5,ATH,srednie_wynagrodzenie,Trener personalny,5800.0
+ATH,5,Firma 1,srednie_wynagrodzenie,Instruktor,5170.0
+ATH,5,Firma 1,srednie_wynagrodzenie,Recepcjonista,4993.0
+ATH,5,Firma 1,srednie_wynagrodzenie,Trener personalny,
+ATH,5,Firma 2,srednie_wynagrodzenie,Instruktor,4840.0
+ATH,5,Firma 2,srednie_wynagrodzenie,Recepcjonista,5124.0
+ATH,5,Firma 2,srednie_wynagrodzenie,Trener personalny,
+ATH,5,ATH,liczba,Instruktor,8.0
+ATH,5,ATH,liczba,Recepcjonista,6.0
+ATH,5,ATH,liczba,Trener personalny,1.0
+ATH,5,Firma 1,liczba,Instruktor,1.0
+ATH,5,Firma 1,liczba,Recepcjonista,2.0
+ATH,5,Firma 1,liczba,Trener personalny,0.0
+ATH,5,Firma 2,liczba,Instruktor,1.0
+ATH,5,Firma 2,liczba,Recepcjonista,2.0
+ATH,5,Firma 2,liczba,Trener personalny,0.0
+ATH,6,ATH,wykorzystanie_czasu_%,Instruktor,70.5
+ATH,6,ATH,wykorzystanie_czasu_%,Recepcjonista,66.6
+ATH,6,ATH,wykorzystanie_czasu_%,Trener personalny,82.8
+ATH,6,Firma 1,wykorzystanie_czasu_%,Instruktor,99.7
+ATH,6,Firma 1,wykorzystanie_czasu_%,Recepcjonista,36.8
+ATH,6,Firma 1,wykorzystanie_czasu_%,Trener personalny,
+ATH,6,Firma 2,wykorzystanie_czasu_%,Instruktor,100.0
+ATH,6,Firma 2,wykorzystanie_czasu_%,Recepcjonista,34.0
+ATH,6,Firma 2,wykorzystanie_czasu_%,Trener personalny,
+ATH,6,ATH,srednie_wynagrodzenie,Instruktor,5211.0
+ATH,6,ATH,srednie_wynagrodzenie,Recepcjonista,5316.0
+ATH,6,ATH,srednie_wynagrodzenie,Trener personalny,5450.0
+ATH,6,Firma 1,srednie_wynagrodzenie,Instruktor,5170.0
+ATH,6,Firma 1,srednie_wynagrodzenie,Recepcjonista,4993.0
+ATH,6,Firma 1,srednie_wynagrodzenie,Trener personalny,
+ATH,6,Firma 2,srednie_wynagrodzenie,Instruktor,4840.0
+ATH,6,Firma 2,srednie_wynagrodzenie,Recepcjonista,5124.0
+ATH,6,Firma 2,srednie_wynagrodzenie,Trener personalny,
+ATH,6,ATH,liczba,Instruktor,9.0
+ATH,6,ATH,liczba,Recepcjonista,7.0
+ATH,6,ATH,liczba,Trener personalny,2.0
+ATH,6,Firma 1,liczba,Instruktor,1.0
+ATH,6,Firma 1,liczba,Recepcjonista,2.0
+ATH,6,Firma 1,liczba,Trener personalny,0.0
+ATH,6,Firma 2,liczba,Instruktor,1.0
+ATH,6,Firma 2,liczba,Recepcjonista,2.0
+ATH,6,Firma 2,liczba,Trener personalny,0.0
+ATH,7,ATH,wykorzystanie_czasu_%,Instruktor,47.7
+ATH,7,ATH,wykorzystanie_czasu_%,Recepcjonista,43.4
+ATH,7,ATH,wykorzystanie_czasu_%,Trener personalny,61.3
+ATH,7,Firma 1,wykorzystanie_czasu_%,Instruktor,99.7
+ATH,7,Firma 1,wykorzystanie_czasu_%,Recepcjonista,34.4
+ATH,7,Firma 1,wykorzystanie_czasu_%,Trener personalny,
+ATH,7,Firma 2,wykorzystanie_czasu_%,Instruktor,99.7
+ATH,7,Firma 2,wykorzystanie_czasu_%,Recepcjonista,37.4
+ATH,7,Firma 2,wykorzystanie_czasu_%,Trener personalny,
+ATH,7,ATH,srednie_wynagrodzenie,Instruktor,5211.0
+ATH,7,ATH,srednie_wynagrodzenie,Recepcjonista,5316.0
+ATH,7,ATH,srednie_wynagrodzenie,Trener personalny,5450.0
+ATH,7,Firma 1,srednie_wynagrodzenie,Instruktor,5170.0
+ATH,7,Firma 1,srednie_wynagrodzenie,Recepcjonista,4993.0
+ATH,7,Firma 1,srednie_wynagrodzenie,Trener personalny,
+ATH,7,Firma 2,srednie_wynagrodzenie,Instruktor,4840.0
+ATH,7,Firma 2,srednie_wynagrodzenie,Recepcjonista,5124.0
+ATH,7,Firma 2,srednie_wynagrodzenie,Trener personalny,
+ATH,7,ATH,liczba,Instruktor,9.0
+ATH,7,ATH,liczba,Recepcjonista,7.0
+ATH,7,ATH,liczba,Trener personalny,2.0
+ATH,7,Firma 1,liczba,Instruktor,1.0
+ATH,7,Firma 1,liczba,Recepcjonista,2.0
+ATH,7,Firma 1,liczba,Trener personalny,0.0
+ATH,7,Firma 2,liczba,Instruktor,1.0
+ATH,7,Firma 2,liczba,Recepcjonista,2.0
+ATH,7,Firma 2,liczba,Trener personalny,0.0
+ATH,8,ATH,wykorzystanie_czasu_%,Instruktor,68.4
+ATH,8,ATH,wykorzystanie_czasu_%,Recepcjonista,63.3
+ATH,8,ATH,wykorzystanie_czasu_%,Trener personalny,89.8
+ATH,8,Firma 1,wykorzystanie_czasu_%,Instruktor,99.7
+ATH,8,Firma 1,wykorzystanie_czasu_%,Recepcjonista,35.5
+ATH,8,Firma 1,wykorzystanie_czasu_%,Trener personalny,
+ATH,8,Firma 2,wykorzystanie_czasu_%,Instruktor,98.4
+ATH,8,Firma 2,wykorzystanie_czasu_%,Recepcjonista,36.8
+ATH,8,Firma 2,wykorzystanie_czasu_%,Trener personalny,
+ATH,8,ATH,srednie_wynagrodzenie,Instruktor,5211.0
+ATH,8,ATH,srednie_wynagrodzenie,Recepcjonista,5316.0
+ATH,8,ATH,srednie_wynagrodzenie,Trener personalny,5450.0
+ATH,8,Firma 1,srednie_wynagrodzenie,Instruktor,5170.0
+ATH,8,Firma 1,srednie_wynagrodzenie,Recepcjonista,4993.0
+ATH,8,Firma 1,srednie_wynagrodzenie,Trener personalny,
+ATH,8,Firma 2,srednie_wynagrodzenie,Instruktor,4840.0
+ATH,8,Firma 2,srednie_wynagrodzenie,Recepcjonista,5124.0
+ATH,8,Firma 2,srednie_wynagrodzenie,Trener personalny,
+ATH,8,ATH,liczba,Instruktor,9.0
+ATH,8,ATH,liczba,Recepcjonista,7.0
+ATH,8,ATH,liczba,Trener personalny,2.0
+ATH,8,Firma 1,liczba,Instruktor,1.0
+ATH,8,Firma 1,liczba,Recepcjonista,2.0
+ATH,8,Firma 1,liczba,Trener personalny,0.0
+ATH,8,Firma 2,liczba,Instruktor,1.0
+ATH,8,Firma 2,liczba,Recepcjonista,2.0
+ATH,8,Firma 2,liczba,Trener personalny,0.0
+ATH,9,ATH,wykorzystanie_czasu_%,Instruktor,19.1
+ATH,9,ATH,wykorzystanie_czasu_%,Recepcjonista,21.6
+ATH,9,ATH,wykorzystanie_czasu_%,Trener personalny,29.2
+ATH,9,Firma 1,wykorzystanie_czasu_%,Instruktor,97.7
+ATH,9,Firma 1,wykorzystanie_czasu_%,Recepcjonista,35.0
+ATH,9,Firma 1,wykorzystanie_czasu_%,Trener personalny,
+ATH,9,Firma 2,wykorzystanie_czasu_%,Instruktor,99.7
+ATH,9,Firma 2,wykorzystanie_czasu_%,Recepcjonista,36.4
+ATH,9,Firma 2,wykorzystanie_czasu_%,Trener personalny,
+ATH,9,ATH,srednie_wynagrodzenie,Instruktor,5211.0
+ATH,9,ATH,srednie_wynagrodzenie,Recepcjonista,5316.0
+ATH,9,ATH,srednie_wynagrodzenie,Trener personalny,4904.0
+ATH,9,Firma 1,srednie_wynagrodzenie,Instruktor,5170.0
+ATH,9,Firma 1,srednie_wynagrodzenie,Recepcjonista,4993.0
+ATH,9,Firma 1,srednie_wynagrodzenie,Trener personalny,
+ATH,9,Firma 2,srednie_wynagrodzenie,Instruktor,4840.0
+ATH,9,Firma 2,srednie_wynagrodzenie,Recepcjonista,5124.0
+ATH,9,Firma 2,srednie_wynagrodzenie,Trener personalny,
+ATH,9,ATH,liczba,Instruktor,9.0
+ATH,9,ATH,liczba,Recepcjonista,7.0
+ATH,9,ATH,liczba,Trener personalny,3.0
+ATH,9,Firma 1,liczba,Instruktor,1.0
+ATH,9,Firma 1,liczba,Recepcjonista,2.0
+ATH,9,Firma 1,liczba,Trener personalny,0.0
+ATH,9,Firma 2,liczba,Instruktor,1.0
+ATH,9,Firma 2,liczba,Recepcjonista,2.0
+ATH,9,Firma 2,liczba,Trener personalny,0.0
+ATH,10,ATH,wykorzystanie_czasu_%,Instruktor,41.5
+ATH,10,ATH,wykorzystanie_czasu_%,Recepcjonista,39.3
+ATH,10,ATH,wykorzystanie_czasu_%,Trener personalny,40.5
+ATH,10,Firma 1,wykorzystanie_czasu_%,Instruktor,99.7
+ATH,10,Firma 1,wykorzystanie_czasu_%,Recepcjonista,26.0
+ATH,10,Firma 1,wykorzystanie_czasu_%,Trener personalny,
+ATH,10,Firma 2,wykorzystanie_czasu_%,Instruktor,99.7
+ATH,10,Firma 2,wykorzystanie_czasu_%,Recepcjonista,24.6
+ATH,10,Firma 2,wykorzystanie_czasu_%,Trener personalny,
+ATH,10,ATH,srednie_wynagrodzenie,Instruktor,5211.0
+ATH,10,ATH,srednie_wynagrodzenie,Recepcjonista,5316.0
+ATH,10,ATH,srednie_wynagrodzenie,Trener personalny,4904.0
+ATH,10,Firma 1,srednie_wynagrodzenie,Instruktor,5170.0
+ATH,10,Firma 1,srednie_wynagrodzenie,Recepcjonista,5217.0
+ATH,10,Firma 1,srednie_wynagrodzenie,Trener personalny,
+ATH,10,Firma 2,srednie_wynagrodzenie,Instruktor,4840.0
+ATH,10,Firma 2,srednie_wynagrodzenie,Recepcjonista,5118.0
+ATH,10,Firma 2,srednie_wynagrodzenie,Trener personalny,
+ATH,10,ATH,liczba,Instruktor,9.0
+ATH,10,ATH,liczba,Recepcjonista,7.0
+ATH,10,ATH,liczba,Trener personalny,3.0
+ATH,10,Firma 1,liczba,Instruktor,1.0
+ATH,10,Firma 1,liczba,Recepcjonista,3.0
+ATH,10,Firma 1,liczba,Trener personalny,0.0
+ATH,10,Firma 2,liczba,Instruktor,1.0
+ATH,10,Firma 2,liczba,Recepcjonista,3.0
+ATH,10,Firma 2,liczba,Trener personalny,0.0
+ATH,11,ATH,wykorzystanie_czasu_%,Instruktor,53.3
+ATH,11,ATH,wykorzystanie_czasu_%,Recepcjonista,49.5
+ATH,11,ATH,wykorzystanie_czasu_%,Trener personalny,44.6
+ATH,11,Firma 1,wykorzystanie_czasu_%,Instruktor,99.4
+ATH,11,Firma 1,wykorzystanie_czasu_%,Recepcjonista,23.7
+ATH,11,Firma 1,wykorzystanie_czasu_%,Trener personalny,
+ATH,11,Firma 2,wykorzystanie_czasu_%,Instruktor,100.0
+ATH,11,Firma 2,wykorzystanie_czasu_%,Recepcjonista,24.7
+ATH,11,Firma 2,wykorzystanie_czasu_%,Trener personalny,
+ATH,11,ATH,srednie_wynagrodzenie,Instruktor,5211.0
+ATH,11,ATH,srednie_wynagrodzenie,Recepcjonista,5316.0
+ATH,11,ATH,srednie_wynagrodzenie,Trener personalny,4970.0
+ATH,11,Firma 1,srednie_wynagrodzenie,Instruktor,5170.0
+ATH,11,Firma 1,srednie_wynagrodzenie,Recepcjonista,5217.0
+ATH,11,Firma 1,srednie_wynagrodzenie,Trener personalny,
+ATH,11,Firma 2,srednie_wynagrodzenie,Instruktor,4840.0
+ATH,11,Firma 2,srednie_wynagrodzenie,Recepcjonista,5118.0
+ATH,11,Firma 2,srednie_wynagrodzenie,Trener personalny,
+ATH,11,ATH,liczba,Instruktor,9.0
+ATH,11,ATH,liczba,Recepcjonista,7.0
+ATH,11,ATH,liczba,Trener personalny,3.0
+ATH,11,Firma 1,liczba,Instruktor,1.0
+ATH,11,Firma 1,liczba,Recepcjonista,3.0
+ATH,11,Firma 1,liczba,Trener personalny,0.0
+ATH,11,Firma 2,liczba,Instruktor,1.0
+ATH,11,Firma 2,liczba,Recepcjonista,3.0
+ATH,11,Firma 2,liczba,Trener personalny,0.0
+ATH,12,ATH,wykorzystanie_czasu_%,Instruktor,19.4
+ATH,12,ATH,wykorzystanie_czasu_%,Recepcjonista,20.4
+ATH,12,ATH,wykorzystanie_czasu_%,Trener personalny,30.4
+ATH,12,Firma 1,wykorzystanie_czasu_%,Instruktor,99.5
+ATH,12,Firma 1,wykorzystanie_czasu_%,Recepcjonista,24.3
+ATH,12,Firma 1,wykorzystanie_czasu_%,Trener personalny,
+ATH,12,Firma 2,wykorzystanie_czasu_%,Instruktor,99.5
+ATH,12,Firma 2,wykorzystanie_czasu_%,Recepcjonista,25.0
+ATH,12,Firma 2,wykorzystanie_czasu_%,Trener personalny,
+ATH,12,ATH,srednie_wynagrodzenie,Instruktor,6211.0
+ATH,12,ATH,srednie_wynagrodzenie,Recepcjonista,6316.0
+ATH,12,ATH,srednie_wynagrodzenie,Trener personalny,5970.0
+ATH,12,Firma 1,srednie_wynagrodzenie,Instruktor,5170.0
+ATH,12,Firma 1,srednie_wynagrodzenie,Recepcjonista,5217.0
+ATH,12,Firma 1,srednie_wynagrodzenie,Trener personalny,
+ATH,12,Firma 2,srednie_wynagrodzenie,Instruktor,4840.0
+ATH,12,Firma 2,srednie_wynagrodzenie,Recepcjonista,5118.0
+ATH,12,Firma 2,srednie_wynagrodzenie,Trener personalny,
+ATH,12,ATH,liczba,Instruktor,9.0
+ATH,12,ATH,liczba,Recepcjonista,7.0
+ATH,12,ATH,liczba,Trener personalny,3.0
+ATH,12,Firma 1,liczba,Instruktor,1.0
+ATH,12,Firma 1,liczba,Recepcjonista,3.0
+ATH,12,Firma 1,liczba,Trener personalny,0.0
+ATH,12,Firma 2,liczba,Instruktor,1.0
+ATH,12,Firma 2,liczba,Recepcjonista,3.0
+ATH,12,Firma 2,liczba,Trener personalny,0.0

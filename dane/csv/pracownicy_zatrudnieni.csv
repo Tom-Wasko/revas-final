@@ -1,0 +1,413 @@
+﻿gra,zespol,runda,teamEmploeeID,zawod,wiek,pensja,premia,umowa,pref_pensja,koszt_rekrutacji,koszt_odprawy,zatrudniony_od,ryzyko_reklamacji,zadowolenie_klientow
+MDEM,a,2,emploeeTemplateID=10_positionID=28022,Recepcjonista,38.0,5400.0,,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,a,2,emploeeTemplateID=40_positionID=28026,Instruktor,45.0,5300.0,,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+MDEM,a,2,emploeeTemplateID=9_positionID=28025,Instruktor,40.0,5300.0,,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,a,3,emploeeTemplateID=20_positionID=28975,Recepcjonista,23.0,5700.0,,TIME_JOB,4950.0,500.0,2970.0,Marzec,6.0,82.0
+MDEM,a,3,emploeeTemplateID=2_positionID=28029,Instruktor,24.0,5700.0,,TIME_JOB,5060.0,300.0,1518.0,Marzec,9.0,87.0
+MDEM,a,3,emploeeTemplateID=34_positionID=28027,Instruktor,30.0,5700.0,,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,a,3,emploeeTemplateID=35_positionID=28023,Recepcjonista,40.0,6000.0,,TIME_JOB,5500.0,700.0,2750.0,Marzec,1.0,99.0
+MDEM,a,3,emploeeTemplateID=5_positionID=28024,Recepcjonista,25.0,5600.0,,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+MDEM,a,3,emploeeTemplateID=8_positionID=28028,Instruktor,25.0,5700.0,,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+MDEM,a,3,teamEmploeeID=20937,Instruktor,40.0,5300.0,500.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,a,3,teamEmploeeID=20938,Recepcjonista,38.0,5100.0,500.0,UCP,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,a,3,teamEmploeeID=20939,Instruktor,45.0,5050.0,500.0,UCP,5280.0,600.0,2112.0,Luty,2.0,98.0
+MDEM,a,4,emploeeTemplateID=3_positionID=28976,Instruktor,21.0,5000.0,,TIME_JOB,4840.0,200.0,1452.0,Kwiecień,13.0,78.0
+MDEM,a,4,teamEmploeeID=20937,Instruktor,40.0,5050.0,0.0,UCP,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,a,4,teamEmploeeID=20938,Recepcjonista,38.0,5100.0,0.0,UCP,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,a,4,teamEmploeeID=20939,Instruktor,45.0,5050.0,0.0,UCP,5280.0,600.0,2112.0,Luty,2.0,98.0
+MDEM,a,4,teamEmploeeID=21660,Instruktor,30.0,4900.0,0.0,UCP,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,a,4,teamEmploeeID=21661,Instruktor,25.0,5000.0,0.0,UCP,5170.0,250.0,2068.0,Marzec,5.0,89.0
+MDEM,a,4,teamEmploeeID=21662,Instruktor,24.0,4900.0,0.0,UCP,5060.0,300.0,1518.0,Marzec,9.0,87.0
+MDEM,a,4,teamEmploeeID=21663,Recepcjonista,40.0,5200.0,0.0,UCP,5500.0,700.0,2750.0,Marzec,1.0,99.0
+MDEM,a,4,teamEmploeeID=21664,Recepcjonista,25.0,4900.0,0.0,UCP,5005.0,200.0,1502.0,Marzec,7.0,85.0
+MDEM,a,4,teamEmploeeID=21665,Recepcjonista,23.0,4850.0,0.0,UCP,4950.0,500.0,2970.0,Marzec,6.0,82.0
+MDEM,a,5,emploeeTemplateID=25_positionID=28977,Instruktor,21.0,5200.0,,TIME_JOB,4950.0,400.0,1485.0,Maj,9.0,77.0
+MDEM,a,5,emploeeTemplateID=29_positionID=28978,Trener personalny,27.0,5700.0,,TIME_JOB,5390.0,600.0,2695.0,Maj,1.0,99.0
+MDEM,a,5,emploeeTemplateID=31_positionID=30555,Recepcjonista,27.0,5300.0,,TIME_JOB,5005.0,350.0,2002.0,Maj,10.0,80.0
+MDEM,a,5,teamEmploeeID=20937,Instruktor,40.0,5050.0,0.0,UCP,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,a,5,teamEmploeeID=20938,Recepcjonista,38.0,5100.0,0.0,UCP,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,a,5,teamEmploeeID=20939,Instruktor,45.0,5050.0,0.0,UCP,5280.0,600.0,2112.0,Luty,2.0,98.0
+MDEM,a,5,teamEmploeeID=21660,Instruktor,30.0,4900.0,0.0,UCP,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,a,5,teamEmploeeID=21661,Instruktor,25.0,5000.0,0.0,UCP,5170.0,250.0,2068.0,Marzec,5.0,89.0
+MDEM,a,5,teamEmploeeID=21662,Instruktor,24.0,4900.0,0.0,UCP,5060.0,300.0,1518.0,Marzec,9.0,87.0
+MDEM,a,5,teamEmploeeID=21663,Recepcjonista,40.0,5200.0,0.0,UCP,5500.0,700.0,2750.0,Marzec,1.0,99.0
+MDEM,a,5,teamEmploeeID=21664,Recepcjonista,25.0,4900.0,0.0,UCP,5005.0,200.0,1502.0,Marzec,7.0,85.0
+MDEM,a,5,teamEmploeeID=21665,Recepcjonista,23.0,4850.0,0.0,UCP,4950.0,500.0,2970.0,Marzec,6.0,82.0
+MDEM,a,5,teamEmploeeID=22219,Instruktor,21.0,4840.0,0.0,UCP,4840.0,200.0,1452.0,Kwiecień,13.0,78.0
+MDEM,a,6,emploeeTemplateID=18_positionID=30556,Recepcjonista,22.0,5300.0,,TIME_JOB,4950.0,300.0,1485.0,Czerwiec,8.0,81.0
+MDEM,a,6,emploeeTemplateID=7_positionID=30560,Instruktor,21.0,5300.0,,TIME_JOB,4785.0,250.0,1675.0,Czerwiec,12.0,73.0
+MDEM,a,6,teamEmploeeID=20937,Instruktor,40.0,5050.0,0.0,UCP,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,a,6,teamEmploeeID=20938,Recepcjonista,38.0,5100.0,0.0,UCP,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,a,6,teamEmploeeID=20939,Instruktor,45.0,5050.0,0.0,UCP,5280.0,600.0,2112.0,Luty,2.0,98.0
+MDEM,a,6,teamEmploeeID=21660,Instruktor,30.0,4900.0,0.0,UCP,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,a,6,teamEmploeeID=21661,Instruktor,25.0,5000.0,0.0,UCP,5170.0,250.0,2068.0,Marzec,5.0,89.0
+MDEM,a,6,teamEmploeeID=21662,Instruktor,24.0,4900.0,0.0,UCP,5060.0,300.0,1518.0,Marzec,9.0,87.0
+MDEM,a,6,teamEmploeeID=21663,Recepcjonista,40.0,5200.0,0.0,UCP,5500.0,700.0,2750.0,Marzec,1.0,99.0
+MDEM,a,6,teamEmploeeID=21664,Recepcjonista,25.0,4900.0,0.0,UCP,5005.0,200.0,1502.0,Marzec,7.0,85.0
+MDEM,a,6,teamEmploeeID=21665,Recepcjonista,23.0,4850.0,0.0,UCP,4950.0,500.0,2970.0,Marzec,6.0,82.0
+MDEM,a,6,teamEmploeeID=22219,Instruktor,21.0,4840.0,0.0,UCP,4840.0,200.0,1452.0,Kwiecień,13.0,78.0
+MDEM,a,6,teamEmploeeID=22648,Recepcjonista,27.0,4900.0,0.0,UCP,5005.0,350.0,2002.0,Maj,10.0,80.0
+MDEM,a,6,teamEmploeeID=22649,Instruktor,21.0,4806.0,0.0,UCP,4950.0,400.0,1485.0,Maj,9.0,77.0
+MDEM,a,6,teamEmploeeID=22650,Trener personalny,27.0,5100.0,0.0,UCP,5390.0,600.0,2695.0,Maj,1.0,99.0
+MDEM,a,7,teamEmploeeID=20937,Instruktor,40.0,5050.0,0.0,UCP,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,a,7,teamEmploeeID=20938,Recepcjonista,38.0,5100.0,0.0,UCP,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,a,7,teamEmploeeID=20939,Instruktor,45.0,5050.0,0.0,UCP,5280.0,600.0,2112.0,Luty,2.0,98.0
+MDEM,a,7,teamEmploeeID=21660,Instruktor,30.0,4900.0,0.0,UCP,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,a,7,teamEmploeeID=21661,Instruktor,25.0,5000.0,0.0,UCP,5170.0,250.0,2068.0,Marzec,5.0,89.0
+MDEM,a,7,teamEmploeeID=21662,Instruktor,24.0,4900.0,0.0,UCP,5060.0,300.0,1518.0,Marzec,9.0,87.0
+MDEM,a,7,teamEmploeeID=21663,Recepcjonista,40.0,5200.0,0.0,UCP,5500.0,700.0,2750.0,Marzec,1.0,99.0
+MDEM,a,7,teamEmploeeID=21664,Recepcjonista,25.0,4900.0,0.0,UCP,5005.0,200.0,1502.0,Marzec,7.0,85.0
+MDEM,a,7,teamEmploeeID=21665,Recepcjonista,23.0,4850.0,0.0,UCP,4950.0,500.0,2970.0,Marzec,6.0,82.0
+MDEM,a,7,teamEmploeeID=22219,Instruktor,21.0,4840.0,0.0,UCP,4840.0,200.0,1452.0,Kwiecień,13.0,78.0
+MDEM,a,7,teamEmploeeID=22648,Recepcjonista,27.0,4900.0,0.0,UCP,5005.0,350.0,2002.0,Maj,10.0,80.0
+MDEM,a,7,teamEmploeeID=22649,Instruktor,21.0,4806.0,0.0,UCP,4950.0,400.0,1485.0,Maj,9.0,77.0
+MDEM,a,7,teamEmploeeID=22650,Trener personalny,27.0,5100.0,0.0,UCP,5390.0,600.0,2695.0,Maj,1.0,99.0
+MDEM,a,7,teamEmploeeID=24197,Recepcjonista,22.0,4900.0,0.0,UCP,4950.0,300.0,1485.0,Czerwiec,8.0,81.0
+MDEM,a,7,teamEmploeeID=24198,Instruktor,21.0,4806.0,0.0,UCP,4785.0,250.0,1675.0,Czerwiec,12.0,73.0
+MDEM,Apex Fitness,2,emploeeTemplateID=18_positionID=28038,Recepcjonista,22.0,4965.0,,TIME_JOB,4950.0,300.0,1485.0,Luty,8.0,81.0
+MDEM,Apex Fitness,2,emploeeTemplateID=19_positionID=28042,Trener personalny,21.0,4806.0,,TIME_JOB,4785.0,400.0,1436.0,Luty,8.0,82.0
+MDEM,Apex Fitness,2,emploeeTemplateID=5_positionID=28039,Recepcjonista,25.0,5010.0,,TIME_JOB,5005.0,200.0,1502.0,Luty,7.0,85.0
+MDEM,Apex Fitness,2,emploeeTemplateID=7_positionID=28041,Instruktor,21.0,4806.0,,TIME_JOB,4785.0,250.0,1675.0,Luty,12.0,73.0
+MDEM,Apex Fitness,3,emploeeTemplateID=37_positionID=28043,Trener personalny,30.0,5070.0,,TIME_JOB,5060.0,300.0,2024.0,Marzec,6.0,89.0
+MDEM,Apex Fitness,3,emploeeTemplateID=9_positionID=28042,Instruktor,40.0,4850.0,,TIME_JOB,5280.0,400.0,2640.0,Marzec,3.0,100.0
+MDEM,Apex Fitness,3,teamEmploeeID=20946,Recepcjonista,22.0,4965.0,0.0,TIME_JOB,4950.0,300.0,1485.0,Luty,8.0,81.0
+MDEM,Apex Fitness,3,teamEmploeeID=20948,Recepcjonista,25.0,5010.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Luty,7.0,85.0
+MDEM,Apex Fitness,4,teamEmploeeID=20946,Recepcjonista,22.0,4965.0,0.0,TIME_JOB,4950.0,300.0,1485.0,Luty,8.0,81.0
+MDEM,Apex Fitness,4,teamEmploeeID=20948,Recepcjonista,25.0,5010.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Luty,7.0,85.0
+MDEM,Apex Fitness,4,teamEmploeeID=21671,Instruktor,40.0,4850.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Marzec,3.0,100.0
+MDEM,Apex Fitness,4,teamEmploeeID=21672,Trener personalny,30.0,5070.0,0.0,TIME_JOB,5060.0,300.0,2024.0,Marzec,6.0,89.0
+MDEM,Apex Fitness,5,teamEmploeeID=20946,Recepcjonista,22.0,4965.0,0.0,TIME_JOB,4950.0,300.0,1485.0,Luty,8.0,81.0
+MDEM,Apex Fitness,5,teamEmploeeID=20948,Recepcjonista,25.0,5010.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Luty,7.0,85.0
+MDEM,Apex Fitness,5,teamEmploeeID=21671,Instruktor,40.0,4850.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Marzec,3.0,100.0
+MDEM,Apex Fitness,5,teamEmploeeID=21672,Trener personalny,30.0,5070.0,0.0,TIME_JOB,5060.0,300.0,2024.0,Marzec,6.0,89.0
+MDEM,Apex Fitness,6,emploeeTemplateID=25_positionID=30572,Instruktor,21.0,5000.0,,TIME_JOB,4950.0,400.0,1485.0,Czerwiec,9.0,77.0
+MDEM,Apex Fitness,6,emploeeTemplateID=2_positionID=28041,Instruktor,24.0,5075.0,,TIME_JOB,5060.0,300.0,1518.0,Czerwiec,9.0,87.0
+MDEM,Apex Fitness,6,teamEmploeeID=20946,Recepcjonista,22.0,4965.0,0.0,TIME_JOB,4950.0,300.0,1485.0,Luty,8.0,81.0
+MDEM,Apex Fitness,6,teamEmploeeID=20948,Recepcjonista,25.0,5010.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Luty,7.0,85.0
+MDEM,Apex Fitness,6,teamEmploeeID=21671,Instruktor,40.0,4850.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Marzec,3.0,100.0
+MDEM,Apex Fitness,6,teamEmploeeID=21672,Trener personalny,30.0,5070.0,0.0,TIME_JOB,5060.0,300.0,2024.0,Marzec,6.0,89.0
+MDEM,Apex Fitness,7,teamEmploeeID=20946,Recepcjonista,22.0,4965.0,0.0,TIME_JOB,4950.0,300.0,1485.0,Luty,8.0,81.0
+MDEM,Apex Fitness,7,teamEmploeeID=20948,Recepcjonista,25.0,5010.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Luty,7.0,85.0
+MDEM,Apex Fitness,7,teamEmploeeID=21671,Instruktor,40.0,4850.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Marzec,3.0,100.0
+MDEM,Apex Fitness,7,teamEmploeeID=21672,Trener personalny,30.0,5070.0,0.0,TIME_JOB,5060.0,300.0,2024.0,Marzec,6.0,89.0
+MDEM,Apex Fitness,7,teamEmploeeID=24203,Instruktor,24.0,5075.0,0.0,TIME_JOB,5060.0,300.0,1518.0,Czerwiec,9.0,87.0
+MDEM,Apex Fitness,7,teamEmploeeID=24204,Instruktor,21.0,5000.0,0.0,TIME_JOB,4950.0,400.0,1485.0,Czerwiec,9.0,77.0
+MDEM,B,2,emploeeTemplateID=10_positionID=28030,Recepcjonista,38.0,5400.0,,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,B,2,emploeeTemplateID=2_positionID=28036,Instruktor,24.0,5100.0,,TIME_JOB,5060.0,300.0,1518.0,Luty,9.0,87.0
+MDEM,B,2,emploeeTemplateID=35_positionID=28031,Recepcjonista,40.0,5500.0,,TIME_JOB,5500.0,700.0,2750.0,Luty,1.0,99.0
+MDEM,B,2,emploeeTemplateID=40_positionID=28035,Instruktor,45.0,5300.0,,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+MDEM,B,2,emploeeTemplateID=9_positionID=28034,Instruktor,40.0,5300.0,,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,B,3,emploeeTemplateID=20_positionID=28033,Recepcjonista,23.0,5700.0,,TIME_JOB,4950.0,500.0,2970.0,Marzec,6.0,82.0
+MDEM,B,3,emploeeTemplateID=34_positionID=28037,Instruktor,30.0,5700.0,,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,B,3,emploeeTemplateID=3_positionID=28985,Instruktor,21.0,5900.0,,TIME_JOB,4840.0,200.0,1452.0,Marzec,13.0,78.0
+MDEM,B,3,emploeeTemplateID=5_positionID=28032,Recepcjonista,25.0,5600.0,,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+MDEM,B,3,emploeeTemplateID=8_positionID=28984,Instruktor,25.0,5700.0,,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+MDEM,B,3,teamEmploeeID=20940,Instruktor,40.0,5300.0,500.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,B,3,teamEmploeeID=20941,Instruktor,45.0,5300.0,500.0,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+MDEM,B,3,teamEmploeeID=20942,Recepcjonista,38.0,5400.0,500.0,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,B,3,teamEmploeeID=20943,Instruktor,24.0,5100.0,500.0,TIME_JOB,5060.0,300.0,1518.0,Luty,9.0,87.0
+MDEM,B,3,teamEmploeeID=20944,Recepcjonista,40.0,5500.0,500.0,TIME_JOB,5500.0,700.0,2750.0,Luty,1.0,99.0
+MDEM,B,4,emploeeTemplateID=18_positionID=28979,Recepcjonista,22.0,5000.0,,TIME_JOB,4950.0,300.0,1485.0,Kwiecień,8.0,81.0
+MDEM,B,4,emploeeTemplateID=25_positionID=28986,Instruktor,21.0,5000.0,,TIME_JOB,4950.0,400.0,1485.0,Kwiecień,9.0,77.0
+MDEM,B,4,teamEmploeeID=20940,Instruktor,40.0,5300.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,B,4,teamEmploeeID=20941,Instruktor,45.0,5300.0,0.0,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+MDEM,B,4,teamEmploeeID=20942,Recepcjonista,38.0,5400.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,B,4,teamEmploeeID=20943,Instruktor,24.0,5100.0,0.0,TIME_JOB,5060.0,300.0,1518.0,Luty,9.0,87.0
+MDEM,B,4,teamEmploeeID=20944,Recepcjonista,40.0,5500.0,0.0,TIME_JOB,5500.0,700.0,2750.0,Luty,1.0,99.0
+MDEM,B,4,teamEmploeeID=21666,Instruktor,30.0,5700.0,0.0,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,B,4,teamEmploeeID=21667,Instruktor,25.0,5700.0,0.0,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+MDEM,B,4,teamEmploeeID=21668,Recepcjonista,25.0,5600.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+MDEM,B,4,teamEmploeeID=21669,Recepcjonista,23.0,5700.0,0.0,TIME_JOB,4950.0,500.0,2970.0,Marzec,6.0,82.0
+MDEM,B,4,teamEmploeeID=21670,Instruktor,21.0,5900.0,0.0,TIME_JOB,4840.0,200.0,1452.0,Marzec,13.0,78.0
+MDEM,B,5,emploeeTemplateID=29_positionID=28988,Trener personalny,27.0,5400.0,,TIME_JOB,5390.0,600.0,2695.0,Maj,1.0,99.0
+MDEM,B,5,emploeeTemplateID=31_positionID=28980,Recepcjonista,27.0,5100.0,,TIME_JOB,5005.0,350.0,2002.0,Maj,10.0,80.0
+MDEM,B,5,emploeeTemplateID=7_positionID=28987,Instruktor,21.0,5000.0,,TIME_JOB,4785.0,250.0,1675.0,Maj,12.0,73.0
+MDEM,B,5,teamEmploeeID=20940,Instruktor,40.0,5300.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,B,5,teamEmploeeID=20941,Instruktor,45.0,5300.0,0.0,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+MDEM,B,5,teamEmploeeID=20942,Recepcjonista,38.0,5400.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,B,5,teamEmploeeID=20943,Instruktor,24.0,5100.0,0.0,TIME_JOB,5060.0,300.0,1518.0,Luty,9.0,87.0
+MDEM,B,5,teamEmploeeID=20944,Recepcjonista,40.0,5500.0,0.0,TIME_JOB,5500.0,700.0,2750.0,Luty,1.0,99.0
+MDEM,B,5,teamEmploeeID=21666,Instruktor,30.0,5700.0,0.0,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,B,5,teamEmploeeID=21667,Instruktor,25.0,5700.0,0.0,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+MDEM,B,5,teamEmploeeID=21668,Recepcjonista,25.0,5600.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+MDEM,B,5,teamEmploeeID=21669,Recepcjonista,23.0,5700.0,0.0,TIME_JOB,4950.0,500.0,2970.0,Marzec,6.0,82.0
+MDEM,B,5,teamEmploeeID=21670,Instruktor,21.0,5900.0,0.0,TIME_JOB,4840.0,200.0,1452.0,Marzec,13.0,78.0
+MDEM,B,5,teamEmploeeID=22220,Recepcjonista,22.0,5000.0,0.0,TIME_JOB,4950.0,300.0,1485.0,Kwiecień,8.0,81.0
+MDEM,B,5,teamEmploeeID=22221,Instruktor,21.0,5000.0,0.0,TIME_JOB,4950.0,400.0,1485.0,Kwiecień,9.0,77.0
+MDEM,B,6,emploeeTemplateID=17_positionID=28981,Recepcjonista,19.0,5100.0,,TIME_JOB,4840.0,300.0,1452.0,Czerwiec,9.0,78.0
+MDEM,B,6,emploeeTemplateID=33_positionID=30568,Trener personalny,28.0,5100.0,,TIME_JOB,5005.0,500.0,1502.0,Czerwiec,6.0,86.0
+MDEM,B,6,emploeeTemplateID=37_positionID=30567,Trener personalny,30.0,5100.0,,TIME_JOB,5060.0,300.0,2024.0,Czerwiec,6.0,89.0
+MDEM,B,6,emploeeTemplateID=4_positionID=30566,Instruktor,21.0,4900.0,,TIME_JOB,4785.0,200.0,1436.0,Czerwiec,15.0,70.0
+MDEM,B,6,teamEmploeeID=20940,Instruktor,40.0,5300.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,B,6,teamEmploeeID=20941,Instruktor,45.0,5300.0,0.0,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+MDEM,B,6,teamEmploeeID=20942,Recepcjonista,38.0,5400.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,B,6,teamEmploeeID=20943,Instruktor,24.0,5100.0,0.0,TIME_JOB,5060.0,300.0,1518.0,Luty,9.0,87.0
+MDEM,B,6,teamEmploeeID=20944,Recepcjonista,40.0,5500.0,0.0,TIME_JOB,5500.0,700.0,2750.0,Luty,1.0,99.0
+MDEM,B,6,teamEmploeeID=21666,Instruktor,30.0,5700.0,0.0,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,B,6,teamEmploeeID=21667,Instruktor,25.0,5700.0,0.0,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+MDEM,B,6,teamEmploeeID=21668,Recepcjonista,25.0,5600.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+MDEM,B,6,teamEmploeeID=21669,Recepcjonista,23.0,5700.0,0.0,TIME_JOB,4950.0,500.0,2970.0,Marzec,6.0,82.0
+MDEM,B,6,teamEmploeeID=21670,Instruktor,21.0,5900.0,0.0,TIME_JOB,4840.0,200.0,1452.0,Marzec,13.0,78.0
+MDEM,B,6,teamEmploeeID=22220,Recepcjonista,22.0,5000.0,0.0,TIME_JOB,4950.0,300.0,1485.0,Kwiecień,8.0,81.0
+MDEM,B,6,teamEmploeeID=22221,Instruktor,21.0,5000.0,0.0,TIME_JOB,4950.0,400.0,1485.0,Kwiecień,9.0,77.0
+MDEM,B,6,teamEmploeeID=22651,Instruktor,21.0,5000.0,0.0,TIME_JOB,4785.0,250.0,1675.0,Maj,12.0,73.0
+MDEM,B,6,teamEmploeeID=22652,Trener personalny,27.0,5400.0,0.0,TIME_JOB,5390.0,600.0,2695.0,Maj,1.0,99.0
+MDEM,B,6,teamEmploeeID=22653,Recepcjonista,27.0,5100.0,0.0,TIME_JOB,5005.0,350.0,2002.0,Maj,10.0,80.0
+MDEM,B,7,teamEmploeeID=20940,Instruktor,40.0,5300.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,B,7,teamEmploeeID=20941,Instruktor,45.0,5300.0,0.0,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+MDEM,B,7,teamEmploeeID=20942,Recepcjonista,38.0,5400.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,B,7,teamEmploeeID=20943,Instruktor,24.0,5100.0,0.0,TIME_JOB,5060.0,300.0,1518.0,Luty,9.0,87.0
+MDEM,B,7,teamEmploeeID=20944,Recepcjonista,40.0,5500.0,0.0,TIME_JOB,5500.0,700.0,2750.0,Luty,1.0,99.0
+MDEM,B,7,teamEmploeeID=21666,Instruktor,30.0,5700.0,0.0,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,B,7,teamEmploeeID=21667,Instruktor,25.0,5700.0,0.0,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+MDEM,B,7,teamEmploeeID=21668,Recepcjonista,25.0,5600.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+MDEM,B,7,teamEmploeeID=21669,Recepcjonista,23.0,5700.0,0.0,TIME_JOB,4950.0,500.0,2970.0,Marzec,6.0,82.0
+MDEM,B,7,teamEmploeeID=21670,Instruktor,21.0,5900.0,0.0,TIME_JOB,4840.0,200.0,1452.0,Marzec,13.0,78.0
+MDEM,B,7,teamEmploeeID=22220,Recepcjonista,22.0,5000.0,0.0,TIME_JOB,4950.0,300.0,1485.0,Kwiecień,8.0,81.0
+MDEM,B,7,teamEmploeeID=22221,Instruktor,21.0,5000.0,0.0,TIME_JOB,4950.0,400.0,1485.0,Kwiecień,9.0,77.0
+MDEM,B,7,teamEmploeeID=22651,Instruktor,21.0,5000.0,0.0,TIME_JOB,4785.0,250.0,1675.0,Maj,12.0,73.0
+MDEM,B,7,teamEmploeeID=22652,Trener personalny,27.0,5400.0,0.0,TIME_JOB,5390.0,600.0,2695.0,Maj,1.0,99.0
+MDEM,B,7,teamEmploeeID=22653,Recepcjonista,27.0,5100.0,0.0,TIME_JOB,5005.0,350.0,2002.0,Maj,10.0,80.0
+MDEM,B,7,teamEmploeeID=24199,Recepcjonista,19.0,5100.0,0.0,TIME_JOB,4840.0,300.0,1452.0,Czerwiec,9.0,78.0
+MDEM,B,7,teamEmploeeID=24200,Instruktor,21.0,4900.0,0.0,TIME_JOB,4785.0,200.0,1436.0,Czerwiec,15.0,70.0
+MDEM,B,7,teamEmploeeID=24201,Trener personalny,30.0,5100.0,0.0,TIME_JOB,5060.0,300.0,2024.0,Czerwiec,6.0,89.0
+MDEM,B,7,teamEmploeeID=24202,Trener personalny,28.0,5100.0,0.0,TIME_JOB,5005.0,500.0,1502.0,Czerwiec,6.0,86.0
+MDEM,SEXY Boiler,2,emploeeTemplateID=10_positionID=28012,Recepcjonista,38.0,5400.0,,UCP,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,SEXY Boiler,2,emploeeTemplateID=9_positionID=28018,Instruktor,40.0,5300.0,,UCP,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,SEXY Boiler,3,emploeeTemplateID=34_positionID=28019,Instruktor,30.0,5700.0,,UCP,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,SEXY Boiler,3,emploeeTemplateID=35_positionID=28013,Recepcjonista,40.0,6000.0,,UCP,5500.0,700.0,2750.0,Marzec,1.0,99.0
+MDEM,SEXY Boiler,3,emploeeTemplateID=40_positionID=28020,Instruktor,45.0,5801.0,,UCP,5280.0,600.0,2112.0,Marzec,2.0,98.0
+MDEM,SEXY Boiler,3,teamEmploeeID=20935,Recepcjonista,38.0,4806.0,500.0,UCP,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,SEXY Boiler,3,teamEmploeeID=20936,Instruktor,40.0,5300.0,500.0,UCP,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,SEXY Boiler,4,emploeeTemplateID=29_positionID=28017,Trener personalny,27.0,5400.0,,UCP,5390.0,600.0,2695.0,Kwiecień,1.0,99.0
+MDEM,SEXY Boiler,4,emploeeTemplateID=5_positionID=28014,Recepcjonista,25.0,5010.0,,UCP,5005.0,200.0,1502.0,Kwiecień,7.0,85.0
+MDEM,SEXY Boiler,4,teamEmploeeID=20935,Recepcjonista,38.0,4806.0,0.0,UCP,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,SEXY Boiler,4,teamEmploeeID=20936,Instruktor,40.0,4806.0,0.0,UCP,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,SEXY Boiler,4,teamEmploeeID=21657,Recepcjonista,40.0,4806.0,0.0,UCP,5500.0,700.0,2750.0,Marzec,1.0,99.0
+MDEM,SEXY Boiler,4,teamEmploeeID=21658,Instruktor,30.0,5200.0,0.0,UCP,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,SEXY Boiler,4,teamEmploeeID=21659,Instruktor,45.0,5300.0,0.0,UCP,5280.0,600.0,2112.0,Marzec,2.0,98.0
+MDEM,SEXY Boiler,5,emploeeTemplateID=25_positionID=28971,Instruktor,21.0,5200.0,,UCP,4950.0,400.0,1485.0,Maj,9.0,77.0
+MDEM,SEXY Boiler,5,emploeeTemplateID=2_positionID=28970,Instruktor,24.0,5300.0,,UCP,5060.0,300.0,1518.0,Maj,9.0,87.0
+MDEM,SEXY Boiler,5,emploeeTemplateID=31_positionID=28015,Recepcjonista,27.0,5200.0,,UCP,5005.0,350.0,2002.0,Maj,10.0,80.0
+MDEM,SEXY Boiler,5,emploeeTemplateID=8_positionID=28021,Instruktor,25.0,5400.0,,UCP,5170.0,250.0,2068.0,Maj,5.0,89.0
+MDEM,SEXY Boiler,5,teamEmploeeID=20935,Recepcjonista,38.0,4806.0,200.0,UCP,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,SEXY Boiler,5,teamEmploeeID=20936,Instruktor,40.0,4806.0,200.0,UCP,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,SEXY Boiler,5,teamEmploeeID=21657,Recepcjonista,40.0,5500.0,200.0,UCP,5500.0,700.0,2750.0,Marzec,1.0,99.0
+MDEM,SEXY Boiler,5,teamEmploeeID=21658,Instruktor,30.0,4806.0,200.0,UCP,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,SEXY Boiler,5,teamEmploeeID=21659,Instruktor,45.0,4806.0,200.0,UCP,5280.0,600.0,2112.0,Marzec,2.0,98.0
+MDEM,SEXY Boiler,5,teamEmploeeID=22217,Trener personalny,27.0,5400.0,200.0,UCP,5390.0,600.0,2695.0,Kwiecień,1.0,99.0
+MDEM,SEXY Boiler,5,teamEmploeeID=22218,Recepcjonista,25.0,4806.0,200.0,UCP,5005.0,200.0,1502.0,Kwiecień,7.0,85.0
+MDEM,SEXY Boiler,6,teamEmploeeID=20935,Recepcjonista,38.0,4806.0,0.0,UCP,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,SEXY Boiler,6,teamEmploeeID=20936,Instruktor,40.0,4806.0,0.0,UCP,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,SEXY Boiler,6,teamEmploeeID=21657,Recepcjonista,40.0,4806.0,0.0,UCP,5500.0,700.0,2750.0,Marzec,1.0,99.0
+MDEM,SEXY Boiler,6,teamEmploeeID=21658,Instruktor,30.0,4806.0,0.0,UCP,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,SEXY Boiler,6,teamEmploeeID=21659,Instruktor,45.0,4806.0,0.0,UCP,5280.0,600.0,2112.0,Marzec,2.0,98.0
+MDEM,SEXY Boiler,6,teamEmploeeID=22217,Trener personalny,27.0,4806.0,0.0,UCP,5390.0,600.0,2695.0,Kwiecień,1.0,99.0
+MDEM,SEXY Boiler,6,teamEmploeeID=22218,Recepcjonista,25.0,4806.0,0.0,UCP,5005.0,200.0,1502.0,Kwiecień,7.0,85.0
+MDEM,SEXY Boiler,6,teamEmploeeID=22644,Recepcjonista,27.0,4806.0,0.0,UCP,5005.0,350.0,2002.0,Maj,10.0,80.0
+MDEM,SEXY Boiler,6,teamEmploeeID=22645,Instruktor,25.0,4806.0,0.0,UCP,5170.0,250.0,2068.0,Maj,5.0,89.0
+MDEM,SEXY Boiler,6,teamEmploeeID=22646,Instruktor,24.0,4806.0,0.0,UCP,5060.0,300.0,1518.0,Maj,9.0,87.0
+MDEM,SEXY Boiler,6,teamEmploeeID=22647,Instruktor,21.0,4806.0,0.0,UCP,4950.0,400.0,1485.0,Maj,9.0,77.0
+MDEM,SEXY Boiler,7,teamEmploeeID=20935,Recepcjonista,38.0,4806.0,0.0,UCP,5390.0,400.0,2695.0,Luty,1.0,100.0
+MDEM,SEXY Boiler,7,teamEmploeeID=20936,Instruktor,40.0,4806.0,0.0,UCP,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,SEXY Boiler,7,teamEmploeeID=21657,Recepcjonista,40.0,4806.0,0.0,UCP,5500.0,700.0,2750.0,Marzec,1.0,99.0
+MDEM,SEXY Boiler,7,teamEmploeeID=21658,Instruktor,30.0,4806.0,0.0,UCP,5170.0,500.0,2585.0,Marzec,4.0,95.0
+MDEM,SEXY Boiler,7,teamEmploeeID=21659,Instruktor,45.0,4806.0,0.0,UCP,5280.0,600.0,2112.0,Marzec,2.0,98.0
+MDEM,SEXY Boiler,7,teamEmploeeID=22217,Trener personalny,27.0,4806.0,0.0,UCP,5390.0,600.0,2695.0,Kwiecień,1.0,99.0
+MDEM,SEXY Boiler,7,teamEmploeeID=22218,Recepcjonista,25.0,4806.0,0.0,UCP,5005.0,200.0,1502.0,Kwiecień,7.0,85.0
+MDEM,SEXY Boiler,7,teamEmploeeID=22644,Recepcjonista,27.0,4806.0,0.0,UCP,5005.0,350.0,2002.0,Maj,10.0,80.0
+MDEM,SEXY Boiler,7,teamEmploeeID=22645,Instruktor,25.0,4806.0,0.0,UCP,5170.0,250.0,2068.0,Maj,5.0,89.0
+MDEM,SEXY Boiler,7,teamEmploeeID=22646,Instruktor,24.0,4806.0,0.0,UCP,5060.0,300.0,1518.0,Maj,9.0,87.0
+MDEM,SEXY Boiler,7,teamEmploeeID=22647,Instruktor,21.0,4806.0,0.0,UCP,4950.0,400.0,1485.0,Maj,9.0,77.0
+MDEM,vela studio,2,emploeeTemplateID=25_positionID=28045,Instruktor,21.0,4807.0,,TIME_JOB,4950.0,400.0,1485.0,Luty,9.0,77.0
+MDEM,vela studio,2,emploeeTemplateID=5_positionID=28044,Recepcjonista,25.0,4900.0,,TIME_JOB,5005.0,200.0,1502.0,Luty,7.0,85.0
+MDEM,vela studio,2,emploeeTemplateID=9_positionID=28046,Instruktor,40.0,4900.0,,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,vela studio,3,emploeeTemplateID=10_positionID=28989,Recepcjonista,38.0,4807.0,,TIME_JOB,5390.0,400.0,2695.0,Marzec,1.0,100.0
+MDEM,vela studio,3,teamEmploeeID=20949,Recepcjonista,25.0,4900.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Luty,7.0,85.0
+MDEM,vela studio,3,teamEmploeeID=20950,Instruktor,40.0,4900.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,vela studio,3,teamEmploeeID=20951,Instruktor,21.0,4807.0,0.0,TIME_JOB,4950.0,400.0,1485.0,Luty,9.0,77.0
+MDEM,vela studio,4,emploeeTemplateID=29_positionID=28992,Trener personalny,27.0,4807.0,,TIME_JOB,5390.0,600.0,2695.0,Kwiecień,1.0,99.0
+MDEM,vela studio,4,teamEmploeeID=20949,Recepcjonista,25.0,4900.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Luty,7.0,85.0
+MDEM,vela studio,4,teamEmploeeID=20950,Instruktor,40.0,4900.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,vela studio,4,teamEmploeeID=20951,Instruktor,21.0,4807.0,0.0,TIME_JOB,4950.0,400.0,1485.0,Luty,9.0,77.0
+MDEM,vela studio,4,teamEmploeeID=21673,Recepcjonista,38.0,4807.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Marzec,1.0,100.0
+MDEM,vela studio,5,teamEmploeeID=20949,Recepcjonista,25.0,4900.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Luty,7.0,85.0
+MDEM,vela studio,5,teamEmploeeID=20950,Instruktor,40.0,4900.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,vela studio,5,teamEmploeeID=20951,Instruktor,21.0,4807.0,0.0,TIME_JOB,4950.0,400.0,1485.0,Luty,9.0,77.0
+MDEM,vela studio,5,teamEmploeeID=21673,Recepcjonista,38.0,4807.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Marzec,1.0,100.0
+MDEM,vela studio,5,teamEmploeeID=22222,Trener personalny,27.0,4807.0,0.0,TIME_JOB,5390.0,600.0,2695.0,Kwiecień,1.0,99.0
+MDEM,vela studio,6,teamEmploeeID=20949,Recepcjonista,25.0,4900.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Luty,7.0,85.0
+MDEM,vela studio,6,teamEmploeeID=20950,Instruktor,40.0,4900.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,vela studio,6,teamEmploeeID=20951,Instruktor,21.0,4807.0,0.0,TIME_JOB,4950.0,400.0,1485.0,Luty,9.0,77.0
+MDEM,vela studio,6,teamEmploeeID=21673,Recepcjonista,38.0,4807.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Marzec,1.0,100.0
+MDEM,vela studio,6,teamEmploeeID=22222,Trener personalny,27.0,4807.0,0.0,TIME_JOB,5390.0,600.0,2695.0,Kwiecień,1.0,99.0
+MDEM,vela studio,7,emploeeTemplateID=35_positionID=28990,Recepcjonista,40.0,4810.0,,TIME_JOB,5500.0,700.0,2750.0,Lipiec,1.0,99.0
+MDEM,vela studio,7,emploeeTemplateID=40_positionID=28993,Instruktor,45.0,4810.0,,TIME_JOB,5280.0,600.0,2112.0,Lipiec,2.0,98.0
+MDEM,vela studio,7,teamEmploeeID=20950,Instruktor,40.0,4900.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+MDEM,vela studio,7,teamEmploeeID=21673,Recepcjonista,38.0,4807.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Marzec,1.0,100.0
+MDEM,vela studio,7,teamEmploeeID=22222,Trener personalny,27.0,4807.0,0.0,TIME_JOB,5390.0,600.0,2695.0,Kwiecień,1.0,99.0
+ATH,ATH,2,emploeeTemplateID=10_positionID=28184,Recepcjonista,38.0,5400.0,,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+ATH,ATH,2,emploeeTemplateID=40_positionID=28188,Instruktor,45.0,5300.0,,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+ATH,ATH,2,emploeeTemplateID=9_positionID=28187,Instruktor,40.0,5300.0,,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+ATH,ATH,3,emploeeTemplateID=34_positionID=28189,Instruktor,30.0,5200.0,,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+ATH,ATH,3,emploeeTemplateID=35_positionID=28185,Recepcjonista,40.0,5501.0,,TIME_JOB,5500.0,700.0,2750.0,Marzec,1.0,99.0
+ATH,ATH,3,emploeeTemplateID=5_positionID=28186,Recepcjonista,25.0,5100.0,,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+ATH,ATH,3,emploeeTemplateID=8_positionID=28207,Instruktor,25.0,5200.0,,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+ATH,ATH,3,teamEmploeeID=20586,Instruktor,40.0,5300.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+ATH,ATH,3,teamEmploeeID=20587,Instruktor,45.0,5300.0,0.0,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+ATH,ATH,3,teamEmploeeID=20588,Recepcjonista,38.0,5400.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+ATH,ATH,4,emploeeTemplateID=20_positionID=29217,Recepcjonista,23.0,5200.0,,TIME_JOB,4950.0,500.0,2970.0,Kwiecień,6.0,82.0
+ATH,ATH,4,emploeeTemplateID=2_positionID=28208,Instruktor,24.0,5100.0,,TIME_JOB,5060.0,300.0,1518.0,Kwiecień,9.0,87.0
+ATH,ATH,4,emploeeTemplateID=3_positionID=28209,Instruktor,21.0,5100.0,,TIME_JOB,4840.0,200.0,1452.0,Kwiecień,13.0,78.0
+ATH,ATH,4,teamEmploeeID=20586,Instruktor,40.0,5300.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+ATH,ATH,4,teamEmploeeID=20587,Instruktor,45.0,5300.0,0.0,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+ATH,ATH,4,teamEmploeeID=20588,Recepcjonista,38.0,5400.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+ATH,ATH,4,teamEmploeeID=21029,Instruktor,30.0,5200.0,0.0,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+ATH,ATH,4,teamEmploeeID=21030,Instruktor,25.0,5200.0,0.0,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+ATH,ATH,4,teamEmploeeID=21031,Recepcjonista,40.0,5501.0,0.0,TIME_JOB,5500.0,700.0,2750.0,Marzec,1.0,99.0
+ATH,ATH,4,teamEmploeeID=21032,Recepcjonista,25.0,5100.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+ATH,ATH,5,emploeeTemplateID=18_positionID=29219,Recepcjonista,22.0,5509.0,,UCP,4950.0,300.0,1485.0,Maj,8.0,81.0
+ATH,ATH,5,emploeeTemplateID=25_positionID=29223,Instruktor,21.0,5500.0,,UCP,4950.0,400.0,1485.0,Maj,9.0,77.0
+ATH,ATH,5,emploeeTemplateID=29_positionID=29222,Trener personalny,27.0,5800.0,,UCP,5390.0,600.0,2695.0,Maj,1.0,99.0
+ATH,ATH,5,emploeeTemplateID=31_positionID=29218,Recepcjonista,27.0,5500.0,,UCP,5005.0,350.0,2002.0,Maj,10.0,80.0
+ATH,ATH,5,emploeeTemplateID=7_positionID=29224,Instruktor,21.0,5200.0,,UCP,4785.0,250.0,1675.0,Maj,12.0,73.0
+ATH,ATH,5,teamEmploeeID=20586,Instruktor,40.0,5300.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+ATH,ATH,5,teamEmploeeID=20587,Instruktor,45.0,5300.0,0.0,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+ATH,ATH,5,teamEmploeeID=20588,Recepcjonista,38.0,5400.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+ATH,ATH,5,teamEmploeeID=21029,Instruktor,30.0,5200.0,0.0,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+ATH,ATH,5,teamEmploeeID=21030,Instruktor,25.0,5200.0,0.0,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+ATH,ATH,5,teamEmploeeID=21031,Recepcjonista,40.0,5501.0,0.0,TIME_JOB,5500.0,700.0,2750.0,Marzec,1.0,99.0
+ATH,ATH,5,teamEmploeeID=21032,Recepcjonista,25.0,5100.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+ATH,ATH,5,teamEmploeeID=21107,Instruktor,24.0,5100.0,0.0,TIME_JOB,5060.0,300.0,1518.0,Kwiecień,9.0,87.0
+ATH,ATH,5,teamEmploeeID=21108,Instruktor,21.0,5100.0,0.0,TIME_JOB,4840.0,200.0,1452.0,Kwiecień,13.0,78.0
+ATH,ATH,5,teamEmploeeID=21109,Recepcjonista,23.0,5200.0,0.0,TIME_JOB,4950.0,500.0,2970.0,Kwiecień,6.0,82.0
+ATH,ATH,6,emploeeTemplateID=17_positionID=29220,Recepcjonista,19.0,5000.0,,UCP,4840.0,300.0,1452.0,Czerwiec,9.0,78.0
+ATH,ATH,6,emploeeTemplateID=37_positionID=29226,Trener personalny,30.0,5100.0,,UCP,5060.0,300.0,2024.0,Czerwiec,6.0,89.0
+ATH,ATH,6,emploeeTemplateID=4_positionID=29225,Instruktor,21.0,5000.0,,UCP,4785.0,200.0,1436.0,Czerwiec,15.0,70.0
+ATH,ATH,6,teamEmploeeID=20586,Instruktor,40.0,5300.0,0.0,UCP,5280.0,400.0,2640.0,Luty,3.0,100.0
+ATH,ATH,6,teamEmploeeID=20587,Instruktor,45.0,5300.0,0.0,UCP,5280.0,600.0,2112.0,Luty,2.0,98.0
+ATH,ATH,6,teamEmploeeID=20588,Recepcjonista,38.0,5400.0,0.0,UCP,5390.0,400.0,2695.0,Luty,1.0,100.0
+ATH,ATH,6,teamEmploeeID=21029,Instruktor,30.0,5200.0,0.0,UCP,5170.0,500.0,2585.0,Marzec,4.0,95.0
+ATH,ATH,6,teamEmploeeID=21030,Instruktor,25.0,5200.0,0.0,UCP,5170.0,250.0,2068.0,Marzec,5.0,89.0
+ATH,ATH,6,teamEmploeeID=21031,Recepcjonista,40.0,5501.0,0.0,UCP,5500.0,700.0,2750.0,Marzec,1.0,99.0
+ATH,ATH,6,teamEmploeeID=21032,Recepcjonista,25.0,5100.0,0.0,UCP,5005.0,200.0,1502.0,Marzec,7.0,85.0
+ATH,ATH,6,teamEmploeeID=21107,Instruktor,24.0,5100.0,0.0,UCP,5060.0,300.0,1518.0,Kwiecień,9.0,87.0
+ATH,ATH,6,teamEmploeeID=21108,Instruktor,21.0,5100.0,0.0,UCP,4840.0,200.0,1452.0,Kwiecień,13.0,78.0
+ATH,ATH,6,teamEmploeeID=21109,Recepcjonista,23.0,5200.0,0.0,UCP,4950.0,500.0,2970.0,Kwiecień,6.0,82.0
+ATH,ATH,6,teamEmploeeID=21594,Trener personalny,27.0,5800.0,0.0,UCP,5390.0,600.0,2695.0,Maj,1.0,99.0
+ATH,ATH,6,teamEmploeeID=21595,Instruktor,21.0,5500.0,0.0,TIME_JOB,4950.0,400.0,1485.0,Maj,9.0,77.0
+ATH,ATH,6,teamEmploeeID=21596,Instruktor,21.0,5200.0,0.0,TIME_JOB,4785.0,250.0,1675.0,Maj,12.0,73.0
+ATH,ATH,6,teamEmploeeID=21597,Recepcjonista,27.0,5500.0,0.0,TIME_JOB,5005.0,350.0,2002.0,Maj,10.0,80.0
+ATH,ATH,6,teamEmploeeID=21598,Recepcjonista,22.0,5509.0,0.0,TIME_JOB,4950.0,300.0,1485.0,Maj,8.0,81.0
+ATH,ATH,7,teamEmploeeID=20586,Instruktor,40.0,5300.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+ATH,ATH,7,teamEmploeeID=20587,Instruktor,45.0,5300.0,0.0,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+ATH,ATH,7,teamEmploeeID=20588,Recepcjonista,38.0,5400.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+ATH,ATH,7,teamEmploeeID=21029,Instruktor,30.0,5200.0,0.0,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+ATH,ATH,7,teamEmploeeID=21030,Instruktor,25.0,5200.0,0.0,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+ATH,ATH,7,teamEmploeeID=21031,Recepcjonista,40.0,5501.0,0.0,TIME_JOB,5500.0,700.0,2750.0,Marzec,1.0,99.0
+ATH,ATH,7,teamEmploeeID=21032,Recepcjonista,25.0,5100.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+ATH,ATH,7,teamEmploeeID=21107,Instruktor,24.0,5100.0,0.0,TIME_JOB,5060.0,300.0,1518.0,Kwiecień,9.0,87.0
+ATH,ATH,7,teamEmploeeID=21108,Instruktor,21.0,5100.0,0.0,TIME_JOB,4840.0,200.0,1452.0,Kwiecień,13.0,78.0
+ATH,ATH,7,teamEmploeeID=21109,Recepcjonista,23.0,5200.0,0.0,TIME_JOB,4950.0,500.0,2970.0,Kwiecień,6.0,82.0
+ATH,ATH,7,teamEmploeeID=21594,Trener personalny,27.0,5800.0,0.0,UCP,5390.0,600.0,2695.0,Maj,1.0,99.0
+ATH,ATH,7,teamEmploeeID=21595,Instruktor,21.0,5500.0,0.0,TIME_JOB,4950.0,400.0,1485.0,Maj,9.0,77.0
+ATH,ATH,7,teamEmploeeID=21596,Instruktor,21.0,5200.0,0.0,TIME_JOB,4785.0,250.0,1675.0,Maj,12.0,73.0
+ATH,ATH,7,teamEmploeeID=21597,Recepcjonista,27.0,5500.0,0.0,TIME_JOB,5005.0,350.0,2002.0,Maj,10.0,80.0
+ATH,ATH,7,teamEmploeeID=21598,Recepcjonista,22.0,5509.0,0.0,TIME_JOB,4950.0,300.0,1485.0,Maj,8.0,81.0
+ATH,ATH,7,teamEmploeeID=21803,Instruktor,21.0,5000.0,0.0,TIME_JOB,4785.0,200.0,1436.0,Czerwiec,15.0,70.0
+ATH,ATH,7,teamEmploeeID=21804,Trener personalny,30.0,5100.0,0.0,TIME_JOB,5060.0,300.0,2024.0,Czerwiec,6.0,89.0
+ATH,ATH,7,teamEmploeeID=21805,Recepcjonista,19.0,5000.0,0.0,TIME_JOB,4840.0,300.0,1452.0,Czerwiec,9.0,78.0
+ATH,ATH,8,teamEmploeeID=20586,Instruktor,40.0,5300.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+ATH,ATH,8,teamEmploeeID=20587,Instruktor,45.0,5300.0,0.0,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+ATH,ATH,8,teamEmploeeID=20588,Recepcjonista,38.0,5400.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+ATH,ATH,8,teamEmploeeID=21029,Instruktor,30.0,5200.0,0.0,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+ATH,ATH,8,teamEmploeeID=21030,Instruktor,25.0,5200.0,0.0,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+ATH,ATH,8,teamEmploeeID=21031,Recepcjonista,40.0,5501.0,0.0,TIME_JOB,5500.0,700.0,2750.0,Marzec,1.0,99.0
+ATH,ATH,8,teamEmploeeID=21032,Recepcjonista,25.0,5100.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+ATH,ATH,8,teamEmploeeID=21107,Instruktor,24.0,5100.0,0.0,TIME_JOB,5060.0,300.0,1518.0,Kwiecień,9.0,87.0
+ATH,ATH,8,teamEmploeeID=21108,Instruktor,21.0,5100.0,0.0,TIME_JOB,4840.0,200.0,1452.0,Kwiecień,13.0,78.0
+ATH,ATH,8,teamEmploeeID=21109,Recepcjonista,23.0,5200.0,0.0,TIME_JOB,4950.0,500.0,2970.0,Kwiecień,6.0,82.0
+ATH,ATH,8,teamEmploeeID=21594,Trener personalny,27.0,5800.0,0.0,UCP,5390.0,600.0,2695.0,Maj,1.0,99.0
+ATH,ATH,8,teamEmploeeID=21595,Instruktor,21.0,5500.0,0.0,TIME_JOB,4950.0,400.0,1485.0,Maj,9.0,77.0
+ATH,ATH,8,teamEmploeeID=21596,Instruktor,21.0,5200.0,0.0,TIME_JOB,4785.0,250.0,1675.0,Maj,12.0,73.0
+ATH,ATH,8,teamEmploeeID=21597,Recepcjonista,27.0,5500.0,0.0,TIME_JOB,5005.0,350.0,2002.0,Maj,10.0,80.0
+ATH,ATH,8,teamEmploeeID=21598,Recepcjonista,22.0,5509.0,0.0,TIME_JOB,4950.0,300.0,1485.0,Maj,8.0,81.0
+ATH,ATH,8,teamEmploeeID=21803,Instruktor,21.0,5000.0,0.0,TIME_JOB,4785.0,200.0,1436.0,Czerwiec,15.0,70.0
+ATH,ATH,8,teamEmploeeID=21804,Trener personalny,30.0,5100.0,0.0,TIME_JOB,5060.0,300.0,2024.0,Czerwiec,6.0,89.0
+ATH,ATH,8,teamEmploeeID=21805,Recepcjonista,19.0,5000.0,0.0,TIME_JOB,4840.0,300.0,1452.0,Czerwiec,9.0,78.0
+ATH,ATH,9,emploeeTemplateID=19_positionID=29222,Trener personalny,21.0,4806.0,,UCP,4785.0,400.0,1436.0,Wrzesień,8.0,82.0
+ATH,ATH,9,emploeeTemplateID=1_positionID=30371,Trener personalny,23.0,4806.0,,UCP,4785.0,200.0,1436.0,Wrzesień,10.0,81.0
+ATH,ATH,9,teamEmploeeID=20586,Instruktor,40.0,5300.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+ATH,ATH,9,teamEmploeeID=20587,Instruktor,45.0,5300.0,0.0,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+ATH,ATH,9,teamEmploeeID=20588,Recepcjonista,38.0,5400.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+ATH,ATH,9,teamEmploeeID=21029,Instruktor,30.0,5200.0,0.0,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+ATH,ATH,9,teamEmploeeID=21030,Instruktor,25.0,5200.0,0.0,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+ATH,ATH,9,teamEmploeeID=21031,Recepcjonista,40.0,5501.0,0.0,TIME_JOB,5500.0,700.0,2750.0,Marzec,1.0,99.0
+ATH,ATH,9,teamEmploeeID=21032,Recepcjonista,25.0,5100.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+ATH,ATH,9,teamEmploeeID=21107,Instruktor,24.0,5100.0,0.0,TIME_JOB,5060.0,300.0,1518.0,Kwiecień,9.0,87.0
+ATH,ATH,9,teamEmploeeID=21108,Instruktor,21.0,5100.0,0.0,TIME_JOB,4840.0,200.0,1452.0,Kwiecień,13.0,78.0
+ATH,ATH,9,teamEmploeeID=21109,Recepcjonista,23.0,5200.0,0.0,TIME_JOB,4950.0,500.0,2970.0,Kwiecień,6.0,82.0
+ATH,ATH,9,teamEmploeeID=21595,Instruktor,21.0,5500.0,0.0,TIME_JOB,4950.0,400.0,1485.0,Maj,9.0,77.0
+ATH,ATH,9,teamEmploeeID=21596,Instruktor,21.0,5200.0,0.0,TIME_JOB,4785.0,250.0,1675.0,Maj,12.0,73.0
+ATH,ATH,9,teamEmploeeID=21597,Recepcjonista,27.0,5500.0,0.0,TIME_JOB,5005.0,350.0,2002.0,Maj,10.0,80.0
+ATH,ATH,9,teamEmploeeID=21598,Recepcjonista,22.0,5509.0,0.0,TIME_JOB,4950.0,300.0,1485.0,Maj,8.0,81.0
+ATH,ATH,9,teamEmploeeID=21803,Instruktor,21.0,5000.0,0.0,TIME_JOB,4785.0,200.0,1436.0,Czerwiec,15.0,70.0
+ATH,ATH,9,teamEmploeeID=21804,Trener personalny,30.0,5100.0,0.0,TIME_JOB,5060.0,300.0,2024.0,Czerwiec,6.0,89.0
+ATH,ATH,9,teamEmploeeID=21805,Recepcjonista,19.0,5000.0,0.0,TIME_JOB,4840.0,300.0,1452.0,Czerwiec,9.0,78.0
+ATH,ATH,10,teamEmploeeID=20586,Instruktor,40.0,5300.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+ATH,ATH,10,teamEmploeeID=20587,Instruktor,45.0,5300.0,0.0,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+ATH,ATH,10,teamEmploeeID=20588,Recepcjonista,38.0,5400.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+ATH,ATH,10,teamEmploeeID=21029,Instruktor,30.0,5200.0,0.0,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+ATH,ATH,10,teamEmploeeID=21030,Instruktor,25.0,5200.0,0.0,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+ATH,ATH,10,teamEmploeeID=21031,Recepcjonista,40.0,5501.0,0.0,TIME_JOB,5500.0,700.0,2750.0,Marzec,1.0,99.0
+ATH,ATH,10,teamEmploeeID=21032,Recepcjonista,25.0,5100.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+ATH,ATH,10,teamEmploeeID=21107,Instruktor,24.0,5100.0,0.0,TIME_JOB,5060.0,300.0,1518.0,Kwiecień,9.0,87.0
+ATH,ATH,10,teamEmploeeID=21108,Instruktor,21.0,5100.0,0.0,TIME_JOB,4840.0,200.0,1452.0,Kwiecień,13.0,78.0
+ATH,ATH,10,teamEmploeeID=21109,Recepcjonista,23.0,5200.0,0.0,TIME_JOB,4950.0,500.0,2970.0,Kwiecień,6.0,82.0
+ATH,ATH,10,teamEmploeeID=21595,Instruktor,21.0,5500.0,0.0,TIME_JOB,4950.0,400.0,1485.0,Maj,9.0,77.0
+ATH,ATH,10,teamEmploeeID=21596,Instruktor,21.0,5200.0,0.0,TIME_JOB,4785.0,250.0,1675.0,Maj,12.0,73.0
+ATH,ATH,10,teamEmploeeID=21597,Recepcjonista,27.0,5500.0,0.0,TIME_JOB,5005.0,350.0,2002.0,Maj,10.0,80.0
+ATH,ATH,10,teamEmploeeID=21598,Recepcjonista,22.0,5509.0,0.0,TIME_JOB,4950.0,300.0,1485.0,Maj,8.0,81.0
+ATH,ATH,10,teamEmploeeID=21803,Instruktor,21.0,5000.0,0.0,TIME_JOB,4785.0,200.0,1436.0,Czerwiec,15.0,70.0
+ATH,ATH,10,teamEmploeeID=21804,Trener personalny,30.0,5100.0,0.0,TIME_JOB,5060.0,300.0,2024.0,Czerwiec,6.0,89.0
+ATH,ATH,10,teamEmploeeID=21805,Recepcjonista,19.0,5000.0,0.0,TIME_JOB,4840.0,300.0,1452.0,Czerwiec,9.0,78.0
+ATH,ATH,10,teamEmploeeID=22005,Trener personalny,21.0,4806.0,0.0,TIME_JOB,4785.0,400.0,1436.0,Wrzesień,8.0,82.0
+ATH,ATH,10,teamEmploeeID=22006,Trener personalny,23.0,4806.0,0.0,UCP,4785.0,200.0,1436.0,Wrzesień,10.0,81.0
+ATH,ATH,11,emploeeTemplateID=33_positionID=30812,Trener personalny,28.0,5005.0,,TIME_JOB,5005.0,500.0,1502.0,Listopad,6.0,86.0
+ATH,ATH,11,teamEmploeeID=20586,Instruktor,40.0,5300.0,0.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+ATH,ATH,11,teamEmploeeID=20587,Instruktor,45.0,5300.0,0.0,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+ATH,ATH,11,teamEmploeeID=20588,Recepcjonista,38.0,5400.0,0.0,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+ATH,ATH,11,teamEmploeeID=21029,Instruktor,30.0,5200.0,0.0,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+ATH,ATH,11,teamEmploeeID=21030,Instruktor,25.0,5200.0,0.0,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+ATH,ATH,11,teamEmploeeID=21031,Recepcjonista,40.0,5501.0,0.0,TIME_JOB,5500.0,700.0,2750.0,Marzec,1.0,99.0
+ATH,ATH,11,teamEmploeeID=21032,Recepcjonista,25.0,5100.0,0.0,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+ATH,ATH,11,teamEmploeeID=21107,Instruktor,24.0,5100.0,0.0,TIME_JOB,5060.0,300.0,1518.0,Kwiecień,9.0,87.0
+ATH,ATH,11,teamEmploeeID=21108,Instruktor,21.0,5100.0,0.0,TIME_JOB,4840.0,200.0,1452.0,Kwiecień,13.0,78.0
+ATH,ATH,11,teamEmploeeID=21109,Recepcjonista,23.0,5200.0,0.0,TIME_JOB,4950.0,500.0,2970.0,Kwiecień,6.0,82.0
+ATH,ATH,11,teamEmploeeID=21595,Instruktor,21.0,5500.0,0.0,TIME_JOB,4950.0,400.0,1485.0,Maj,9.0,77.0
+ATH,ATH,11,teamEmploeeID=21596,Instruktor,21.0,5200.0,0.0,TIME_JOB,4785.0,250.0,1675.0,Maj,12.0,73.0
+ATH,ATH,11,teamEmploeeID=21597,Recepcjonista,27.0,5500.0,0.0,TIME_JOB,5005.0,350.0,2002.0,Maj,10.0,80.0
+ATH,ATH,11,teamEmploeeID=21598,Recepcjonista,22.0,5509.0,0.0,TIME_JOB,4950.0,300.0,1485.0,Maj,8.0,81.0
+ATH,ATH,11,teamEmploeeID=21803,Instruktor,21.0,5000.0,0.0,TIME_JOB,4785.0,200.0,1436.0,Czerwiec,15.0,70.0
+ATH,ATH,11,teamEmploeeID=21804,Trener personalny,30.0,5100.0,0.0,TIME_JOB,5060.0,300.0,2024.0,Czerwiec,6.0,89.0
+ATH,ATH,11,teamEmploeeID=21805,Recepcjonista,19.0,5000.0,0.0,TIME_JOB,4840.0,300.0,1452.0,Czerwiec,9.0,78.0
+ATH,ATH,11,teamEmploeeID=22005,Trener personalny,21.0,4806.0,0.0,TIME_JOB,4785.0,400.0,1436.0,Wrzesień,8.0,82.0
+ATH,ATH,12,teamEmploeeID=20586,Instruktor,40.0,5300.0,1000.0,TIME_JOB,5280.0,400.0,2640.0,Luty,3.0,100.0
+ATH,ATH,12,teamEmploeeID=20587,Instruktor,45.0,5300.0,1000.0,TIME_JOB,5280.0,600.0,2112.0,Luty,2.0,98.0
+ATH,ATH,12,teamEmploeeID=20588,Recepcjonista,38.0,5400.0,1000.0,TIME_JOB,5390.0,400.0,2695.0,Luty,1.0,100.0
+ATH,ATH,12,teamEmploeeID=21029,Instruktor,30.0,5200.0,1000.0,TIME_JOB,5170.0,500.0,2585.0,Marzec,4.0,95.0
+ATH,ATH,12,teamEmploeeID=21030,Instruktor,25.0,5200.0,1000.0,TIME_JOB,5170.0,250.0,2068.0,Marzec,5.0,89.0
+ATH,ATH,12,teamEmploeeID=21031,Recepcjonista,40.0,5501.0,1000.0,TIME_JOB,5500.0,700.0,2750.0,Marzec,1.0,99.0
+ATH,ATH,12,teamEmploeeID=21032,Recepcjonista,25.0,5100.0,1000.0,TIME_JOB,5005.0,200.0,1502.0,Marzec,7.0,85.0
+ATH,ATH,12,teamEmploeeID=21107,Instruktor,24.0,5100.0,1000.0,TIME_JOB,5060.0,300.0,1518.0,Kwiecień,9.0,87.0
+ATH,ATH,12,teamEmploeeID=21108,Instruktor,21.0,5100.0,1000.0,TIME_JOB,4840.0,200.0,1452.0,Kwiecień,13.0,78.0
+ATH,ATH,12,teamEmploeeID=21109,Recepcjonista,23.0,5200.0,1000.0,TIME_JOB,4950.0,500.0,2970.0,Kwiecień,6.0,82.0
+ATH,ATH,12,teamEmploeeID=21595,Instruktor,21.0,5500.0,1000.0,TIME_JOB,4950.0,400.0,1485.0,Maj,9.0,77.0
+ATH,ATH,12,teamEmploeeID=21596,Instruktor,21.0,5200.0,1000.0,TIME_JOB,4785.0,250.0,1675.0,Maj,12.0,73.0
+ATH,ATH,12,teamEmploeeID=21597,Recepcjonista,27.0,5500.0,1000.0,TIME_JOB,5005.0,350.0,2002.0,Maj,10.0,80.0
+ATH,ATH,12,teamEmploeeID=21598,Recepcjonista,22.0,5509.0,1000.0,TIME_JOB,4950.0,300.0,1485.0,Maj,8.0,81.0
+ATH,ATH,12,teamEmploeeID=21803,Instruktor,21.0,5000.0,1000.0,TIME_JOB,4785.0,200.0,1436.0,Czerwiec,15.0,70.0
+ATH,ATH,12,teamEmploeeID=21804,Trener personalny,30.0,5100.0,1000.0,TIME_JOB,5060.0,300.0,2024.0,Czerwiec,6.0,89.0
+ATH,ATH,12,teamEmploeeID=21805,Recepcjonista,19.0,5000.0,1000.0,TIME_JOB,4840.0,300.0,1452.0,Czerwiec,9.0,78.0
+ATH,ATH,12,teamEmploeeID=22005,Trener personalny,21.0,4806.0,1000.0,TIME_JOB,4785.0,400.0,1436.0,Wrzesień,8.0,82.0
+ATH,ATH,12,teamEmploeeID=22009,Trener personalny,28.0,5005.0,1000.0,TIME_JOB,5005.0,500.0,1502.0,Listopad,6.0,86.0

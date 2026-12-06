@@ -1,0 +1,86 @@
+﻿gra,miesiac,medium,firma,wartosc
+MDEM,5,Prasa,a,40.0
+MDEM,5,Prasa,Apex Fitness,1.0
+MDEM,5,Prasa,B,51.0
+MDEM,5,Prasa,SEXY Boiler,20.0
+MDEM,5,Prasa,vela studio,3.0
+MDEM,5,Billboard/Ulotki,a,35.0
+MDEM,5,Billboard/Ulotki,Apex Fitness,8.0
+MDEM,5,Billboard/Ulotki,B,42.0
+MDEM,5,Billboard/Ulotki,SEXY Boiler,35.0
+MDEM,5,Billboard/Ulotki,vela studio,17.0
+MDEM,6,Prasa,a,40.0
+MDEM,6,Prasa,Apex Fitness,
+MDEM,6,Prasa,B,40.0
+MDEM,6,Prasa,SEXY Boiler,20.0
+MDEM,6,Prasa,vela studio,1.0
+MDEM,6,Radio,a,52.0
+MDEM,6,Radio,Apex Fitness,
+MDEM,6,Radio,B,61.0
+MDEM,6,Radio,SEXY Boiler,21.0
+MDEM,6,Radio,vela studio,2.0
+MDEM,6,Billboard/Ulotki,a,46.0
+MDEM,6,Billboard/Ulotki,Apex Fitness,50.0
+MDEM,6,Billboard/Ulotki,B,46.0
+MDEM,6,Billboard/Ulotki,SEXY Boiler,42.0
+MDEM,6,Billboard/Ulotki,vela studio,15.0
+ATH,5,Prasa,ATH,48.0
+ATH,5,Prasa,Firma 1,8.0
+ATH,5,Prasa,Firma 2,8.0
+ATH,5,Billboard/Ulotki,ATH,42.0
+ATH,5,Billboard/Ulotki,Firma 1,
+ATH,5,Billboard/Ulotki,Firma 2,
+ATH,6,Prasa,ATH,42.0
+ATH,6,Prasa,Firma 1,2.0
+ATH,6,Prasa,Firma 2,3.0
+ATH,6,Radio,ATH,63.0
+ATH,6,Radio,Firma 1,
+ATH,6,Radio,Firma 2,
+ATH,6,Billboard/Ulotki,ATH,42.0
+ATH,6,Billboard/Ulotki,Firma 1,
+ATH,6,Billboard/Ulotki,Firma 2,
+ATH,7,Prasa,ATH,42.0
+ATH,7,Prasa,Firma 1,3.0
+ATH,7,Prasa,Firma 2,4.0
+ATH,7,Telewizja,ATH,8.0
+ATH,7,Telewizja,Firma 1,
+ATH,7,Telewizja,Firma 2,
+ATH,7,Radio,ATH,41.0
+ATH,7,Radio,Firma 1,
+ATH,7,Radio,Firma 2,
+ATH,7,Billboard/Ulotki,ATH,42.0
+ATH,7,Billboard/Ulotki,Firma 1,
+ATH,7,Billboard/Ulotki,Firma 2,
+ATH,8,Prasa,ATH,20.0
+ATH,8,Prasa,Firma 1,2.0
+ATH,8,Prasa,Firma 2,2.0
+ATH,8,Radio,ATH,10.0
+ATH,8,Radio,Firma 1,
+ATH,8,Radio,Firma 2,
+ATH,8,Billboard/Ulotki,ATH,41.0
+ATH,8,Billboard/Ulotki,Firma 1,
+ATH,8,Billboard/Ulotki,Firma 2,
+ATH,8,Telewizja,ATH,1.0
+ATH,8,Telewizja,Firma 1,
+ATH,8,Telewizja,Firma 2,
+ATH,9,Prasa,ATH,
+ATH,9,Prasa,Firma 1,5.0
+ATH,9,Prasa,Firma 2,9.0
+ATH,10,Billboard/Ulotki,ATH,60.0
+ATH,10,Billboard/Ulotki,Firma 1,
+ATH,10,Billboard/Ulotki,Firma 2,
+ATH,10,Prasa,ATH,
+ATH,10,Prasa,Firma 1,5.0
+ATH,10,Prasa,Firma 2,4.0
+ATH,11,Billboard/Ulotki,ATH,20.0
+ATH,11,Billboard/Ulotki,Firma 1,
+ATH,11,Billboard/Ulotki,Firma 2,
+ATH,11,Prasa,ATH,
+ATH,11,Prasa,Firma 1,5.0
+ATH,11,Prasa,Firma 2,6.0
+ATH,12,Telewizja,ATH,2.0
+ATH,12,Telewizja,Firma 1,
+ATH,12,Telewizja,Firma 2,
+ATH,12,Prasa,ATH,
+ATH,12,Prasa,Firma 1,6.0
+ATH,12,Prasa,Firma 2,6.0

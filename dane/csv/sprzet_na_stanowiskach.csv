@@ -1,0 +1,166 @@
+﻿gra,runda,zespol,positionID,typ_stanowiska,stanowisko,sprzet,jakosc,cena_sprzedazy,utrzymanie
+MDEM,4,a,28022,,Stanowisko nr 1,Biurko,3.0,130.0,0.0
+MDEM,4,a,28022,,Stanowisko nr 1,Fotel,3.0,100.0,0.0
+MDEM,4,a,28022,,Stanowisko nr 1,Telefon,3.0,200.0,0.0
+MDEM,4,a,28022,,Stanowisko nr 1,Zestaw komputerowy,3.0,1800.0,0.0
+MDEM,4,a,28022,,Stanowisko nr 1,Drukarka,3.0,170.0,0.0
+MDEM,4,a,28023,,Stanowisko nr 2,Zestaw komputerowy,3.0,1800.0,0.0
+MDEM,4,a,28023,,Stanowisko nr 2,Telefon,3.0,200.0,0.0
+MDEM,4,a,28023,,Stanowisko nr 2,Fotel,3.0,100.0,0.0
+MDEM,4,a,28023,,Stanowisko nr 2,Drukarka,3.0,170.0,0.0
+MDEM,4,a,28023,,Stanowisko nr 2,Biurko,3.0,130.0,0.0
+MDEM,4,a,28024,,Stanowisko nr 3,Zestaw komputerowy,3.0,1800.0,0.0
+MDEM,4,a,28024,,Stanowisko nr 3,Telefon,3.0,200.0,0.0
+MDEM,4,a,28024,,Stanowisko nr 3,Fotel,3.0,100.0,0.0
+MDEM,4,a,28024,,Stanowisko nr 3,Drukarka,3.0,170.0,0.0
+MDEM,4,a,28024,,Stanowisko nr 3,Biurko,3.0,130.0,0.0
+MDEM,4,a,28025,,Stanowisko nr 1,Zestaw ciężarków dla grupy,3.0,2000.0,0.0
+MDEM,4,a,28025,,Stanowisko nr 1,Zestaw do nagłośnienia,3.0,600.0,0.0
+MDEM,4,a,28025,,Stanowisko nr 1,Zestaw mat dla grupy,3.0,70.0,0.0
+MDEM,4,a,28025,,Stanowisko nr 1,Zestaw piłek gimmnastycznych dla grupy,3.0,800.0,0.0
+MDEM,4,a,28026,,Stanowisko nr 2,Zestaw do nagłośnienia,3.0,600.0,0.0
+MDEM,4,a,28026,,Stanowisko nr 2,Zestaw mat dla grupy,3.0,70.0,0.0
+MDEM,4,a,28026,,Stanowisko nr 2,Zestaw stepów dla grupy,3.0,1700.0,0.0
+MDEM,4,a,28027,,Stanowisko nr 3,Box do skoków - zestaw,3.0,170.0,0.0
+MDEM,4,a,28027,,Stanowisko nr 3,Kettlebell - zestaw 8-12 kg,3.0,120.0,0.0
+MDEM,4,a,28027,,Stanowisko nr 3,Kettlebell - zestaw 16-24 kg,3.0,350.0,0.0
+MDEM,4,a,28027,,Stanowisko nr 3,Skakanki,3.0,150.0,0.0
+MDEM,4,a,28027,,Stanowisko nr 3,Zestaw lin treningowych,3.0,100.0,0.0
+MDEM,4,a,28027,,Stanowisko nr 3,Zestaw drabinek i płotków,3.0,170.0,0.0
+MDEM,4,a,28027,,Stanowisko nr 3,Zestaw worków treningowych,3.0,500.0,0.0
+MDEM,4,a,28027,,Stanowisko nr 3,Zestaw do nagłośnienia,3.0,600.0,0.0
+MDEM,4,a,28028,,Stanowisko nr 4,Zestaw do nagłośnienia,3.0,600.0,0.0
+MDEM,4,a,28028,,Stanowisko nr 4,Zestaw mat dla grupy,3.0,70.0,0.0
+MDEM,4,a,28028,,Stanowisko nr 4,Zestaw kostek do jogi dla grupy,3.0,200.0,0.0
+MDEM,4,a,28028,,Stanowisko nr 4,Zestaw pasków do jogi dla grupy,3.0,300.0,0.0
+MDEM,4,a,28028,,Stanowisko nr 4,Zestaw kocy do jogi dla grupy,3.0,400.0,0.0
+MDEM,4,a,28029,,Stanowisko nr 5,Atlas,3.0,1700.0,0.0
+MDEM,4,a,28029,,Stanowisko nr 5,Kettlebell - zestaw 8-12 kg,3.0,120.0,0.0
+MDEM,4,a,28029,,Stanowisko nr 5,Kettlebell - zestaw 16-24 kg,3.0,350.0,0.0
+MDEM,4,a,28029,,Stanowisko nr 5,Pomost do podnoszenia ciężarów,3.0,2700.0,0.0
+MDEM,4,a,28029,,Stanowisko nr 5,Zestaw gum Power Band,3.0,110.0,0.0
+MDEM,4,a,28029,,Stanowisko nr 5,Zestaw sztang,3.0,400.0,0.0
+MDEM,4,a,28029,,Stanowisko nr 5,Zestaw ławek do ćwiczeń,3.0,300.0,0.0
+MDEM,4,a,28975,,Stanowisko nr 4,Zestaw komputerowy,3.0,1800.0,0.0
+MDEM,4,a,28975,,Stanowisko nr 4,Telefon,3.0,200.0,0.0
+MDEM,4,a,28975,,Stanowisko nr 4,Fotel,3.0,100.0,0.0
+MDEM,4,a,28975,,Stanowisko nr 4,Drukarka,3.0,170.0,0.0
+MDEM,4,a,28975,,Stanowisko nr 4,Biurko,3.0,130.0,0.0
+MDEM,4,Apex Fitness,28038,,Stanowisko nr 1,Biurko,2.0,110.0,0.0
+MDEM,4,Apex Fitness,28038,,Stanowisko nr 1,Drukarka,2.0,150.0,0.0
+MDEM,4,Apex Fitness,28038,,Stanowisko nr 1,Zestaw komputerowy,2.0,1600.0,0.0
+MDEM,4,Apex Fitness,28038,,Stanowisko nr 1,Fotel,2.0,90.0,0.0
+MDEM,4,Apex Fitness,28038,,Stanowisko nr 1,Telefon,1.0,100.0,0.0
+MDEM,4,Apex Fitness,28039,,Stanowisko nr 2,Biurko,2.0,110.0,0.0
+MDEM,4,Apex Fitness,28039,,Stanowisko nr 2,Drukarka,2.0,150.0,0.0
+MDEM,4,Apex Fitness,28039,,Stanowisko nr 2,Zestaw komputerowy,2.0,1600.0,0.0
+MDEM,4,Apex Fitness,28039,,Stanowisko nr 2,Fotel,2.0,90.0,0.0
+MDEM,4,Apex Fitness,28039,,Stanowisko nr 2,Telefon,1.0,100.0,0.0
+MDEM,4,Apex Fitness,28041,,Stanowisko nr 1,Zestaw do nagłośnienia,2.0,500.0,0.0
+MDEM,4,Apex Fitness,28041,,Stanowisko nr 1,Zestaw mat dla grupy,2.0,60.0,0.0
+MDEM,4,Apex Fitness,28041,,Stanowisko nr 1,Zestaw ciężarków dla grupy,1.0,1000.0,20.0
+MDEM,4,Apex Fitness,28041,,Stanowisko nr 1,Zestaw piłek gimmnastycznych dla grupy,1.0,400.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Zestaw do nagłośnienia,2.0,500.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Zestaw mat dla grupy,2.0,60.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Zestaw ciężarków dla grupy,1.0,1000.0,20.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Zestaw piłek gimmnastycznych dla grupy,1.0,400.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Wałki i piłki do rolowania,2.0,30.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Zestaw stepów dla grupy,2.0,1500.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Atlas,2.0,1200.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Pomost do podnoszenia ciężarów,2.0,2000.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Zestaw gum Power Band,2.0,90.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Zestaw sztang,2.0,300.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Zestaw ławek do ćwiczeń,2.0,270.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Skakanki,2.0,100.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Zestaw drabinek i płotków,2.0,120.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Zestaw lin treningowych,2.0,80.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Zestaw worków treningowych,2.0,400.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Kettlebell - zestaw 16-24 kg,2.0,300.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Kettlebell - zestaw 8-12 kg,2.0,100.0,0.0
+MDEM,4,Apex Fitness,28042,,Stanowisko nr 2,Box do skoków - zestaw,2.0,120.0,0.0
+MDEM,4,Apex Fitness,28043,,Stanowisko nr 3,Zestaw do nagłośnienia,1.0,400.0,20.0
+MDEM,4,Apex Fitness,28043,,Stanowisko nr 3,Zestaw mat dla grupy,1.0,50.0,0.0
+MDEM,4,Apex Fitness,28043,,Stanowisko nr 3,Zestaw stepów dla grupy,1.0,1200.0,0.0
+MDEM,4,Apex Fitness,28043,,Stanowisko nr 3,Wałki i piłki do rolowania,2.0,30.0,0.0
+MDEM,4,Apex Fitness,28043,,Stanowisko nr 3,Zestaw piłek gimmnastycznych dla grupy,2.0,600.0,0.0
+MDEM,4,Apex Fitness,28043,,Stanowisko nr 3,Zestaw ciężarków dla grupy,2.0,1500.0,0.0
+MDEM,4,B,28030,,Stanowisko nr 1,Biurko,3.0,130.0,0.0
+MDEM,4,B,28030,,Stanowisko nr 1,Drukarka,3.0,170.0,0.0
+MDEM,4,B,28030,,Stanowisko nr 1,Fotel,3.0,100.0,0.0
+MDEM,4,B,28030,,Stanowisko nr 1,Telefon,3.0,200.0,0.0
+MDEM,4,B,28030,,Stanowisko nr 1,Zestaw komputerowy,3.0,1800.0,0.0
+MDEM,4,B,28031,,Stanowisko nr 2,Biurko,3.0,130.0,0.0
+MDEM,4,B,28031,,Stanowisko nr 2,Drukarka,3.0,170.0,0.0
+MDEM,4,B,28031,,Stanowisko nr 2,Fotel,3.0,100.0,0.0
+MDEM,4,B,28031,,Stanowisko nr 2,Telefon,3.0,200.0,0.0
+MDEM,4,B,28031,,Stanowisko nr 2,Zestaw komputerowy,3.0,1800.0,0.0
+MDEM,4,B,28032,,Stanowisko nr 3,Biurko,3.0,130.0,0.0
+MDEM,4,B,28032,,Stanowisko nr 3,Drukarka,3.0,170.0,0.0
+MDEM,4,B,28032,,Stanowisko nr 3,Fotel,3.0,100.0,0.0
+MDEM,4,B,28032,,Stanowisko nr 3,Telefon,3.0,200.0,0.0
+MDEM,4,B,28032,,Stanowisko nr 3,Zestaw komputerowy,3.0,1800.0,0.0
+MDEM,4,B,28033,,Stanowisko nr 4,Zestaw komputerowy,3.0,1800.0,0.0
+MDEM,4,B,28033,,Stanowisko nr 4,Telefon,3.0,200.0,0.0
+MDEM,4,B,28033,,Stanowisko nr 4,Fotel,3.0,100.0,0.0
+MDEM,4,B,28033,,Stanowisko nr 4,Drukarka,3.0,170.0,0.0
+MDEM,4,B,28033,,Stanowisko nr 4,Biurko,3.0,130.0,0.0
+MDEM,4,B,28034,,Stanowisko nr 1,Zestaw do nagłośnienia,3.0,600.0,0.0
+MDEM,4,B,28034,,Stanowisko nr 1,Zestaw mat dla grupy,3.0,70.0,0.0
+MDEM,4,B,28034,,Stanowisko nr 1,Zestaw stepów dla grupy,3.0,1700.0,0.0
+MDEM,4,B,28035,,Stanowisko nr 2,Zestaw ciężarków dla grupy,3.0,2000.0,0.0
+MDEM,4,B,28035,,Stanowisko nr 2,Zestaw do nagłośnienia,3.0,600.0,0.0
+MDEM,4,B,28035,,Stanowisko nr 2,Zestaw mat dla grupy,3.0,70.0,0.0
+MDEM,4,B,28035,,Stanowisko nr 2,Zestaw piłek gimmnastycznych dla grupy,3.0,800.0,0.0
+MDEM,4,B,28036,,Stanowisko nr 3,Zestaw do nagłośnienia,3.0,600.0,0.0
+MDEM,4,B,28036,,Stanowisko nr 3,Atlas,3.0,1700.0,0.0
+MDEM,4,B,28036,,Stanowisko nr 3,Kettlebell - zestaw 8-12 kg,3.0,120.0,0.0
+MDEM,4,B,28036,,Stanowisko nr 3,Kettlebell - zestaw 16-24 kg,3.0,350.0,0.0
+MDEM,4,B,28036,,Stanowisko nr 3,Pomost do podnoszenia ciężarów,3.0,2700.0,0.0
+MDEM,4,B,28036,,Stanowisko nr 3,Zestaw gum Power Band,3.0,110.0,0.0
+MDEM,4,B,28036,,Stanowisko nr 3,Zestaw sztang,3.0,400.0,0.0
+MDEM,4,B,28036,,Stanowisko nr 3,Zestaw ławek do ćwiczeń,3.0,300.0,0.0
+MDEM,4,B,28037,,Stanowisko nr 4,Box do skoków - zestaw,3.0,170.0,0.0
+MDEM,4,B,28037,,Stanowisko nr 4,Kettlebell - zestaw 16-24 kg,3.0,350.0,0.0
+MDEM,4,B,28037,,Stanowisko nr 4,Kettlebell - zestaw 8-12 kg,3.0,120.0,0.0
+MDEM,4,B,28037,,Stanowisko nr 4,Skakanki,3.0,150.0,0.0
+MDEM,4,B,28037,,Stanowisko nr 4,Zestaw drabinek i płotków,3.0,170.0,0.0
+MDEM,4,B,28037,,Stanowisko nr 4,Zestaw lin treningowych,3.0,100.0,0.0
+MDEM,4,B,28037,,Stanowisko nr 4,Zestaw worków treningowych,3.0,500.0,0.0
+MDEM,4,B,28984,,Stanowisko nr 5,Zestaw do nagłośnienia,3.0,600.0,0.0
+MDEM,4,B,28984,,Stanowisko nr 5,Zestaw kocy do jogi dla grupy,3.0,400.0,0.0
+MDEM,4,B,28984,,Stanowisko nr 5,Zestaw kostek do jogi dla grupy,3.0,200.0,0.0
+MDEM,4,B,28984,,Stanowisko nr 5,Zestaw mat dla grupy,3.0,70.0,0.0
+MDEM,4,B,28984,,Stanowisko nr 5,Zestaw pasków do jogi dla grupy,3.0,300.0,0.0
+MDEM,4,B,28984,,Stanowisko nr 5,Zestaw piłek gimmnastycznych dla grupy,3.0,800.0,0.0
+MDEM,4,B,28985,,Stanowisko nr 6,Zestaw do nagłośnienia,3.0,600.0,0.0
+MDEM,4,B,28985,,Stanowisko nr 6,Zestaw kocy do jogi dla grupy,3.0,400.0,0.0
+MDEM,4,B,28985,,Stanowisko nr 6,Zestaw kostek do jogi dla grupy,3.0,200.0,0.0
+MDEM,4,B,28985,,Stanowisko nr 6,Zestaw mat dla grupy,3.0,70.0,0.0
+MDEM,4,B,28985,,Stanowisko nr 6,Zestaw pasków do jogi dla grupy,3.0,300.0,0.0
+MDEM,4,B,28985,,Stanowisko nr 6,Zestaw piłek gimmnastycznych dla grupy,3.0,800.0,0.0
+MDEM,4,vela studio,28044,,Stanowisko nr 1,Zestaw komputerowy,2.0,1600.0,0.0
+MDEM,4,vela studio,28044,,Stanowisko nr 1,Telefon,2.0,150.0,0.0
+MDEM,4,vela studio,28044,,Stanowisko nr 1,Drukarka,2.0,150.0,0.0
+MDEM,4,vela studio,28044,,Stanowisko nr 1,Biurko,2.0,110.0,0.0
+MDEM,4,vela studio,28044,,Stanowisko nr 1,Fotel,2.0,90.0,0.0
+MDEM,4,vela studio,28045,,Stanowisko nr 1,Zestaw mat dla grupy,3.0,70.0,0.0
+MDEM,4,vela studio,28045,,Stanowisko nr 1,Zestaw stepów dla grupy,3.0,1700.0,0.0
+MDEM,4,vela studio,28045,,Stanowisko nr 1,Zestaw do nagłośnienia,3.0,600.0,0.0
+MDEM,4,vela studio,28046,,Stanowisko nr 2,Zestaw do nagłośnienia,3.0,600.0,0.0
+MDEM,4,vela studio,28989,,Stanowisko nr 2,Biurko,2.0,110.0,0.0
+MDEM,4,vela studio,28989,,Stanowisko nr 2,Drukarka,2.0,150.0,0.0
+MDEM,4,vela studio,28989,,Stanowisko nr 2,Fotel,2.0,90.0,0.0
+MDEM,4,vela studio,28989,,Stanowisko nr 2,Telefon,2.0,150.0,0.0
+MDEM,4,vela studio,28989,,Stanowisko nr 2,Zestaw komputerowy,2.0,1600.0,0.0
+MDEM,4,vela studio,28992,,Stanowisko nr 3,Atlas,2.0,1200.0,0.0
+MDEM,4,vela studio,28992,,Stanowisko nr 3,Pomost do podnoszenia ciężarów,2.0,2000.0,0.0
+MDEM,4,vela studio,28992,,Stanowisko nr 3,Zestaw gum Power Band,2.0,90.0,0.0
+MDEM,4,vela studio,28992,,Stanowisko nr 3,Zestaw ławek do ćwiczeń,2.0,270.0,0.0
+MDEM,4,vela studio,28992,,Stanowisko nr 3,Zestaw sztang,2.0,300.0,0.0
+MDEM,4,vela studio,28993,,Stanowisko nr 4,Box do skoków - zestaw,2.0,120.0,0.0
+MDEM,4,vela studio,28993,,Stanowisko nr 4,Skakanki,3.0,150.0,0.0
+MDEM,4,vela studio,28993,,Stanowisko nr 4,Zestaw drabinek i płotków,3.0,170.0,0.0
+MDEM,4,vela studio,28993,,Stanowisko nr 4,Zestaw lin treningowych,3.0,100.0,0.0
+MDEM,4,vela studio,28993,,Stanowisko nr 4,Zestaw worków treningowych,2.0,400.0,0.0
+MDEM,4,vela studio,28994,,Stanowisko nr 5,Kettlebell - zestaw 16-24 kg,3.0,350.0,0.0
+MDEM,4,vela studio,28994,,Stanowisko nr 5,Kettlebell - zestaw 8-12 kg,3.0,120.0,0.0

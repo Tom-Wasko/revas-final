@@ -1,0 +1,137 @@
+﻿gra,miesiac,zespol,zasob,jakosc,magazyn_pocz,zamowione,wykorzystane,zwroty,magazyn_kon,wartosc
+MDEM,2,a,Napój izotoniczny Opakowanie (24 szt.),3,0.0,90.0,85.833,0.0,4.167,122.92
+MDEM,2,a,Płyn do dezynfekcji Pojemnik (5 litrów),3,0.0,3.0,2.06,0.0,0.94,53.58
+MDEM,2,a,Ręcznik papierowy Opakowanie (1000 szt.),3,0.0,13.0,10.3,0.0,2.7,97.2
+MDEM,3,a,Napój izotoniczny Opakowanie (24 szt.),3,4.167,350.0,211.458,0.0,142.708,3930.19
+MDEM,3,a,Płyn do dezynfekcji Pojemnik (5 litrów),3,0.94,12.0,5.075,0.0,7.865,440.44
+MDEM,3,a,Ręcznik papierowy Opakowanie (1000 szt.),3,2.7,45.0,25.375,0.0,22.325,870.68
+MDEM,4,a,Napój izotoniczny Opakowanie (24 szt.),3,142.708,350.0,297.292,0.0,195.417,5547.88
+MDEM,4,a,Płyn do dezynfekcji Pojemnik (5 litrów),3,7.865,12.0,7.135,0.0,12.73,712.88
+MDEM,4,a,Ręcznik papierowy Opakowanie (1000 szt.),3,22.325,45.0,35.675,0.0,31.65,1171.05
+MDEM,5,a,Napój izotoniczny Opakowanie (24 szt.),3,195.417,400.0,319.083,0.0,276.333,8209.86
+MDEM,5,a,Płyn do dezynfekcji Pojemnik (5 litrów),3,12.73,10.0,7.718,0.0,15.012,860.67
+MDEM,5,a,Ręcznik papierowy Opakowanie (1000 szt.),3,31.65,39.0,38.59,0.0,32.06,1218.28
+MDEM,5,a,Woda Opakowanie (20 szt.),3,0.0,5.0,3.0,0.0,2.0,46.0
+MDEM,6,a,Napój izotoniczny Opakowanie (24 szt.),3,276.333,500.0,366.792,0.0,409.542,11327.92
+MDEM,6,a,Płyn do dezynfekcji Pojemnik (5 litrów),3,15.012,10.0,8.857,0.0,16.155,932.88
+MDEM,6,a,Ręcznik papierowy Opakowanie (1000 szt.),3,32.06,60.0,44.285,0.0,47.775,1767.68
+MDEM,6,a,Woda Opakowanie (20 szt.),3,2.0,5.0,2.7,0.0,4.3,98.9
+MDEM,2,Apex Fitness,Napój izotoniczny Opakowanie (24 szt.),1,0.0,29.0,27.917,0.0,1.083,24.28
+MDEM,2,Apex Fitness,Płyn do dezynfekcji Pojemnik (5 litrów),1,0.0,1.0,0.67,0.0,0.33,16.83
+MDEM,2,Apex Fitness,Ręcznik papierowy Opakowanie (1000 szt.),1,0.0,4.0,3.35,0.0,0.65,21.45
+MDEM,3,Apex Fitness,Napój izotoniczny Opakowanie (24 szt.),1,1.083,0.0,1.083,0.0,0.0,0.0
+MDEM,3,Apex Fitness,Napój izotoniczny Opakowanie (24 szt.),2,0.0,82.0,50.667,0.0,31.333,858.22
+MDEM,3,Apex Fitness,Płyn do dezynfekcji Pojemnik (5 litrów),1,0.33,0.0,0.33,0.0,0.0,0.0
+MDEM,3,Apex Fitness,Płyn do dezynfekcji Pojemnik (5 litrów),2,0.0,3.0,0.948,0.0,2.052,106.7
+MDEM,3,Apex Fitness,Ręcznik papierowy Opakowanie (1000 szt.),1,0.65,0.0,0.65,0.0,0.0,0.0
+MDEM,3,Apex Fitness,Ręcznik papierowy Opakowanie (1000 szt.),2,0.0,12.0,5.715,0.0,6.285,232.55
+MDEM,3,Apex Fitness,Woda Opakowanie (20 szt.),2,0.0,2.0,1.75,0.0,0.25,6.25
+MDEM,4,Apex Fitness,Napój izotoniczny Opakowanie (24 szt.),2,31.333,0.0,31.333,0.0,0.0,0.0
+MDEM,4,Apex Fitness,Płyn do dezynfekcji Pojemnik (5 litrów),2,2.052,0.0,0.766,0.0,1.286,66.87
+MDEM,4,Apex Fitness,Ręcznik papierowy Opakowanie (1000 szt.),2,6.285,0.0,3.83,0.0,2.455,90.84
+MDEM,4,Apex Fitness,Woda Opakowanie (20 szt.),2,0.25,0.0,0.25,0.0,0.0,0.0
+MDEM,5,Apex Fitness,Napój izotoniczny Opakowanie (24 szt.),2,0.0,165.0,20.042,0.0,144.958,3663.1
+MDEM,5,Apex Fitness,Płyn do dezynfekcji Pojemnik (5 litrów),2,1.286,0.0,0.492,0.0,0.794,41.29
+MDEM,5,Apex Fitness,Ręcznik papierowy Opakowanie (1000 szt.),2,2.455,0.0,2.455,0.0,0.0,0.0
+MDEM,5,Apex Fitness,Woda Opakowanie (20 szt.),2,0.0,2.0,0.55,0.0,1.45,60.9
+MDEM,6,Apex Fitness,Napój izotoniczny Opakowanie (24 szt.),2,144.958,0.0,32.958,0.0,112.0,2830.24
+MDEM,6,Apex Fitness,Płyn do dezynfekcji Pojemnik (5 litrów),2,0.794,0.0,0.794,0.0,0.0,0.0
+MDEM,6,Apex Fitness,Ręcznik papierowy Opakowanie (1000 szt.),2,0.0,18.0,4.0,0.0,14.0,504.0
+MDEM,6,Apex Fitness,Woda Opakowanie (20 szt.),2,1.45,0.0,0.45,0.0,1.0,42.0
+MDEM,2,B,Napój izotoniczny Opakowanie (24 szt.),3,0.0,110.0,109.583,0.0,0.417,12.29
+MDEM,2,B,Płyn do dezynfekcji Pojemnik (5 litrów),3,0.0,5.0,2.63,0.0,2.37,135.09
+MDEM,2,B,Ręcznik papierowy Opakowanie (1000 szt.),3,0.0,15.0,13.15,0.0,1.85,66.6
+MDEM,3,B,Napój izotoniczny Opakowanie (24 szt.),3,0.417,360.0,235.625,0.0,124.792,3436.76
+MDEM,3,B,Płyn do dezynfekcji Pojemnik (5 litrów),3,2.37,12.0,5.655,0.0,8.715,488.04
+MDEM,3,B,Ręcznik papierowy Opakowanie (1000 szt.),3,1.85,45.0,28.275,0.0,18.575,724.43
+MDEM,4,B,Napój izotoniczny Opakowanie (24 szt.),3,124.792,400.0,323.125,0.0,201.667,5725.32
+MDEM,4,B,Płyn do dezynfekcji Pojemnik (5 litrów),3,8.715,12.0,7.755,0.0,12.96,725.76
+MDEM,4,B,Ręcznik papierowy Opakowanie (1000 szt.),3,18.575,50.0,38.775,0.0,29.8,1102.6
+MDEM,5,B,Napój izotoniczny Opakowanie (24 szt.),3,201.667,500.0,382.792,0.0,318.875,9473.78
+MDEM,5,B,Płyn do dezynfekcji Pojemnik (5 litrów),3,12.96,15.0,9.187,0.0,18.773,1081.29
+MDEM,5,B,Ręcznik papierowy Opakowanie (1000 szt.),3,29.8,65.0,45.935,0.0,48.865,1856.87
+MDEM,6,B,Napój izotoniczny Opakowanie (24 szt.),3,318.875,500.0,408.833,0.0,410.042,11341.75
+MDEM,6,B,Płyn do dezynfekcji Pojemnik (5 litrów),3,18.773,13.0,9.937,0.0,21.836,1262.94
+MDEM,6,B,Ręcznik papierowy Opakowanie (1000 szt.),3,48.865,60.0,49.685,0.0,59.18,2189.66
+MDEM,6,B,Woda Opakowanie (20 szt.),3,0.0,10.0,6.25,0.0,3.75,86.25
+MDEM,2,SEXY Boiler,Napój izotoniczny Opakowanie (24 szt.),3,0.0,40.0,40.0,0.0,0.0,0.0
+MDEM,2,SEXY Boiler,Płyn do dezynfekcji Pojemnik (5 litrów),3,0.0,2.0,0.96,0.0,1.04,59.28
+MDEM,2,SEXY Boiler,Ręcznik papierowy Opakowanie (1000 szt.),3,0.0,6.0,4.8,0.0,1.2,43.2
+MDEM,3,SEXY Boiler,Napój izotoniczny Opakowanie (24 szt.),3,0.0,200.0,136.042,0.0,63.958,1761.41
+MDEM,3,SEXY Boiler,Płyn do dezynfekcji Pojemnik (5 litrów),3,1.04,6.0,3.265,0.0,3.775,211.4
+MDEM,3,SEXY Boiler,Ręcznik papierowy Opakowanie (1000 szt.),3,1.2,30.0,16.325,0.0,14.875,580.13
+MDEM,4,SEXY Boiler,Napój izotoniczny Opakowanie (24 szt.),3,63.958,250.0,191.25,0.0,122.708,3483.69
+MDEM,4,SEXY Boiler,Płyn do dezynfekcji Pojemnik (5 litrów),3,3.775,6.0,4.59,0.0,5.185,290.36
+MDEM,4,SEXY Boiler,Ręcznik papierowy Opakowanie (1000 szt.),3,14.875,25.0,22.95,0.0,16.925,626.23
+MDEM,5,SEXY Boiler,Napój izotoniczny Opakowanie (24 szt.),3,122.708,250.0,252.917,0.0,119.792,3559.01
+MDEM,5,SEXY Boiler,Płyn do dezynfekcji Pojemnik (5 litrów),3,5.185,6.0,6.138,0.0,5.047,292.73
+MDEM,5,SEXY Boiler,Ręcznik papierowy Opakowanie (1000 szt.),3,16.925,35.0,30.69,0.0,21.235,806.93
+MDEM,5,SEXY Boiler,Woda Opakowanie (20 szt.),3,0.0,5.0,3.4,0.0,1.6,36.8
+MDEM,6,SEXY Boiler,Napój izotoniczny Opakowanie (24 szt.),3,119.792,250.0,230.375,0.0,139.417,3856.27
+MDEM,6,SEXY Boiler,Płyn do dezynfekcji Pojemnik (5 litrów),3,5.047,6.0,5.575,0.0,5.472,317.38
+MDEM,6,SEXY Boiler,Ręcznik papierowy Opakowanie (1000 szt.),3,21.235,30.0,27.875,0.0,23.36,864.32
+MDEM,6,SEXY Boiler,Woda Opakowanie (20 szt.),3,1.6,2.0,2.3,0.0,1.3,29.9
+MDEM,2,vela studio,Napój izotoniczny Opakowanie (24 szt.),2,0.0,4.0,4.0,0.0,0.0,0.0
+MDEM,2,vela studio,Płyn do dezynfekcji Pojemnik (5 litrów),2,0.0,3.0,0.1,2.0,0.9,46.8
+MDEM,2,vela studio,Ręcznik papierowy Opakowanie (1000 szt.),2,0.0,3.0,0.5,2.0,0.5,17.0
+MDEM,3,vela studio,Napój izotoniczny Opakowanie (24 szt.),2,0.0,40.0,40.0,0.0,0.0,0.0
+MDEM,3,vela studio,Płyn do dezynfekcji Pojemnik (5 litrów),2,0.9,0.0,0.9,0.0,0.0,0.0
+MDEM,3,vela studio,Płyn do dezynfekcji Pojemnik (5 litrów),3,0.0,20.0,0.06,0.0,19.94,1156.52
+MDEM,3,vela studio,Ręcznik papierowy Opakowanie (1000 szt.),2,0.5,15.0,4.8,0.0,10.7,417.3
+MDEM,4,vela studio,Napój izotoniczny Opakowanie (24 szt.),3,0.0,100.0,49.333,0.0,50.667,1530.64
+MDEM,4,vela studio,Płyn do dezynfekcji Pojemnik (5 litrów),3,19.94,0.0,1.24,0.0,18.7,1084.6
+MDEM,4,vela studio,Ręcznik papierowy Opakowanie (1000 szt.),2,10.7,0.0,6.2,0.0,4.5,175.5
+MDEM,4,vela studio,Woda Opakowanie (20 szt.),3,0.0,100.0,2.8,0.0,97.2,2235.6
+MDEM,5,vela studio,Napój izotoniczny Opakowanie (24 szt.),3,50.667,120.0,36.292,0.0,134.375,9074.27
+MDEM,5,vela studio,Płyn do dezynfekcji Pojemnik (5 litrów),3,18.7,0.0,0.913,0.0,17.787,1031.65
+MDEM,5,vela studio,Ręcznik papierowy Opakowanie (1000 szt.),2,4.5,0.0,4.5,0.0,0.0,0.0
+MDEM,5,vela studio,Woda Opakowanie (20 szt.),3,97.2,120.0,2.1,0.0,215.1,4947.3
+MDEM,6,vela studio,Napój izotoniczny Opakowanie (24 szt.),3,134.375,0.0,56.958,0.0,77.417,5227.91
+MDEM,6,vela studio,Płyn do dezynfekcji Pojemnik (5 litrów),3,17.787,0.0,1.404,0.0,16.383,950.22
+MDEM,6,vela studio,Ręcznik papierowy Opakowanie (1000 szt.),3,0.0,30.0,7.02,0.0,22.98,896.22
+MDEM,6,vela studio,Woda Opakowanie (20 szt.),3,215.1,0.0,1.85,0.0,213.25,4904.75
+ATH,2,ATH,Napój izotoniczny Opakowanie (24 szt.),3,0.0,100.0,87.5,0.0,12.5,368.75
+ATH,2,ATH,Płyn do dezynfekcji Pojemnik (5 litrów),3,0.0,5.0,2.1,0.0,2.9,165.3
+ATH,2,ATH,Ręcznik papierowy Opakowanie (1000 szt.),3,0.0,13.0,10.5,0.0,2.5,90.0
+ATH,3,ATH,Napój izotoniczny Opakowanie (24 szt.),3,12.5,300.0,241.458,0.0,71.042,1956.49
+ATH,3,ATH,Płyn do dezynfekcji Pojemnik (5 litrów),3,2.9,8.0,5.795,0.0,5.105,285.88
+ATH,3,ATH,Ręcznik papierowy Opakowanie (1000 szt.),3,2.5,35.0,28.975,0.0,8.525,332.48
+ATH,4,ATH,Napój izotoniczny Opakowanie (24 szt.),3,71.042,350.0,212.917,0.0,208.125,5908.67
+ATH,4,ATH,Płyn do dezynfekcji Pojemnik (5 litrów),3,5.105,0.0,5.105,0.0,0.0,0.0
+ATH,4,ATH,Ręcznik papierowy Opakowanie (1000 szt.),3,8.525,50.0,25.55,0.0,32.975,1220.08
+ATH,5,ATH,Napój izotoniczny Opakowanie (24 szt.),3,208.125,555.0,423.75,0.0,339.375,10082.83
+ATH,5,ATH,Płyn do dezynfekcji Pojemnik (5 litrów),3,0.0,15.0,10.223,0.0,4.777,277.07
+ATH,5,ATH,Ręcznik papierowy Opakowanie (1000 szt.),3,32.975,76.0,51.115,0.0,57.86,2198.68
+ATH,5,ATH,Woda Opakowanie (20 szt.),3,0.0,10.0,2.65,0.0,7.35,169.05
+ATH,6,ATH,Napój izotoniczny Opakowanie (24 szt.),3,339.375,600.0,386.042,0.0,553.333,15305.2
+ATH,6,ATH,Płyn do dezynfekcji Pojemnik (5 litrów),3,4.777,15.0,9.367,0.0,10.41,603.78
+ATH,6,ATH,Ręcznik papierowy Opakowanie (1000 szt.),3,57.86,75.0,46.835,0.0,86.025,3193.95
+ATH,6,ATH,Woda Opakowanie (20 szt.),3,7.35,10.0,5.1,0.0,12.25,301.75
+ATH,7,ATH,Napój izotoniczny Opakowanie (24 szt.),3,553.333,500.0,251.875,0.0,801.458,22123.34
+ATH,7,ATH,Płyn do dezynfekcji Pojemnik (5 litrów),3,10.41,15.0,6.127,0.0,19.283,1088.41
+ATH,7,ATH,Ręcznik papierowy Opakowanie (1000 szt.),3,86.025,70.0,30.635,0.0,125.39,4786.53
+ATH,7,ATH,Woda Opakowanie (20 szt.),3,12.25,13.0,4.1,0.0,21.15,499.76
+ATH,8,ATH,Napój izotoniczny Opakowanie (24 szt.),3,801.458,0.0,367.625,0.0,433.833,11975.47
+ATH,8,ATH,Płyn do dezynfekcji Pojemnik (5 litrów),3,19.283,0.0,8.93,0.0,10.353,584.36
+ATH,8,ATH,Ręcznik papierowy Opakowanie (1000 szt.),3,125.39,0.0,44.65,0.0,80.74,3082.1
+ATH,8,ATH,Woda Opakowanie (20 szt.),3,21.15,0.0,5.35,0.0,15.8,373.34
+ATH,9,ATH,Napój izotoniczny Opakowanie (24 szt.),3,433.833,0.0,125.167,0.0,308.667,8520.39
+ATH,9,ATH,Płyn do dezynfekcji Pojemnik (5 litrów),3,10.353,0.0,3.057,0.0,7.296,411.81
+ATH,9,ATH,Ręcznik papierowy Opakowanie (1000 szt.),3,80.74,0.0,15.285,0.0,65.455,2498.62
+ATH,9,ATH,Woda Opakowanie (20 szt.),1,0.0,10.0,2.65,0.0,7.35,154.35
+ATH,9,ATH,Woda Opakowanie (20 szt.),3,15.8,0.0,0.0,0.0,15.8,373.34
+ATH,10,ATH,Napój izotoniczny Opakowanie (24 szt.),3,308.667,300.0,229.375,0.0,379.292,23788.76
+ATH,10,ATH,Płyn do dezynfekcji Pojemnik (5 litrów),3,7.296,10.0,5.553,0.0,11.743,688.38
+ATH,10,ATH,Ręcznik papierowy Opakowanie (1000 szt.),3,65.455,15.0,27.765,0.0,52.69,2038.74
+ATH,10,ATH,Woda Opakowanie (20 szt.),1,7.35,0.0,2.4,0.0,4.95,103.95
+ATH,10,ATH,Woda Opakowanie (20 szt.),3,15.8,0.0,0.0,0.0,15.8,373.34
+ATH,11,ATH,Napój izotoniczny Opakowanie (24 szt.),3,379.292,25.0,287.792,0.0,116.5,6486.78
+ATH,11,ATH,Płyn do dezynfekcji Pojemnik (5 litrów),3,11.743,1.0,6.969,0.0,5.774,340.85
+ATH,11,ATH,Ręcznik papierowy Opakowanie (1000 szt.),3,52.69,4.0,34.845,0.0,21.845,846.48
+ATH,11,ATH,Woda Opakowanie (20 szt.),1,4.95,0.0,3.1,0.0,1.85,38.85
+ATH,11,ATH,Woda Opakowanie (20 szt.),3,15.8,0.0,0.0,0.0,15.8,373.34
+ATH,12,ATH,Napój izotoniczny Opakowanie (24 szt.),3,116.5,0.0,116.5,0.0,0.0,0.0
+ATH,12,ATH,Płyn do dezynfekcji Pojemnik (5 litrów),3,5.774,0.0,2.865,0.0,2.909,171.72
+ATH,12,ATH,Ręcznik papierowy Opakowanie (1000 szt.),3,21.845,0.0,14.325,0.0,7.52,291.4
+ATH,12,ATH,Woda Opakowanie (20 szt.),1,1.85,0.0,1.85,0.0,0.0,0.0
+ATH,12,ATH,Woda Opakowanie (20 szt.),3,15.8,0.0,1.15,0.0,14.65,722.3
