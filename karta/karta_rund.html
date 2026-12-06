@@ -34,12 +34,12 @@ li.bez .box{border-style:dashed;border-color:#777}
 <script>
 {
 const R={
- 1:[['Finanse','Bank i biuro rachunkowe'],['Inwestycje','Stanowiska'],['Firma','Nazwa i misja firmy']],
- 2:[['Finanse','Lokata','5 mies.'],['Sprzedaż','Cena'],['Dostawcy','Dostawcy'],['HR','Zatrudnienia'],['Inwestycje','Sprzęt'],['Oferta','Prognozowany popyt']],
- 3:[['Finanse','Zmiana banku'],['Finanse','Lokata','4 mies.'],['Sprzedaż','Cena'],['Dostawcy','Dostawcy'],['HR','Zatrudnienia'],['HR','Udogodnienia'],['Inwestycje','Sprzęt i stanowiska'],['Oferta','Prognozowany popyt']],
- 4:[['Finanse','Lokata','3 mies.'],['Sprzedaż','Cena'],['Dostawcy','Dostawcy'],['HR','Zatrudnienia'],['Inwestycje','Sprzęt i stanowiska'],['Inwestycje','Wyposażenie'],['Oferta','Prognozowany popyt']],
- 5:[['Finanse','Lokata','2 mies.'],['Sprzedaż','Cena'],['Marketing','Marketing tradycyjny'],['Dostawcy','Dostawcy'],['HR','Zatrudnienia'],['HR','Udogodnienia'],['Inwestycje','Sprzęt i stanowiska'],['Inwestycje','Wyposażenie'],['Oferta','Prognozowany popyt']],
- 6:[['Finanse','Lokata','1 mies.'],['Sprzedaż','Cena'],['Marketing','Marketing tradycyjny'],['Marketing','Marketing internetowy'],['Dostawcy','Dostawcy'],['HR','Zatrudnienia'],['Inwestycje','Sprzęt i stanowiska'],['Oferta','Prognozowany popyt']]
+ 1:[['Firma','Nazwa i misja firmy'],['Inwestycje','Stanowiska'],['Finanse','Bank'],['Finanse','Biuro rachunkowe']],
+ 2:[['Oferta','Prognozowany popyt'],['Inwestycje','Sprzęt'],['HR','Zatrudnienie'],['Dostawcy','Dostawcy'],['Sprzedaż','Cena'],['Finanse','Bank: lokata','5 mies.']],
+ 3:[['Oferta','Prognozowany popyt'],['Inwestycje','Stanowiska'],['Inwestycje','Sprzęt'],['HR','Zatrudnienie'],['HR','Udogodnienia'],['Dostawcy','Dostawcy'],['Sprzedaż','Cena'],['Finanse','Bank: zmiana banku'],['Finanse','Bank: lokata','4 mies.']],
+ 4:[['Oferta','Prognozowany popyt'],['Inwestycje','Stanowiska'],['Inwestycje','Sprzęt'],['Inwestycje','Wyposażenie'],['HR','Zatrudnienie'],['Dostawcy','Dostawcy'],['Sprzedaż','Cena'],['Finanse','Bank: lokata','3 mies.']],
+ 5:[['Oferta','Prognozowany popyt'],['Inwestycje','Stanowiska'],['Inwestycje','Sprzęt'],['Inwestycje','Wyposażenie'],['HR','Zatrudnienie'],['HR','Udogodnienia'],['Dostawcy','Dostawcy'],['Marketing','Tradycyjny'],['Sprzedaż','Cena'],['Finanse','Bank: lokata','2 mies.']],
+ 6:[['Oferta','Prognozowany popyt'],['Inwestycje','Stanowiska'],['Inwestycje','Sprzęt'],['HR','Zatrudnienie'],['Dostawcy','Dostawcy'],['Marketing','Tradycyjny'],['Marketing','Internetowy'],['Sprzedaż','Cena'],['Finanse','Bank: lokata','1 mies.']]
 };
 const li=([dz,t,uw,kl])=>`<li${kl?' class="'+kl+'"':''}><span class="box"></span><span class="dz">${dz}</span><span>${t}</span>${uw?`<span class="uw">${uw}</span>`:''}</li>`;
 document.getElementById('kartki').innerHTML=[1,2,3,4,5,6].map(n=>`<section class="a4">

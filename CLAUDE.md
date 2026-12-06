@@ -37,7 +37,7 @@ Do rachunków używaj Pythona, nie liczenia z głowy.
 - Wnioski opisowe: `wiedza/gry_fitness.md`. Dane z baz są z innych gier tej symulacji: wniosek, nie pewnik.
 
 ## Format odpowiedzi
-- Najpierw **tabela decyzji do wpisania**, zakładka po zakładce, w kolejności gry (Oferta, Pracownicy, Dostawcy, Bank itd.): nazwa pola → wartość.
+- Najpierw **tabela decyzji do wpisania**, zakładka po zakładce, w kolejności menu gry (Oferta, Inwestycje: Stanowiska/Sprzęt/Wyposażenie, HR: Zatrudnienie/Udogodnienia, Dostawcy, Marketing: Tradycyjny/Internetowy, Sprzedaż, Finanse: Bank/Biuro rachunkowe): nazwa pola → wartość.
 - Pod nią najwyżej 3 linie: przewidywany dochód, wąskie gardło, największe ryzyko (gotówka, utracona sprzedaż, kredyt).
 - Niepewne liczby oznacz `?` i powiedz, co by je potwierdziło.
 - Bez wstępów, bez powtarzania pytania. Dłuższe uzasadnienie tylko na prośbę.
