@@ -34,19 +34,19 @@ li.bez .box{border-style:dashed;border-color:#777}
 <script>
 {
 const R={
- 1:[['Firma','Nazwa i misja firmy'],['Finanse','Lokata','6 mies.'],['Finanse','Bank i biuro rachunkowe'],['Inwestycje','Stanowiska']],
- 2:[['Inwestycje','Sprzęt'],['HR','Zatrudnienia'],['Dostawcy','Dostawcy'],['Sprzedaż','Cena'],['Oferta','Prognozowany popyt'],['Finanse','Lokata','nie w R2','bez']],
- 3:[['Finanse','Lokata','4 mies.'],['Inwestycje','Sprzęt i stanowiska'],['HR','Zatrudnienia'],['Dostawcy','Dostawcy'],['Sprzedaż','Cena'],['Oferta','Prognozowany popyt'],['HR','Udogodnienia']],
- 4:[['Finanse','Lokata','3 mies.'],['Inwestycje','Sprzęt i stanowiska'],['HR','Zatrudnienia'],['Dostawcy','Dostawcy'],['Sprzedaż','Cena'],['Oferta','Prognozowany popyt'],['Inwestycje','Wyposażenie']],
- 5:[['Finanse','Lokata','2 mies.'],['Inwestycje','Sprzęt i stanowiska'],['HR','Zatrudnienia'],['Dostawcy','Dostawcy'],['Sprzedaż','Cena'],['Oferta','Prognozowany popyt'],['HR','Udogodnienia'],['Inwestycje','Wyposażenie'],['Marketing','Marketing tradycyjny']],
- 6:[['Finanse','Lokata','1 mies.'],['Inwestycje','Sprzęt i stanowiska'],['HR','Zatrudnienia'],['Dostawcy','Dostawcy'],['Sprzedaż','Cena'],['Oferta','Prognozowany popyt'],['Marketing','Marketing tradycyjny i internetowy']]
+ 1:[['Finanse','Bank i biuro rachunkowe'],['Inwestycje','Stanowiska'],['Firma','Nazwa i misja firmy']],
+ 2:[['Finanse','Lokata','5 mies.'],['Sprzedaż','Cena'],['Dostawcy','Dostawcy'],['HR','Zatrudnienia'],['Inwestycje','Sprzęt'],['Oferta','Prognozowany popyt']],
+ 3:[['Finanse','Zmiana banku'],['Finanse','Lokata','4 mies.'],['Sprzedaż','Cena'],['Dostawcy','Dostawcy'],['HR','Zatrudnienia'],['HR','Udogodnienia'],['Inwestycje','Sprzęt i stanowiska'],['Oferta','Prognozowany popyt']],
+ 4:[['Finanse','Lokata','3 mies.'],['Sprzedaż','Cena'],['Dostawcy','Dostawcy'],['HR','Zatrudnienia'],['Inwestycje','Sprzęt i stanowiska'],['Inwestycje','Wyposażenie'],['Oferta','Prognozowany popyt']],
+ 5:[['Finanse','Lokata','2 mies.'],['Sprzedaż','Cena'],['Marketing','Marketing tradycyjny'],['Dostawcy','Dostawcy'],['HR','Zatrudnienia'],['HR','Udogodnienia'],['Inwestycje','Sprzęt i stanowiska'],['Inwestycje','Wyposażenie'],['Oferta','Prognozowany popyt']],
+ 6:[['Finanse','Lokata','1 mies.'],['Sprzedaż','Cena'],['Marketing','Marketing tradycyjny'],['Marketing','Marketing internetowy'],['Dostawcy','Dostawcy'],['HR','Zatrudnienia'],['Inwestycje','Sprzęt i stanowiska'],['Oferta','Prognozowany popyt']]
 };
 const li=([dz,t,uw,kl])=>`<li${kl?' class="'+kl+'"':''}><span class="box"></span><span class="dz">${dz}</span><span>${t}</span>${uw?`<span class="uw">${uw}</span>`:''}</li>`;
 document.getElementById('kartki').innerHTML=[1,2,3,4,5,6].map(n=>`<section class="a4">
  <div class="glowa"><div class="nr">Runda ${n}</div><div class="pod"><b>REVAS</b>klub fitness · finał 8.12</div></div>
  <div class="paski">${[1,2,3,4,5,6].map(k=>`<i class="${k<=n?'t':''}"></i>`).join('')}</div>
  <ul>${R[n].map(li).join('')}</ul>
- <div class="stopka"><span class="box"></span>Wyślij decyzje<small>Lokata kończy się z zyskiem<br>w wynikach rundy 6</small></div>
+ <div class="stopka"><span class="box"></span>Wyślij decyzje</div>
 </section>`).join('');
 }
 </script>

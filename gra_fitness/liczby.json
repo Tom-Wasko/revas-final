@@ -1018,14 +1018,14 @@
   "odsetki": "proste, naliczane miesięcznie: kwota × oprocentowanie roczne × liczba miesięcy / 12",
   "koniec": "lokata założona w rundzie m na n miesięcy kończy się z końcem miesiąca m+n−1",
   "okres_w_rundzie": {
-   "R1": 6,
-   "R2": null,
+   "R1": null,
+   "R2": 5,
    "R3": 4,
    "R4": 3,
    "R5": 2,
    "R6": 1
   },
-  "regula": "okres = 7 − numer rundy, żeby zysk wpadł w wyniki rundy 6; w R2 lokaty nie zakładamy",
+  "regula": "okres = 7 − numer rundy, żeby zysk wpadł w wyniki rundy 6; w R1 lokaty nie ma (pierwsza w R2)",
   "zerwanie": "utrata odsetek, pieniądze dopiero w następnej rundzie",
   "kwota_max": "wolne saldo",
   "zrodlo": "WIEDZA ✔ (215 600 × 7% × 4/12 = 5030,67) + decyzja szefa",

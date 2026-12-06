@@ -51,7 +51,7 @@ Siłowe mają największą marżę (~140–150 zł/klient); grupowe 30–50 zł.
 ## Lokata: okres = 7 − nr rundy
 | R1 | R2 | R3 | R4 | R5 | R6 |
 |---|---|---|---|---|---|
-| 6 mies. | brak | 4 | 3 | 2 | 1 |
+| brak | 5 mies. | 4 | 3 | 2 | 1 |
 
 Odsetki proste: kwota × % roczne × mies. ÷ 12 (80 000 zł, 5%, 4 mies. = 1333 zł). Tylko z wolnej gotówki. ✔
 

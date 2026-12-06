@@ -36,7 +36,7 @@ Maszynowo: `liczby.json` → `zasoby`, `dostawcy`, `bank`, `lokaty`, `biura_rach
 
 | Runda | R1 | R2 | R3 | R4 | R5 | R6 |
 |---|---|---|---|---|---|---|
-| Okres lokaty (miesiące) | 6 | brak lokaty | 4 | 3 | 2 | 1 |
+| Okres lokaty (miesiące) | brak lokaty | 5 | 4 | 3 | 2 | 1 |
 
 - Przykład: 80 000 zł w R3 na 4 miesiące przy 5% daje 80 000 × 0,05 × 4 ÷ 12 = 1333,33 zł.
 - Zerwanie lokaty = utrata odsetek, pieniądze wracają dopiero w następnej rundzie.

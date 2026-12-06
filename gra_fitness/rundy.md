@@ -5,9 +5,9 @@ Plan na 6 rund finału. Chronologia pracy w rundzie (minuty od początku) jest o
 ## Co robisz w każdej rundzie
 | Runda | Decyzje |
 |---|---|
-| **R1** | nazwa i misja (dane firmy), **lokata na 6 miesięcy**, wybór banku i biura rachunkowego, stanowiska |
-| **R2** | sprzęt, zatrudnienia, dostawcy, cena, prognozowany popyt (**bez lokaty**) |
-| **R3** | lokata na **4** mies., sprzęt/stanowiska, zatrudnienia, dostawcy, cena, prognoza; **udogodnienia** |
+| **R1** | nazwa i misja (dane firmy), wybór banku (**bez lokaty**) i biura rachunkowego, stanowiska |
+| **R2** | sprzęt, zatrudnienia, dostawcy, cena, prognozowany popyt, **lokata na 5 mies.** |
+| **R3** | **zmiana banku**, lokata na **4** mies., sprzęt/stanowiska, zatrudnienia, dostawcy, cena, prognoza; **udogodnienia** |
 | **R4** | lokata na **3** mies., sprzęt/stanowiska, zatrudnienia, dostawcy, cena, prognoza; **wyposażenie** |
 | **R5** | lokata na **2** mies., sprzęt/stanowiska, zatrudnienia, dostawcy, cena, prognoza; udogodnienia i wyposażenie; **marketing tradycyjny** |
 | **R6** | lokata na **1** mies., sprzęt/stanowiska, zatrudnienia, dostawcy, cena, prognoza; marketing **tradycyjny i internetowy** |
@@ -26,7 +26,7 @@ Reguła lokat: okres = 7 − numer rundy (`dostawcy_i_finanse.md`). Zakładaj ty
 - Przeczytaj w grze, które 3 usługi są dostępne; zapisz ceny preferowane i popyt roczny.
 - Wybierz bank (patrz `dostawcy_i_finanse.md`) i biuro rachunkowe.
 - Kup stanowiska na tyle osób, ile zatrudnisz w R2: policz godziny według `uslugi.md`. Minimum: 1 prowadzący + 1 recepcja.
-- Załóż lokatę na 6 miesięcy tylko z gotówki, która na pewno nie będzie potrzebna w R2–R3. Kapitał to 40 000 zł, a sprzęt i pensje pochłoną większość: lokata ma sens tylko z nadwyżki.
+- Lokaty w R1 nie ma: pierwsza lokata w R2 (na 5 miesięcy), tylko z nadwyżki gotówki.
 
 **R2** (pierwsza sprzedaż):
 - Wybierz usługi o dobrej marży i taniej instalacji (porównaj `uslugi.md` §5 z tym, co jest dostępne).

@@ -25,7 +25,7 @@ Drużyna wklei: zrzuty ekranu gry, pliki Excel („Pobierz Excela”) albo tabel
 2. **Cena**: wybierz cenę dającą największy dochód przy dostępnych mocach. Cena blisko preferowanej (r ≈ 1) to bezpieczny punkt wyjścia.
 3. **Obsada**: godziny = prognoza × godziny na klienta; pracownicy = godziny ÷ 160 w górę (osobno instruktor, trener, recepcja). Sprzęt ma też 160 godzin, wspólne dla klubu. Stanowisko kupuje się rundę przed zatrudnieniem.
 4. **Zakupy u dostawców**: zużycie × prognoza, kupuj całe opakowania; porównaj cenniki pozycja po pozycji (zdarza się 2–3× różnica).
-5. **Lokata**: okres = **7 − numer rundy** miesięcy (R1: 6, R2: brak, R3: 4, R4: 3, R5: 2, R6: 1). Z wolnej gotówki po wszystkich wydatkach, z zapasem. Odsetki proste: kwota × oprocentowanie roczne × miesiące ÷ 12.
+5. **Lokata**: okres = **7 − numer rundy** miesięcy (R1: brak, R2: 5, R3: 4, R4: 3, R5: 2, R6: 1). Z wolnej gotówki po wszystkich wydatkach, z zapasem. Odsetki proste: kwota × oprocentowanie roczne × miesiące ÷ 12.
 6. **Kontrola**: gotówka po wszystkich wydatkach **> 0** (inaczej kredyt odnawialny), dochód miesiąca > 0, lista błędów w grze pusta.
 7. Wynik to iloczyn 5 wskaźników: wskaż najniższy wskaźnik i co go podniesie.
 
