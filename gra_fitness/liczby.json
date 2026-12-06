@@ -1,0 +1,1274 @@
+{
+ "opis": "Liczby klubu fitness REVAS (gra eliminacyjna 2026, ta sama gra co na finale). Pole pewnosc: pewne = z gry lub podręcznika; z danych = dopasowane do danych z gier; niepewne = założenie. Waluta: PLN.",
+ "ogolne": {
+  "kapital_startowy": {
+   "wartosc": 40000,
+   "zrodlo": "podręcznik (Runda 1)",
+   "pewnosc": "pewne"
+  },
+  "liczba_rund_finalu": {
+   "wartosc": 6,
+   "zrodlo": "ustalenie drużyny",
+   "pewnosc": "pewne"
+  },
+  "placa_minimalna_brutto": {
+   "wartosc": 4806,
+   "zrodlo": "ekran Raport ✔",
+   "pewnosc": "pewne"
+  },
+  "godziny_pracownika_i_sprzetu_na_miesiac": {
+   "wartosc": 160,
+   "zrodlo": "podręcznik (Stanowiska)",
+   "pewnosc": "pewne"
+  },
+  "cit_od_dochodu_miesiaca": {
+   "wartosc": 0.19,
+   "zrodlo": "Raport + KPiR ✔",
+   "pewnosc": "pewne"
+  },
+  "zus_pracodawcy_umowa_o_prace": {
+   "wartosc": 0.19,
+   "zrodlo": "podręcznik 19%; KPiR ✔",
+   "pewnosc": "pewne"
+  },
+  "koszt_utrzymania_klubu_miesiecznie": {
+   "wartosc": 2000,
+   "zrodlo": "KPiR ✔",
+   "pewnosc": "pewne"
+  },
+  "koszt_magazynowania_miesiecznie": {
+   "wartosc": 50,
+   "zrodlo": "podręcznik (Dostawcy)",
+   "pewnosc": "pewne"
+  },
+  "koszt_zwrotu_zasobow_proc_wartosci": {
+   "wartosc": 0.1,
+   "zrodlo": "podręcznik (Dostawcy)",
+   "pewnosc": "pewne"
+  },
+  "recepcja_godziny_na_klienta": {
+   "wartosc": 0.08,
+   "zrodlo": "dane usług",
+   "pewnosc": "pewne"
+  },
+  "limit_uslug_w_ofercie": {
+   "wartosc": {
+    "R1": 3,
+    "R2": 3,
+    "R3": 6,
+    "R4": 9,
+    "R5": 12,
+    "R6": 12
+   },
+   "zrodlo": "podręcznik: R1 3, R3 6; dalej +3 na rundę (WIEDZA ✔ online); w grze jest 12 usług",
+   "pewnosc": "z danych"
+  },
+  "amortyzacja": {
+   "wartosc": "sprzęt do 10 000 zł w całości w koszty w miesiącu zakupu (w grze każdy sprzęt jest tańszy)",
+   "zrodlo": "Raport + KPiR",
+   "pewnosc": "pewne"
+  }
+ },
+ "rundy_odblokowania": {
+  "R1": "nazwa, misja, oferta (3 usługi + prognoza popytu), stanowiska, bank, biuro rachunkowe; brak sprzedaży, runda nieoceniana",
+  "R2": "sprzęt, zatrudnienie, dostawcy, sprzedaż (3 usługi)",
+  "R3": "karta wyników, wyniki w zakładkach, udogodnienia dla pracowników, limit 6 usług",
+  "R4": "wyposażenie dla klientów, skumulowana karta wyników, kolejne banki i dostawcy (WIEDZA ✔)",
+  "R5": "marketing tradycyjny",
+  "R6": "marketing internetowy (+ radio w tradycyjnym)",
+  "R7": "szkolenia (poza finałem 6-rundowym)",
+  "uwaga": "Tabela z podręcznika i eliminacji. W finale sprawdź w grze, co się faktycznie odblokowało (plan szefa: udogodnienia R3 i R5, wyposażenie R4 i R5)."
+ },
+ "uslugi": [
+  {
+   "nazwa": "Joga",
+   "kategoria": "zajęcia grupowe",
+   "prowadzacy": "Instruktor",
+   "popyt_roczny": 4560,
+   "cena_preferowana": 60,
+   "godziny_prowadzacego_na_zajecia": 1.5,
+   "godziny_recepcji_na_klienta": 0.08,
+   "osob_w_grupie": 10,
+   "godziny_prowadzacego_na_klienta": 0.15,
+   "sezonowosc": {
+    "sty": 1.3,
+    "lut": 1.3,
+    "mar": 1.2,
+    "kwi": 1,
+    "maj": 1,
+    "cze": 0.9,
+    "lip": 0.7,
+    "sie": 0.7,
+    "wrz": 0.8,
+    "paz": 0.9,
+    "lis": 1.1,
+    "gru": 1.1
+   },
+   "sprzet_prowadzacego": [
+    {
+     "nazwa": "Zestaw do nagłośnienia",
+     "cena_1": 800,
+     "cena_2": 1000,
+     "cena_3": 1200
+    },
+    {
+     "nazwa": "Zestaw kocy do jogi dla grupy",
+     "cena_1": 500,
+     "cena_2": 700,
+     "cena_3": 900
+    },
+    {
+     "nazwa": "Zestaw kostek do jogi dla grupy",
+     "cena_1": 200,
+     "cena_2": 300,
+     "cena_3": 400
+    },
+    {
+     "nazwa": "Zestaw mat dla grupy",
+     "cena_1": 100,
+     "cena_2": 125,
+     "cena_3": 150
+    },
+    {
+     "nazwa": "Zestaw pasków do jogi dla grupy",
+     "cena_1": 300,
+     "cena_2": 500,
+     "cena_3": 700
+    }
+   ],
+   "zrodlo": "dane gry (ekran Oferta, wymagania usługi), eliminacje 2026",
+   "pewnosc": "pewne",
+   "koszt_sprzetu_prowadzacego_1": 1900,
+   "koszt_sprzetu_prowadzacego_2": 2625,
+   "koszt_sprzetu_prowadzacego_3": 3350,
+   "zasoby": "napój, płyn, ręcznik"
+  },
+  {
+   "nazwa": "Pilates",
+   "kategoria": "zajęcia grupowe",
+   "prowadzacy": "Instruktor",
+   "popyt_roczny": 5520,
+   "cena_preferowana": 50,
+   "godziny_prowadzacego_na_zajecia": 1.25,
+   "godziny_recepcji_na_klienta": 0.08,
+   "osob_w_grupie": 10,
+   "godziny_prowadzacego_na_klienta": 0.125,
+   "sezonowosc": {
+    "sty": 1.2,
+    "lut": 1.2,
+    "mar": 1.1,
+    "kwi": 1,
+    "maj": 1,
+    "cze": 0.9,
+    "lip": 0.8,
+    "sie": 0.7,
+    "wrz": 0.8,
+    "paz": 0.9,
+    "lis": 1.2,
+    "gru": 1.2
+   },
+   "sprzet_prowadzacego": [
+    {
+     "nazwa": "Zestaw do nagłośnienia",
+     "cena_1": 800,
+     "cena_2": 1000,
+     "cena_3": 1200
+    },
+    {
+     "nazwa": "Zestaw mat dla grupy",
+     "cena_1": 100,
+     "cena_2": 125,
+     "cena_3": 150
+    }
+   ],
+   "zrodlo": "dane gry (ekran Oferta, wymagania usługi), eliminacje 2026",
+   "pewnosc": "pewne",
+   "koszt_sprzetu_prowadzacego_1": 900,
+   "koszt_sprzetu_prowadzacego_2": 1125,
+   "koszt_sprzetu_prowadzacego_3": 1350,
+   "zasoby": "napój, płyn, ręcznik"
+  },
+  {
+   "nazwa": "TBC",
+   "kategoria": "zajęcia grupowe",
+   "prowadzacy": "Instruktor",
+   "popyt_roczny": 5640,
+   "cena_preferowana": 50,
+   "godziny_prowadzacego_na_zajecia": 1.5,
+   "godziny_recepcji_na_klienta": 0.08,
+   "osob_w_grupie": 10,
+   "godziny_prowadzacego_na_klienta": 0.15,
+   "sezonowosc": {
+    "sty": 1.2,
+    "lut": 1.2,
+    "mar": 1.2,
+    "kwi": 1,
+    "maj": 1,
+    "cze": 0.9,
+    "lip": 0.7,
+    "sie": 0.7,
+    "wrz": 0.8,
+    "paz": 0.9,
+    "lis": 1.2,
+    "gru": 1.2
+   },
+   "sprzet_prowadzacego": [
+    {
+     "nazwa": "Zestaw ciężarków dla grupy",
+     "cena_1": 2000,
+     "cena_2": 3000,
+     "cena_3": 4000
+    },
+    {
+     "nazwa": "Zestaw do nagłośnienia",
+     "cena_1": 800,
+     "cena_2": 1000,
+     "cena_3": 1200
+    },
+    {
+     "nazwa": "Zestaw mat dla grupy",
+     "cena_1": 100,
+     "cena_2": 125,
+     "cena_3": 150
+    },
+    {
+     "nazwa": "Zestaw piłek gimnastycznych dla grupy",
+     "cena_1": 800,
+     "cena_2": 1200,
+     "cena_3": 1600
+    }
+   ],
+   "zrodlo": "dane gry (ekran Oferta, wymagania usługi), eliminacje 2026",
+   "pewnosc": "pewne",
+   "koszt_sprzetu_prowadzacego_1": 3700,
+   "koszt_sprzetu_prowadzacego_2": 5325,
+   "koszt_sprzetu_prowadzacego_3": 6950,
+   "zasoby": "napój, płyn, ręcznik"
+  },
+  {
+   "nazwa": "Step",
+   "kategoria": "zajęcia grupowe",
+   "prowadzacy": "Instruktor",
+   "popyt_roczny": 4920,
+   "cena_preferowana": 40,
+   "godziny_prowadzacego_na_zajecia": 1.25,
+   "godziny_recepcji_na_klienta": 0.08,
+   "osob_w_grupie": 10,
+   "godziny_prowadzacego_na_klienta": 0.125,
+   "sezonowosc": {
+    "sty": 1.3,
+    "lut": 1.3,
+    "mar": 1.2,
+    "kwi": 1,
+    "maj": 1,
+    "cze": 0.9,
+    "lip": 0.7,
+    "sie": 0.7,
+    "wrz": 0.8,
+    "paz": 0.9,
+    "lis": 1.1,
+    "gru": 1.1
+   },
+   "sprzet_prowadzacego": [
+    {
+     "nazwa": "Zestaw do nagłośnienia",
+     "cena_1": 800,
+     "cena_2": 1000,
+     "cena_3": 1200
+    },
+    {
+     "nazwa": "Zestaw mat dla grupy",
+     "cena_1": 100,
+     "cena_2": 125,
+     "cena_3": 150
+    },
+    {
+     "nazwa": "Zestaw stepów dla grupy",
+     "cena_1": 2500,
+     "cena_2": 3000,
+     "cena_3": 3500
+    }
+   ],
+   "zrodlo": "dane gry (ekran Oferta, wymagania usługi), eliminacje 2026",
+   "pewnosc": "pewne",
+   "koszt_sprzetu_prowadzacego_1": 3400,
+   "koszt_sprzetu_prowadzacego_2": 4125,
+   "koszt_sprzetu_prowadzacego_3": 4850,
+   "zasoby": "napój, płyn, ręcznik"
+  },
+  {
+   "nazwa": "TRX",
+   "kategoria": "zajęcia grupowe",
+   "prowadzacy": "Instruktor",
+   "popyt_roczny": 4080,
+   "cena_preferowana": 50,
+   "godziny_prowadzacego_na_zajecia": 1.25,
+   "godziny_recepcji_na_klienta": 0.08,
+   "osob_w_grupie": 10,
+   "godziny_prowadzacego_na_klienta": 0.125,
+   "sezonowosc": {
+    "sty": 1.2,
+    "lut": 1.2,
+    "mar": 1.2,
+    "kwi": 1,
+    "maj": 1,
+    "cze": 1,
+    "lip": 0.7,
+    "sie": 0.7,
+    "wrz": 0.8,
+    "paz": 1,
+    "lis": 1.1,
+    "gru": 1.1
+   },
+   "sprzet_prowadzacego": [
+    {
+     "nazwa": "Zestaw do nagłośnienia",
+     "cena_1": 800,
+     "cena_2": 1000,
+     "cena_3": 1200
+    },
+    {
+     "nazwa": "Zestaw taśm TRX dla grupy",
+     "cena_1": 1000,
+     "cena_2": 1300,
+     "cena_3": 1600
+    }
+   ],
+   "zrodlo": "dane gry (ekran Oferta, wymagania usługi), eliminacje 2026",
+   "pewnosc": "pewne",
+   "koszt_sprzetu_prowadzacego_1": 1800,
+   "koszt_sprzetu_prowadzacego_2": 2300,
+   "koszt_sprzetu_prowadzacego_3": 2800,
+   "zasoby": "napój, płyn, ręcznik"
+  },
+  {
+   "nazwa": "Zumba",
+   "kategoria": "zajęcia grupowe",
+   "prowadzacy": "Instruktor",
+   "popyt_roczny": 3840,
+   "cena_preferowana": 45,
+   "godziny_prowadzacego_na_zajecia": 1.25,
+   "godziny_recepcji_na_klienta": 0.08,
+   "osob_w_grupie": 10,
+   "godziny_prowadzacego_na_klienta": 0.125,
+   "sezonowosc": {
+    "sty": 1.3,
+    "lut": 1.3,
+    "mar": 1.2,
+    "kwi": 1.1,
+    "maj": 1,
+    "cze": 0.9,
+    "lip": 0.7,
+    "sie": 0.7,
+    "wrz": 0.8,
+    "paz": 0.9,
+    "lis": 1.1,
+    "gru": 1
+   },
+   "sprzet_prowadzacego": [
+    {
+     "nazwa": "Zestaw do nagłośnienia",
+     "cena_1": 800,
+     "cena_2": 1000,
+     "cena_3": 1200
+    }
+   ],
+   "zrodlo": "dane gry (ekran Oferta, wymagania usługi), eliminacje 2026",
+   "pewnosc": "pewne",
+   "koszt_sprzetu_prowadzacego_1": 800,
+   "koszt_sprzetu_prowadzacego_2": 1000,
+   "koszt_sprzetu_prowadzacego_3": 1200,
+   "zasoby": "napój, płyn, ręcznik"
+  },
+  {
+   "nazwa": "Zdrowy kręgosłup",
+   "kategoria": "trening personalny",
+   "prowadzacy": "Trener personalny",
+   "popyt_roczny": 492,
+   "cena_preferowana": 150,
+   "godziny_prowadzacego_na_zajecia": 1.25,
+   "godziny_recepcji_na_klienta": 0.08,
+   "osob_w_grupie": 1,
+   "godziny_prowadzacego_na_klienta": 1.25,
+   "sezonowosc": {
+    "sty": 1.3,
+    "lut": 1.3,
+    "mar": 1.2,
+    "kwi": 1.1,
+    "maj": 1,
+    "cze": 0.9,
+    "lip": 0.7,
+    "sie": 0.7,
+    "wrz": 0.7,
+    "paz": 0.8,
+    "lis": 1.1,
+    "gru": 1.2
+   },
+   "sprzet_prowadzacego": [
+    {
+     "nazwa": "Wałki i piłki do rolowania",
+     "cena_1": 30,
+     "cena_2": 60,
+     "cena_3": 90
+    },
+    {
+     "nazwa": "Zestaw do nagłośnienia",
+     "cena_1": 800,
+     "cena_2": 1000,
+     "cena_3": 1200
+    }
+   ],
+   "zrodlo": "dane gry (ekran Oferta, wymagania usługi), eliminacje 2026",
+   "pewnosc": "pewne",
+   "koszt_sprzetu_prowadzacego_1": 830,
+   "koszt_sprzetu_prowadzacego_2": 1060,
+   "koszt_sprzetu_prowadzacego_3": 1290,
+   "zasoby": "napój, płyn, ręcznik"
+  },
+  {
+   "nazwa": "Kobiety po ciąży",
+   "kategoria": "trening personalny",
+   "prowadzacy": "Trener personalny",
+   "popyt_roczny": 456,
+   "cena_preferowana": 130,
+   "godziny_prowadzacego_na_zajecia": 1.25,
+   "godziny_recepcji_na_klienta": 0.08,
+   "osob_w_grupie": 1,
+   "godziny_prowadzacego_na_klienta": 1.25,
+   "sezonowosc": {
+    "sty": 1.1,
+    "lut": 1,
+    "mar": 0.9,
+    "kwi": 1.1,
+    "maj": 1,
+    "cze": 1,
+    "lip": 0.9,
+    "sie": 0.9,
+    "wrz": 0.9,
+    "paz": 0.9,
+    "lis": 1.1,
+    "gru": 1.1
+   },
+   "sprzet_prowadzacego": [
+    {
+     "nazwa": "Wałki i piłki do rolowania",
+     "cena_1": 30,
+     "cena_2": 60,
+     "cena_3": 90
+    },
+    {
+     "nazwa": "Zestaw do nagłośnienia",
+     "cena_1": 800,
+     "cena_2": 1000,
+     "cena_3": 1200
+    },
+    {
+     "nazwa": "Zestaw piłek gimnastycznych dla grupy",
+     "cena_1": 800,
+     "cena_2": 1200,
+     "cena_3": 1600
+    }
+   ],
+   "zrodlo": "dane gry (ekran Oferta, wymagania usługi), eliminacje 2026",
+   "pewnosc": "pewne",
+   "koszt_sprzetu_prowadzacego_1": 1630,
+   "koszt_sprzetu_prowadzacego_2": 2260,
+   "koszt_sprzetu_prowadzacego_3": 2890,
+   "zasoby": "woda (1 szt./klient), płyn, ręcznik"
+  },
+  {
+   "nazwa": "Trening wzmacniający",
+   "kategoria": "trening personalny",
+   "prowadzacy": "Trener personalny",
+   "popyt_roczny": 540,
+   "cena_preferowana": 170,
+   "godziny_prowadzacego_na_zajecia": 1.5,
+   "godziny_recepcji_na_klienta": 0.08,
+   "osob_w_grupie": 1,
+   "godziny_prowadzacego_na_klienta": 1.5,
+   "sezonowosc": {
+    "sty": 1.3,
+    "lut": 1.3,
+    "mar": 1.2,
+    "kwi": 1.1,
+    "maj": 1,
+    "cze": 0.9,
+    "lip": 0.7,
+    "sie": 0.7,
+    "wrz": 0.8,
+    "paz": 0.9,
+    "lis": 1.1,
+    "gru": 1
+   },
+   "sprzet_prowadzacego": [
+    {
+     "nazwa": "Wałki i piłki do rolowania",
+     "cena_1": 30,
+     "cena_2": 60,
+     "cena_3": 90
+    },
+    {
+     "nazwa": "Zestaw ciężarków dla grupy",
+     "cena_1": 2000,
+     "cena_2": 3000,
+     "cena_3": 4000
+    },
+    {
+     "nazwa": "Zestaw do nagłośnienia",
+     "cena_1": 800,
+     "cena_2": 1000,
+     "cena_3": 1200
+    },
+    {
+     "nazwa": "Zestaw piłek gimnastycznych dla grupy",
+     "cena_1": 800,
+     "cena_2": 1200,
+     "cena_3": 1600
+    },
+    {
+     "nazwa": "Zestaw stepów dla grupy",
+     "cena_1": 2500,
+     "cena_2": 3000,
+     "cena_3": 3500
+    }
+   ],
+   "zrodlo": "dane gry (ekran Oferta, wymagania usługi), eliminacje 2026",
+   "pewnosc": "pewne",
+   "koszt_sprzetu_prowadzacego_1": 6130,
+   "koszt_sprzetu_prowadzacego_2": 8260,
+   "koszt_sprzetu_prowadzacego_3": 10390,
+   "zasoby": "napój, płyn, ręcznik"
+  },
+  {
+   "nazwa": "Bodybuilding",
+   "kategoria": "trening siłowy",
+   "prowadzacy": "Instruktor",
+   "popyt_roczny": 5400,
+   "cena_preferowana": 155,
+   "godziny_prowadzacego_na_zajecia": 1,
+   "godziny_recepcji_na_klienta": 0.08,
+   "osob_w_grupie": 15,
+   "godziny_prowadzacego_na_klienta": 0.0667,
+   "sezonowosc": {
+    "sty": 1.1,
+    "lut": 1.1,
+    "mar": 1.2,
+    "kwi": 1,
+    "maj": 1,
+    "cze": 0.9,
+    "lip": 0.7,
+    "sie": 0.7,
+    "wrz": 0.9,
+    "paz": 1,
+    "lis": 1.2,
+    "gru": 1.2
+   },
+   "sprzet_prowadzacego": [
+    {
+     "nazwa": "Atlas",
+     "cena_1": 1500,
+     "cena_2": 2500,
+     "cena_3": 3500
+    },
+    {
+     "nazwa": "Pomost do podnoszenia ciężarów",
+     "cena_1": 2500,
+     "cena_2": 4000,
+     "cena_3": 5500
+    },
+    {
+     "nazwa": "Zestaw gum Power Band",
+     "cena_1": 150,
+     "cena_2": 190,
+     "cena_3": 230
+    },
+    {
+     "nazwa": "Zestaw ławek do ćwiczeń",
+     "cena_1": 300,
+     "cena_2": 450,
+     "cena_3": 600
+    },
+    {
+     "nazwa": "Zestaw sztang",
+     "cena_1": 300,
+     "cena_2": 600,
+     "cena_3": 900
+    }
+   ],
+   "zrodlo": "dane gry (ekran Oferta, wymagania usługi), eliminacje 2026",
+   "pewnosc": "pewne",
+   "koszt_sprzetu_prowadzacego_1": 4750,
+   "koszt_sprzetu_prowadzacego_2": 7740,
+   "koszt_sprzetu_prowadzacego_3": 10730,
+   "zasoby": "napój, płyn, ręcznik"
+  },
+  {
+   "nazwa": "Crossfit",
+   "kategoria": "trening siłowy",
+   "prowadzacy": "Instruktor",
+   "popyt_roczny": 4560,
+   "cena_preferowana": 160,
+   "godziny_prowadzacego_na_zajecia": 1.5,
+   "godziny_recepcji_na_klienta": 0.08,
+   "osob_w_grupie": 15,
+   "godziny_prowadzacego_na_klienta": 0.1,
+   "sezonowosc": {
+    "sty": 1.1,
+    "lut": 1.1,
+    "mar": 1.2,
+    "kwi": 1,
+    "maj": 1,
+    "cze": 0.9,
+    "lip": 0.7,
+    "sie": 0.7,
+    "wrz": 0.9,
+    "paz": 1,
+    "lis": 1.2,
+    "gru": 1.2
+   },
+   "sprzet_prowadzacego": [
+    {
+     "nazwa": "Box do skoków - zestaw",
+     "cena_1": 150,
+     "cena_2": 250,
+     "cena_3": 350
+    },
+    {
+     "nazwa": "Skakanki",
+     "cena_1": 100,
+     "cena_2": 200,
+     "cena_3": 300
+    },
+    {
+     "nazwa": "Zestaw drabinek i płotków",
+     "cena_1": 150,
+     "cena_2": 250,
+     "cena_3": 350
+    },
+    {
+     "nazwa": "Zestaw lin treningowych",
+     "cena_1": 120,
+     "cena_2": 160,
+     "cena_3": 200
+    },
+    {
+     "nazwa": "Zestaw worków treningowych",
+     "cena_1": 600,
+     "cena_2": 800,
+     "cena_3": 1000
+    }
+   ],
+   "zrodlo": "dane gry (ekran Oferta, wymagania usługi), eliminacje 2026",
+   "pewnosc": "pewne",
+   "koszt_sprzetu_prowadzacego_1": 1120,
+   "koszt_sprzetu_prowadzacego_2": 1660,
+   "koszt_sprzetu_prowadzacego_3": 2200,
+   "zasoby": "napój, płyn, ręcznik"
+  },
+  {
+   "nazwa": "Kettlebell trening",
+   "kategoria": "trening siłowy",
+   "prowadzacy": "Instruktor",
+   "popyt_roczny": 4920,
+   "cena_preferowana": 145,
+   "godziny_prowadzacego_na_zajecia": 1,
+   "godziny_recepcji_na_klienta": 0.08,
+   "osob_w_grupie": 15,
+   "godziny_prowadzacego_na_klienta": 0.0667,
+   "sezonowosc": {
+    "sty": 1.1,
+    "lut": 1.1,
+    "mar": 1.2,
+    "kwi": 1,
+    "maj": 1,
+    "cze": 0.9,
+    "lip": 0.7,
+    "sie": 0.7,
+    "wrz": 0.9,
+    "paz": 1,
+    "lis": 1.2,
+    "gru": 1.2
+   },
+   "sprzet_prowadzacego": [
+    {
+     "nazwa": "Kettlebell - zestaw 16-24 kg",
+     "cena_1": 500,
+     "cena_2": 600,
+     "cena_3": 700
+    },
+    {
+     "nazwa": "Kettlebell - zestaw 8-12 kg",
+     "cena_1": 150,
+     "cena_2": 200,
+     "cena_3": 250
+    }
+   ],
+   "zrodlo": "dane gry (ekran Oferta, wymagania usługi), eliminacje 2026",
+   "pewnosc": "pewne",
+   "koszt_sprzetu_prowadzacego_1": 650,
+   "koszt_sprzetu_prowadzacego_2": 800,
+   "koszt_sprzetu_prowadzacego_3": 950,
+   "zasoby": "napój, płyn, ręcznik"
+  }
+ ],
+ "recepcja": {
+  "pracownik": "Recepcjonista",
+  "pensja_rynkowa_1_2_3": [
+   4895,
+   5005,
+   5445
+  ],
+  "sprzet": [
+   {
+    "nazwa": "Biurko",
+    "cena_1": 180,
+    "cena_2": 220,
+    "cena_3": 260
+   },
+   {
+    "nazwa": "Drukarka",
+    "cena_1": 250,
+    "cena_2": 300,
+    "cena_3": 350
+   },
+   {
+    "nazwa": "Fotel",
+    "cena_1": 150,
+    "cena_2": 180,
+    "cena_3": 210
+   },
+   {
+    "nazwa": "Telefon",
+    "cena_1": 200,
+    "cena_2": 300,
+    "cena_3": 400
+   },
+   {
+    "nazwa": "Zestaw komputerowy",
+    "cena_1": 2800,
+    "cena_2": 3200,
+    "cena_3": 3600
+   }
+  ],
+  "suma_sprzetu": {
+   "1": 3580,
+   "2": 4200,
+   "3": 4820
+  },
+  "zrodlo": "dane gry (wymagania recepcji)",
+  "pewnosc": "pewne"
+ },
+ "pensje_rynkowe_1_2_3": {
+  "Instruktor": [
+   4840,
+   5133,
+   5280
+  ],
+  "Trener personalny": [
+   4840,
+   5042,
+   5390
+  ],
+  "Recepcjonista": [
+   4895,
+   5005,
+   5445
+  ],
+  "zrodlo": "dane usług (ekran Pracownicy w Ofercie)",
+  "pewnosc": "pewne"
+ },
+ "stanowiska": {
+  "koszt_pakietu": {
+   "1": 1000,
+   "2": 1800,
+   "3": 2200,
+   "4": 3000,
+   "5": 4000
+  },
+  "zasady": "osobne stanowiska dla prowadzących i recepcji; 1 pracownik = 1 stanowisko; kup rundę wcześniej; puste nie kosztują; utrzymanie klubu stałe 2000/mies.",
+  "zrodlo": "WIEDZA ✔ §5.1 + podręcznik",
+  "pewnosc": "pewne (ceny pakietów z KPiR)",
+  "uwaga": "WIEDZA: w eliminacjach stanowiska działały już w rundzie zakupu; podręcznik: kup w rundzie m, zatrudnij w m+1. Planuj wg podręcznika."
+ },
+ "sprzet_utrzymanie": {
+  "Atlas_1": 35,
+  "Zestaw ciężarków_1": 20,
+  "Zestaw do nagłośnienia_1": 20,
+  "reszta": 0,
+  "uwaga": "tylko część sprzętu 1★ ma koszt utrzymania; sprzedaż sprzętu = 50% ceny ucięte do 2 cyfr znaczących",
+  "zrodlo": "WIEDZA ✔ §5.2",
+  "pewnosc": "pewne"
+ },
+ "wyposazenie_klientow": [
+  {
+   "nazwa": "Darmowe WiFi",
+   "proc_oczekujacych": 95,
+   "cena": 200,
+   "utrzymanie": 20,
+   "pewnosc": "z danych"
+  },
+  {
+   "nazwa": "Miejsca parkingowe",
+   "proc_oczekujacych": 90,
+   "cena": null,
+   "utrzymanie": 1500,
+   "pewnosc": "cena niepewna (około 0)"
+  },
+  {
+   "nazwa": "Terminal płatniczy",
+   "proc_oczekujacych": 80,
+   "cena": null,
+   "utrzymanie": 100,
+   "pewnosc": "cena niepewna (około 0)"
+  },
+  {
+   "nazwa": "Automat z napojami",
+   "proc_oczekujacych": 75,
+   "cena": 2000,
+   "utrzymanie": 200,
+   "pewnosc": "z danych"
+  },
+  {
+   "nazwa": "Fotele w strefie klienta",
+   "proc_oczekujacych": 60,
+   "cena": 2500,
+   "utrzymanie": 0,
+   "pewnosc": "z danych"
+  },
+  {
+   "nazwa": "Telewizor w strefie klienta",
+   "proc_oczekujacych": 30,
+   "cena": 2300,
+   "utrzymanie": 10,
+   "pewnosc": "z danych"
+  }
+ ],
+ "wyposazenie_zrodlo": "WIEDZA ✔ §5.3 (sprzedaż = 50% ceny zakupu)",
+ "udogodnienia_pracownikow": [
+  {
+   "nazwa": "Automat z kawą fair trade",
+   "proc_oczekujacych": 95,
+   "cena": 2500,
+   "utrzymanie": 200
+  },
+  {
+   "nazwa": "Klimatyzacja",
+   "proc_oczekujacych": 80,
+   "cena": 3000,
+   "utrzymanie": 100
+  },
+  {
+   "nazwa": "Kuchenka mikrofalowa",
+   "proc_oczekujacych": 60,
+   "cena": 202,
+   "utrzymanie": 5
+  },
+  {
+   "nazwa": "Stojak na rowery",
+   "proc_oczekujacych": 40,
+   "cena": 1000,
+   "utrzymanie": 0
+  },
+  {
+   "nazwa": "Roślinność do biura",
+   "proc_oczekujacych": 15,
+   "cena": 1100,
+   "utrzymanie": 0
+  },
+  {
+   "nazwa": "Fotel do masażu",
+   "proc_oczekujacych": 30,
+   "cena": 2500,
+   "utrzymanie": 10
+  },
+  {
+   "nazwa": "Głośnik Bluetooth",
+   "proc_oczekujacych": 90,
+   "cena": 75,
+   "utrzymanie": 0
+  },
+  {
+   "nazwa": "Lodówka z napojami",
+   "proc_oczekujacych": 70,
+   "cena": 1000,
+   "utrzymanie": 0
+  },
+  {
+   "nazwa": "Strefa relaksu",
+   "proc_oczekujacych": 22,
+   "cena": 4000,
+   "utrzymanie": 0
+  }
+ ],
+ "udogodnienia_zrodlo": "WIEDZA ✔ §6.4; utrzymanie płatne od miesiąca zakupu; sprzedaż = 50% ceny",
+ "udogodnienia_wplyw": "prawie nie działają (✔ online): wzór zadowolenia pracowników ma 0,0009 za każdy 1% oczekujących",
+ "zasoby": [
+  {
+   "nazwa": "Napój izotoniczny",
+   "zuzycie_na_klienta": "1 szt.",
+   "opakowanie": "24 szt.",
+   "cena_opakowania_srednia_1_2_3": [
+    25,
+    28,
+    31
+   ],
+   "uwaga": "wszystkie usługi poza Kobiety po ciąży"
+  },
+  {
+   "nazwa": "Woda",
+   "zuzycie_na_klienta": "1 szt.",
+   "opakowanie": "20 szt.",
+   "cena_opakowania_srednia_1_2_3": [
+    20,
+    22,
+    26
+   ],
+   "uwaga": "tylko Kobiety po ciąży; ceny przykładowe (FullService, kwiecień); u dostawców 20–63, patrz dostawcy_i_finanse.md"
+  },
+  {
+   "nazwa": "Płyn do dezynfekcji",
+   "zuzycie_na_klienta": "5 ml",
+   "opakowanie": "5 l (5000 ml)",
+   "cena_opakowania_srednia_1_2_3": [
+    50,
+    54,
+    60
+   ]
+  },
+  {
+   "nazwa": "Ręcznik papierowy",
+   "zuzycie_na_klienta": "5 szt.",
+   "opakowanie": "1000 szt.",
+   "cena_opakowania_srednia_1_2_3": [
+    34,
+    38,
+    40
+   ]
+  }
+ ],
+ "zasoby_zrodlo": "podręcznik + dane usług; ceny u dostawców wahają się ok. ±6% wokół średniej (mediana zmiany 2,7% na miesiąc), WIEDZA ✔ §7",
+ "dostawcy": {
+  "od_R2": [
+   "FullService",
+   "InterShop",
+   "OfficeShop"
+  ],
+  "dodatkowi_od_kwietnia_w_eliminacjach": [
+   "Bis",
+   "DealTag",
+   "Traftixx"
+  ],
+  "pulapka": "Bis: napój i woda 2★/3★ kosztują 1,8–2,4× średniej; reszta Bis normalnie",
+  "koszt_zwrotu": 0.1,
+  "magazynowanie": 50,
+  "pewnosc": "z danych"
+ },
+ "bank": [
+  {
+   "bank": "MBP Bank",
+   "konto": 10,
+   "karta": 5,
+   "lokata": 0.02,
+   "kredyt_odnawialny": 0.07,
+   "kredyt": 0.05
+  },
+  {
+   "bank": "Beauty Bank",
+   "konto": 5,
+   "karta": 5,
+   "lokata": 0.03,
+   "kredyt_odnawialny": 0.06,
+   "kredyt": 0.07
+  },
+  {
+   "bank": "Euro Biznes Bank",
+   "konto": 15,
+   "karta": 0,
+   "lokata": 0.05,
+   "kredyt_odnawialny": 0.05,
+   "kredyt": 0.05
+  },
+  {
+   "bank": "Gaz Bank",
+   "konto": 20,
+   "karta": 0,
+   "lokata": 0.07,
+   "kredyt_odnawialny": 0.12,
+   "kredyt": 0.1
+  },
+  {
+   "bank": "IT Bank",
+   "konto": 5,
+   "karta": 15,
+   "lokata": 0.01,
+   "kredyt_odnawialny": 0.12,
+   "kredyt": 0.12
+  },
+  {
+   "bank": "Brand Bank",
+   "konto": 10,
+   "karta": 2,
+   "lokata": 0.01,
+   "kredyt_odnawialny": 0.1,
+   "kredyt": 0.11
+  }
+ ],
+ "bank_zrodlo": "WIEDZA ✔ §9.3 (oferty z eliminacji; oprocentowanie roczne; w R1 dostępne MBP, Beauty, Euro Biznes, reszta od R4). Sprawdź w finale: oferta mogła się zmienić.",
+ "lokaty": {
+  "odsetki": "proste, naliczane miesięcznie: kwota × oprocentowanie roczne × liczba miesięcy / 12",
+  "koniec": "lokata założona w rundzie m na n miesięcy kończy się z końcem miesiąca m+n−1",
+  "okres_w_rundzie": {
+   "R1": 6,
+   "R2": null,
+   "R3": 4,
+   "R4": 3,
+   "R5": 2,
+   "R6": 1
+  },
+  "regula": "okres = 7 − numer rundy, żeby zysk wpadł w wyniki rundy 6; w R2 lokaty nie zakładamy",
+  "zerwanie": "utrata odsetek, pieniądze dopiero w następnej rundzie",
+  "kwota_max": "wolne saldo",
+  "zrodlo": "WIEDZA ✔ (215 600 × 7% × 4/12 = 5030,67) + decyzja szefa",
+  "pewnosc": "pewne"
+ },
+ "biura_rachunkowe": [
+  {
+   "biuro": "Prefix",
+   "ksiegowanie": 1.2,
+   "etat": 33,
+   "zlecenie": 10
+  },
+  {
+   "biuro": "Plus",
+   "ksiegowanie": 1.2,
+   "etat": 32,
+   "zlecenie": 11
+  },
+  {
+   "biuro": "Seven",
+   "ksiegowanie": 1.1,
+   "etat": 37,
+   "zlecenie": 14
+  },
+  {
+   "biuro": "Rachmistrz",
+   "ksiegowanie": 1.3,
+   "etat": 29,
+   "zlecenie": 9
+  },
+  {
+   "biuro": "Krak",
+   "ksiegowanie": 1.0,
+   "etat": 32,
+   "zlecenie": 12
+  },
+  {
+   "biuro": "Petra",
+   "ksiegowanie": 1.5,
+   "etat": 28,
+   "zlecenie": 5
+  }
+ ],
+ "biuro_zasada": "koszt = stawka księgowania × liczba dokumentów (pozycje KPiR bez obsługi kadrowej) + opłata kadrowa × liczba pracowników; premia to osobny dokument",
+ "biuro_zrodlo": "WIEDZA ✔ §9.2 (6 biur z gry ATH; w R1 mogą być widoczne tylko 3)",
+ "pracownicy": {
+  "kandydaci_pola": [
+   "imię i nazwisko",
+   "doświadczenie 1–3★",
+   "zawód",
+   "preferowane wynagrodzenie",
+   "koszt rekrutacji",
+   "koszt odprawy",
+   "zadowolenie klientów %",
+   "ryzyko reklamacji %"
+  ],
+  "zakresy": {
+   "preferowana_pensja": [
+    4785,
+    5500
+   ],
+   "koszt_rekrutacji": [
+    200,
+    700
+   ],
+   "odprawa_proc_pref": [
+    0.3,
+    0.6
+   ]
+  },
+  "umowa": {
+   "o_prace": "+19% ZUS pracodawcy, wyższa opłata kadrowa, wyższe zadowolenie",
+   "zlecenie": "te same składki wg WIEDZA, niższa opłata kadrowa, niższe zadowolenie pracownika"
+  },
+  "premia": "jednorazowa, bez ZUS, osobny dokument dla biura",
+  "opis": "ludzie.md",
+  "zrodlo": "podręcznik + listy kandydatów z eliminacji + WIEDZA ✔ §6",
+  "pewnosc": "pewne (zakresy); pula w finale może być inna"
+ },
+ "szkolenia": {
+  "firmy": [
+   "Edu for Fitness (90% zadowolonych klientów)",
+   "Gym Masters (83%)",
+   "Akademia Zdrowia (80%)"
+  ],
+  "ceny_przyklad": "2 szkolenia = 4800 i 3300 zł (KPiR ATH); szkolenie podnosi zadowolenie pracowników o ok. 0,07 tylko w miesiącu szkolenia",
+  "od_rundy": 7,
+  "pewnosc": "≈"
+ },
+ "marketing_tradycyjny": {
+  "od_rundy": 5,
+  "emisja": "radio/TV: 1 spot; billboard: 1 miesiąc na 1 tablicy; ulotki: 1000 szt.; prasa: 1 wydanie",
+  "oferta": [
+   {
+    "kategoria": "Billboard/ulotki",
+    "medium": "Ulotki",
+    "zasieg": 0.75,
+    "cena_emisji": 220,
+    "znizki": "4–10: 15%, 11+: 30%"
+   },
+   {
+    "kategoria": "Billboard/ulotki",
+    "medium": "Ekrany LED",
+    "zasieg": 0.5,
+    "cena_emisji": 700,
+    "znizki": "4–10: 20%, 11+: 30%"
+   },
+   {
+    "kategoria": "Billboard/ulotki",
+    "medium": "Billboard",
+    "zasieg": 0.45,
+    "cena_emisji": 500,
+    "znizki": "4–10: 15%, 11+: 30%"
+   },
+   {
+    "kategoria": "Prasa",
+    "medium": "Super Fit",
+    "zasieg": 0.6,
+    "cena_emisji": 750,
+    "znizki": "6–13: 20%, 14+: 30%"
+   },
+   {
+    "kategoria": "Prasa",
+    "medium": "Głos Miasta",
+    "zasieg": 0.55,
+    "cena_emisji": 650,
+    "znizki": "6–13: 15%, 14+: 25%"
+   },
+   {
+    "kategoria": "Prasa",
+    "medium": "Newsy Miasta",
+    "zasieg": 0.5,
+    "cena_emisji": 500,
+    "znizki": "6–13: 10%, 14+: 20%"
+   },
+   {
+    "kategoria": "Radio",
+    "medium": "Radio Fakty",
+    "zasieg": 0.7,
+    "cena_emisji": 400,
+    "znizki": "10–20: 20%, 21+: 30%"
+   },
+   {
+    "kategoria": "Radio",
+    "medium": "Fit FM",
+    "zasieg": 0.65,
+    "cena_emisji": 300,
+    "znizki": "10–20: 15%, 21+: 20%"
+   },
+   {
+    "kategoria": "Radio",
+    "medium": "Radio City",
+    "zasieg": 0.62,
+    "cena_emisji": 200,
+    "znizki": "10–20: 10%, 21+: 20%"
+   },
+   {
+    "kategoria": "Telewizja",
+    "medium": "Fitness TV",
+    "zasieg": 0.72,
+    "cena_emisji": 30000,
+    "znizki": "3–6: 20%, 7+: 30%"
+   },
+   {
+    "kategoria": "Telewizja",
+    "medium": "Fit TV",
+    "zasieg": 0.7,
+    "cena_emisji": 25000,
+    "znizki": "3–6: 10%, 7+: 20%"
+   },
+   {
+    "kategoria": "Telewizja",
+    "medium": "Yoga TV",
+    "zasieg": 0.35,
+    "cena_emisji": 20000,
+    "znizki": "2–4: 15%, 5+: 25%"
+   }
+  ],
+  "dostepnosc": "R5: billboard/ulotki, prasa; R6: radio; R7: telewizja (eliminacje)",
+  "efekt": "wzrost popytu o taki sam % na wszystkie usługi; działa tylko w miesiącu emisji; ok. 10 emisji w medium daje większość efektu; obserwacje ATH: 46 tys. zł → +49%, 49 tys. zł → +29%, 60 ulotek → +4%",
+  "zrodlo": "WIEDZA ✔ §10 (gra ATH) + podręcznik",
+  "pewnosc": "oferta pewna; efekt z danych (±)"
+ },
+ "marketing_internetowy": {
+  "od_rundy": 6,
+  "koszty_uruchomienie_utrzymanie": {
+   "Strona WWW": [
+    2500,
+    250
+   ],
+   "Portal branżowy": [
+    3000,
+    200
+   ],
+   "Panorama Firm": [
+    3500,
+    250
+   ],
+   "Fora": [
+    100,
+    500
+   ],
+   "Portal lokalny": [
+    500,
+    700
+   ],
+   "YouTube": [
+    500,
+    750
+   ],
+   "Facebook": [
+    1200,
+    1000
+   ],
+   "Instagram": "nieznane",
+   "Aplikacja mobilna": "nieznane"
+  },
+  "efekt": "wzrost popytu ≈ 0,19 × (twoje narzędzia / (twoje + 0,4 × narzędzia konkurentów))^2,76; wyłączenie zeruje efekt; utrzymanie płatne co miesiąc, także w miesiącu uruchomienia",
+  "obserwacje_ATH": "5 narzędzi → +12,6%; + YouTube → +9,8%; + Facebook → +7,5% (zależy od liczby narzędzi konkurentów)",
+  "zrodlo": "WIEDZA ✔ §10.3, §17",
+  "pewnosc": "z danych (±)"
+ },
+ "popyt": {
+  "popyt_bazowy": "popyt roczny / 12 × sezonowość miesiąca (to wpisujesz jako prognozę)",
+  "model": "popyt realny ≈ bazowy × M × jakość × r^(−1,096) × exp(−1,004·(r − r̄)) × n^(−0,247) × (1 + wyposażenie) × (1 + reklama); r = cena po rabacie / cena preferowana; r̄ = średnie r firm; n = liczba firm oferujących usługę",
+  "M": 1.498,
+  "jakosc": "0,41·C(sprzęt★) + 0,59·C(zasoby★); C(3★)=1, C(2★)=0,654, C(1★)=0,616",
+  "wyposazenie": "+0,073 na każde 100% oczekujących klientów (suma %)",
+  "gwiazdki_pracownikow_a_popyt": "brak wpływu",
+  "prognoza_a_popyt": "brak wpływu",
+  "zaokraglenie": "do całych klientów",
+  "zrodlo": "WIEDZA ✔ §17 (obowiązuje zamiast §4)",
+  "pewnosc": "z danych, błąd popytu ok. 5–6%"
+ },
+ "karta_wynikow": {
+  "wynik_dzialalnosci": "iloczyn 5 wskaźników; 0, gdy wynik ekonomiczny ujemny",
+  "wynik_ekonomiczny": "dochód netto miesiąca / 20 000",
+  "zadowolenie_pracownikow": "0,9464 + 0,3162·(płaca/preferowana − 1) + 0,0163·(śr. gwiazdki sprzętu − 3) − 0,0115·(udział umów zlecenie) + 0,0009·Σ% oczekujących udogodnień + 0,0513·Σ% oczekujących szkoleń",
+  "zadowolenie_klientow": "≈ 0,849 + 0,177·ln(min(liczba usług, 6)) − 0,193·(cena / średnia rynku) + 0,228·jakość − 0,105·(udział utraconej sprzedaży w poprzednim miesiącu)",
+  "rozwoj_firmy": "≈ 0,535 + 0,106·ln(1 + majątek/10 000) + 0,339·(zakupy − wartość sprzedanego)/max(majątek poprz., 10 000); niska pewność (±0,07)",
+  "wskaznik_zadluzenia": "1 bez kredytu; = 1 − dług/(majątek + skumulowany dochód netto + dług)",
+  "skumulowana": "średnia kart ze wszystkich rund, od rundy 4",
+  "zrodlo": "WIEDZA ✔ §6.3, §11, §16, §17",
+  "pewnosc": "pracownicy: pewne; reszta: z danych / niepewne"
+ }
+}

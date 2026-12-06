@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Kartki rund REVAS</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;800&display=swap" rel="stylesheet">
+<style>
+/* Kartka na rundę: styl A „Lista pilota”, białe tło, sam czarny tusz, kontury zamiast wypełnień. */
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#ddd;font-family:"Barlow Condensed","Arial Narrow",sans-serif;color:#111}
+.a4{width:210mm;height:297mm;background:#fff;margin:10mm auto;padding:16mm 17mm 14mm;display:flex;flex-direction:column;page-break-after:always;break-after:page}
+@media print{body{background:#fff}.a4{margin:0}}
+.glowa{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2.2mm solid #111;padding-bottom:3mm}
+.nr{font-weight:800;font-size:31mm;line-height:.8;text-transform:uppercase;letter-spacing:-.01em}
+.pod{text-align:right;font-weight:600;font-size:5mm;line-height:1.25}
+.pod b{display:block;font-size:7mm;font-weight:800}
+.paski{display:flex;gap:1.5mm;margin:3mm 0 2mm;justify-content:flex-end}
+.paski i{width:9mm;height:2.2mm;border:.5mm solid #111}
+.paski i.t{background:#111}
+ul{list-style:none;margin:0;padding:0;flex:1;display:flex;flex-direction:column}
+li{flex:1;max-height:27mm;min-height:17mm;display:flex;align-items:center;gap:6mm;border-bottom:.6mm solid #111;font-weight:600;font-size:10mm;line-height:1}
+.box{flex:none;width:12mm;height:12mm;border:1.4mm solid #111}
+.dz{flex:none;width:32mm;font-weight:500;font-size:4.6mm;text-transform:uppercase;letter-spacing:.04em}
+.uw{margin-left:auto;font-weight:800;font-size:7mm;border:.9mm solid #111;padding:1mm 3mm;white-space:nowrap}
+li.bez{color:#555;font-style:italic}
+li.bez .box{border-style:dashed;border-color:#777}
+.stopka{margin-top:6mm;border-top:2.2mm solid #111;padding-top:4mm;display:flex;align-items:center;gap:6mm;font-weight:800;font-size:9mm;text-transform:uppercase}
+.stopka small{margin-left:auto;font-weight:500;font-size:4.2mm;text-transform:none;text-align:right;line-height:1.3}
+</style>
+</head>
+<body>
+<div id="kartki"></div>
+<script>
+{
+const R={
+ 1:[['Firma','Nazwa i misja firmy'],['Finanse','Lokata','6 mies.'],['Finanse','Bank i biuro rachunkowe'],['Inwestycje','Stanowiska']],
+ 2:[['Inwestycje','Sprzęt'],['HR','Zatrudnienia'],['Dostawcy','Dostawcy'],['Sprzedaż','Cena'],['Oferta','Prognozowany popyt'],['Finanse','Lokata','nie w R2','bez']],
+ 3:[['Finanse','Lokata','4 mies.'],['Inwestycje','Sprzęt i stanowiska'],['HR','Zatrudnienia'],['Dostawcy','Dostawcy'],['Sprzedaż','Cena'],['Oferta','Prognozowany popyt'],['HR','Udogodnienia']],
+ 4:[['Finanse','Lokata','3 mies.'],['Inwestycje','Sprzęt i stanowiska'],['HR','Zatrudnienia'],['Dostawcy','Dostawcy'],['Sprzedaż','Cena'],['Oferta','Prognozowany popyt'],['Inwestycje','Wyposażenie']],
+ 5:[['Finanse','Lokata','2 mies.'],['Inwestycje','Sprzęt i stanowiska'],['HR','Zatrudnienia'],['Dostawcy','Dostawcy'],['Sprzedaż','Cena'],['Oferta','Prognozowany popyt'],['HR','Udogodnienia'],['Inwestycje','Wyposażenie'],['Marketing','Marketing tradycyjny']],
+ 6:[['Finanse','Lokata','1 mies.'],['Inwestycje','Sprzęt i stanowiska'],['HR','Zatrudnienia'],['Dostawcy','Dostawcy'],['Sprzedaż','Cena'],['Oferta','Prognozowany popyt'],['Marketing','Marketing tradycyjny i internetowy']]
+};
+const li=([dz,t,uw,kl])=>`<li${kl?' class="'+kl+'"':''}><span class="box"></span><span class="dz">${dz}</span><span>${t}</span>${uw?`<span class="uw">${uw}</span>`:''}</li>`;
+document.getElementById('kartki').innerHTML=[1,2,3,4,5,6].map(n=>`<section class="a4">
+ <div class="glowa"><div class="nr">Runda ${n}</div><div class="pod"><b>REVAS</b>klub fitness · finał 8.12</div></div>
+ <div class="paski">${[1,2,3,4,5,6].map(k=>`<i class="${k<=n?'t':''}"></i>`).join('')}</div>
+ <ul>${R[n].map(li).join('')}</ul>
+ <div class="stopka"><span class="box"></span>Wyślij decyzje<small>Lokata kończy się z zyskiem<br>w wynikach rundy 6</small></div>
+</section>`).join('');
+}
+</script>
+</body>
+</html>
