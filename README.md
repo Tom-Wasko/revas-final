@@ -1,3 +1,5 @@
+> **Repo zarchiwizowane (2026-12-07).** Aktualna wersja pakietu jest w repo drużyny (folder `final/`).
+
 # revas-final: pakiet na finał REVAS (klub fitness)
 
 Zasady, liczby i pomocnik Claude na finał symulacji REVAS (8.12, branża klub fitness, 6 rund).
